@@ -1,0 +1,2493 @@
+{
+  "schema_version": "1.0",
+  "project": "Prokolpo Bondhu",
+  "dataset_type": "production",
+  "total_records": 38,
+  "verified_records": 30,
+  "needs_review_records": 8,
+  "last_verified_at": "2026-12-01",
+  "schemes": [
+    {
+      "id": "annapurna-yojana",
+      "name_en": "Annapurna Yojana",
+      "name_bn": "অন্নপূর্ণা যোজনা",
+      "category": "west_bengal",
+      "dept": "Government of West Bengal",
+      "description_bn": "পশ্চিমবঙ্গের ২৫ থেকে ৬০ বছর বয়সী যোগ্য মহিলা বাসিন্দাদের মাসিক আর্থিক সহায়তা দেওয়ার নতুন রাজ্য সরকারি প্রকল্প।",
+      "benefit": "প্রত্যেক যোগ্য সুবিধাভোগী মাসে ₹৩,০০০ আর্থিক সহায়তা পান।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের মহিলা বাসিন্দা হতে হবে",
+        "বয়স ২৫ থেকে ৬০ বছরের মধ্যে হতে হবে",
+        "স্থায়ী সরকারি কর্মচারী হওয়া যাবে না",
+        "আয়করদাতা হওয়া যাবে না",
+        "অবৈধ অভিবাসী হওয়া যাবে না"
+      ],
+      "documents": [
+        "EPIC বা ভোটার পরিচয়পত্র",
+        "আধার কার্ড",
+        "সক্রিয় মোবাইল নম্বর"
+      ],
+      "application_process": [
+        "পশ্চিমবঙ্গ সরকারের অন্নপূর্ণা যোজনা পেজে যোগ্যতা ও প্রয়োজনীয় নথি যাচাই করুন।",
+        "অনলাইন আবেদন জমা দেওয়ার জন্য রাজ্য সরকারের scheme page-এ নির্দেশিত Social Registry portal ব্যবহার করুন: https://socialregistry.wb.gov.in/।",
+        "বিকল্পভাবে Family Level Data Collection Form ডাউনলোড করে সংশ্লিষ্ট BDO, SDO অথবা Kolkata Municipal Corporation এলাকার Ward Office-এ জমা দিন।",
+        "আবেদন জমা দেওয়ার পরে Annapurna Yojana Portal-এর Track Applicant Status সুবিধা ব্যবহার করুন। ওই পোর্টালে Office User Login আলাদা; নাগরিকদের সেটি ব্যবহার করা উচিত নয়।"
+      ],
+      "official_website": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+      "apply_online_url": "https://socialregistry.wb.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=YBmBBSKd4ms",
+        "https://www.youtube.com/watch?v=XI6_s1frKHw"
+      ],
+      "source": [
+        {
+          "title": "Annapurna Yojana - Egiye Bangla",
+          "url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-06-26"
+        },
+        {
+          "title": "Annapurna Yojana Citizen Portal",
+          "url": "https://socialregistry.wb.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Annapurna Yojana Portal — applicant status and downloadable forms",
+          "url": "https://socialsecurity.wb.gov.in/",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Annapurna Yojana Family Level Data Collection Form (English)",
+          "url": "https://socialsecurity.wb.gov.in/public/pdf/Annapurna_Yojana_Family_Level_Data_Collection_Form_English.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "WCDSW Administrative Notices — Annapurna Yojana notification listed 20 May 2026",
+          "url": "https://wcdsw.wb.gov.in/notice/administrative_notice",
+          "source_type": "official_department_page",
+          "published_or_updated_date": "2026-05-20"
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "পশ্চিমবঙ্গ সরকারের scheme page-এ Social Registry-কে online application route বলা হয়েছে। তবে reviewer-এর দেওয়া in-app screenshot-এ Social Registry পেজ ফাঁকা দেখা গেছে। সাধারণ Android browser-এ নাগরিকদের আবেদন-প্রক্রিয়া সফলভাবে খোলা যাচ্ছে কি না পুনরায় যাচাই করা প্রয়োজন। Social Security portal-এ আবেদনকারীর status দেখা ও form download-এর সুবিধা রয়েছে; এটিকে Social Registry-এর online submission route-এর বিকল্প হিসেবে নিশ্চিত করা হয়নি।",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "অন্নপূর্ণা যোজনার scheme page-কে প্রধান তথ্যসূত্র করা হয়েছে; Social Security portal ও Family Level Data Collection Form-কে আবেদন-পরবর্তী status/form-এর সহায়ক উৎস হিসেবে যুক্ত করা হয়েছে। Social Registry-এর নাগরিক-প্রবেশপথ পুনরায় পরীক্ষা না হওয়া পর্যন্ত needs_review রাখা হয়েছে।",
+      "last_updated": "2026-12-01",
+      "last_verified_at": "2026-12-01",
+      "start_date": "2026-06-03"
+    },
+    {
+      "id": "pm-kisan",
+      "name_en": "Pradhan Mantri Kisan Samman Nidhi",
+      "name_bn": "প্রধানমন্ত্রী কিষান সম্মান নিধি",
+      "category": "central",
+      "dept": "Department of Agriculture and Farmers Welfare, Ministry of Agriculture and Farmers Welfare, Government of India",
+      "description_bn": "যোগ্য ভূমিধারী কৃষক পরিবারকে কৃষি ও সংশ্লিষ্ট কাজের প্রয়োজনীয় ব্যয় এবং পারিবারিক প্রয়োজন মেটাতে সরাসরি আয় সহায়তা দেওয়ার জন্য কেন্দ্রীয় সরকারের এই প্রকল্প চালু রয়েছে।",
+      "benefit": "যোগ্য কৃষক পরিবার বছরে মোট ₹৬,০০০ পায়। এই অর্থ প্রতি চার মাস অন্তর ₹২,০০০ করে তিনটি সমান কিস্তিতে সরাসরি ব্যাংক অ্যাকাউন্টে দেওয়া হয়।",
+      "eligibility": [
+        "পরিবারের নামে কৃষিযোগ্য জমির মালিকানা থাকতে হবে",
+        "প্রাতিষ্ঠানিক জমির মালিক এই সুবিধার যোগ্য নন",
+        "নির্দেশিকায় উল্লিখিত সরকারি পদাধিকারী, নির্দিষ্ট সরকারি কর্মচারী বা পেনশনভোগী, আয়করদাতা এবং নিবন্ধিত পেশাজীবীদের পরিবার বাদ পড়তে পারে"
+      ],
+      "documents": [
+        "আধার নম্বর",
+        "সক্রিয় মোবাইল নম্বর",
+        "ব্যাংক অ্যাকাউন্টের তথ্য",
+        "জমির মালিকানা বা ভূমি রেকর্ডের তথ্য"
+      ],
+      "application_process": [
+        "PM-KISAN-এর অফিসিয়াল New Farmer Registration পেজ খুলুন",
+        "আধার নম্বর, মোবাইল নম্বর ও রাজ্য নির্বাচন করুন",
+        "UIDAI-এর মাধ্যমে আধার প্রমাণীকরণ সম্পন্ন করুন",
+        "প্রয়োজনীয় কৃষিজমি, ব্যক্তিগত ও ব্যাংক সংক্রান্ত তথ্য দিয়ে নিবন্ধন সম্পন্ন করুন",
+        "নিবন্ধনের পরে অফিসিয়াল পোর্টাল থেকে অবস্থা পরীক্ষা করুন"
+      ],
+      "official_website": "https://pmkisan.gov.in/",
+      "official_scheme_url": "https://pmkisan.gov.in/Documents/RevisedFAQ.pdf",
+      "apply_online_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=H-Jjfdd6wLM",
+        "https://www.youtube.com/watch?v=N6WlNqM6W7g",
+        "https://www.youtube.com/watch?v=m5oobtmqnwA"
+      ],
+      "source": [
+        {
+          "title": "PM-KISAN official portal",
+          "url": "https://pmkisan.gov.in/",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM-KISAN Revised Frequently Asked Questions",
+          "url": "https://pmkisan.gov.in/Documents/RevisedFAQ.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM-KISAN New Farmer Registration Form",
+          "url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Benefit, principal eligibility, exclusion criteria and registration gateway were checked against the PM-KISAN official portal and official FAQ.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2018-12-01"
+    },
+    {
+      "id": "krishak-bandhu",
+      "name_en": "Krishak Bandhu (Natun)",
+      "name_bn": "কৃষক বন্ধু (নতুন)",
+      "category": "west_bengal",
+      "dept": "Department of Agriculture, Government of West Bengal",
+      "description_bn": "পশ্চিমবঙ্গের কৃষকদের চাষের আর্থিক সহায়তা এবং কৃষকের অকালমৃত্যুর ক্ষেত্রে পরিবারকে সামাজিক সুরক্ষা দেওয়ার রাজ্য সরকারি প্রকল্প।",
+      "benefit": "এক একর বা তার বেশি কৃষিযোগ্য জমির জন্য বছরে ₹১০,০০০ এবং এক একরের কম জমির জন্য আনুপাতিক হারে, তবে কমপক্ষে ₹৪,০০০ সহায়তা দেওয়া হয়। ১৮ থেকে ৬০ বছর বয়সী নিবন্ধিত কৃষকের মৃত্যু হলে পরিবার এককালীন ₹২ লক্ষ পেতে পারে।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের যোগ্য কৃষক হতে হবে",
+        "কৃষিযোগ্য জমির মালিক বা নির্দেশিকায় স্বীকৃত রেকর্ডভুক্ত চাষি হতে হবে",
+        "মৃত্যু-সহায়তার জন্য মৃত কৃষকের বয়স ১৮ থেকে ৬০ বছরের মধ্যে হতে হবে",
+        "চূড়ান্ত যোগ্যতা কৃষি দপ্তরের রেকর্ড ও যাচাইয়ের ওপর নির্ভরশীল"
+      ],
+      "documents": [
+        "পরিচয়পত্র",
+        "আধার",
+        "জমির রেকর্ড বা প্রযোজ্য কৃষি-সংক্রান্ত ঘোষণা",
+        "ব্যাংক অ্যাকাউন্টের তথ্য",
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "নিজের ব্লকের Assistant Director of Agriculture-এর অফিসে যোগাযোগ করুন",
+        "বর্তমান নিবন্ধন পদ্ধতি ও প্রয়োজনীয় ফর্ম সংগ্রহ করুন",
+        "পরিচয়, জমি ও ব্যাংক সংক্রান্ত নথি জমা দিন",
+        "দপ্তরের যাচাই শেষে নিবন্ধনের অবস্থা পরীক্ষা করুন"
+      ],
+      "official_website": "https://krishakbandhu.wb.gov.in/",
+      "official_scheme_url": "https://krishakbandhu.wb.gov.in/about_kb",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=qAcTCCLyBTM",
+        "https://www.youtube.com/watch?v=f9g3dy3RTbk"
+      ],
+      "source": [
+        {
+          "title": "About Krishak Bandhu",
+          "url": "https://krishakbandhu.wb.gov.in/about_kb",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Krishak Bandhu official portal",
+          "url": "https://krishakbandhu.wb.gov.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Krishak Bandhu official FAQ",
+          "url": "https://krishakbandhu.wb.gov.in/download_notification12",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Cultivation assistance, two seasonal instalments, death benefit and block-level registration route were confirmed on the official portal.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2021-06-17"
+    },
+    {
+      "id": "swasthya-sathi",
+      "name_en": "Swasthya Sathi",
+      "name_bn": "স্বাস্থ্য সাথী",
+      "category": "west_bengal",
+      "dept": "Health and Family Welfare Department, Government of West Bengal",
+      "description_bn": "পশ্চিমবঙ্গের যোগ্য পরিবারকে তালিকাভুক্ত সরকারি ও বেসরকারি হাসপাতালে ক্যাশলেস চিকিৎসা সুবিধা দেওয়ার রাজ্য স্বাস্থ্য সুরক্ষা প্রকল্প।",
+      "benefit": "পরিবার প্রতি বছরে সর্বোচ্চ ₹৫ লক্ষ পর্যন্ত ক্যাশলেস চিকিৎসা সুবিধা দেওয়া হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা পরিবার",
+        "নির্দিষ্ট সরকারি স্বাস্থ্যবিমা বা স্বাস্থ্য-আশ্বাস প্রকল্পে ইতিমধ্যে অন্তর্ভুক্ত পরিবার বাদ পড়তে পারে",
+        "সরকারি নিয়ম অনুযায়ী চিকিৎসা ভাতা পাওয়া কর্মচারী বা নির্দিষ্ট গোষ্ঠী বাদ পড়তে পারে"
+      ],
+      "documents": [
+        "আধার নম্বর",
+        "খাদ্যসাথী রেশন কার্ড নম্বর",
+        "নিবন্ধিত মোবাইল নম্বর",
+        "পরিবারের সদস্যদের পরিচয় ও সম্পর্কের তথ্য",
+        "প্রযোজ্য কর্মসংস্থান ও সরকারি স্বাস্থ্যসুবিধা সংক্রান্ত তথ্য"
+      ],
+      "application_process": [
+        "Swasthya Sathi-এর অফিসিয়াল পোর্টালে Apply Online অংশ খুলুন",
+        "মোবাইল নম্বর দিয়ে OTP যাচাই করুন",
+        "জেলা, ব্লক বা পৌরসভা এবং ঠিকানার তথ্য পূরণ করুন",
+        "পরিবারের সদস্যদের আধার, খাদ্যসাথী রেশন কার্ড ও অন্যান্য প্রয়োজনীয় তথ্য যোগ করুন",
+        "সব তথ্য পরীক্ষা করে আবেদন জমা দিন"
+      ],
+      "official_website": "https://swasthyasathi.gov.in/",
+      "official_scheme_url": "https://helpline.swasthyasathi.gov.in/AboutTheSchme.aspx",
+      "apply_online_url": "https://swasthyasathi.gov.in/",
+      "form_pdf_url": "https://accounts.swasthyasathi.gov.in/images/SwasthyaSathi-FORmFillup.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=2zlhdpNgBu8",
+        "https://www.youtube.com/watch?v=M4m2W6HNvFY"
+      ],
+      "source": [
+        {
+          "title": "Swasthya Sathi official scheme page",
+          "url": "https://helpline.swasthyasathi.gov.in/AboutTheSchme.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Swasthya Sathi official portal",
+          "url": "https://swasthyasathi.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Instructions for Swasthya Sathi Form B",
+          "url": "https://accounts.swasthyasathi.gov.in/images/SwasthyaSathi-FORmFillup.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Coverage of up to Rs 5 lakh per family per year re-confirmed on the official Swasthya Sathi scheme page on 2026-11-07. Ayushman Bharat PM-JAY is being rolled out in West Bengal from 2026 and existing Swasthya Sathi beneficiaries are to be incorporated; no official notice withdrawing Swasthya Sathi was found, so the record stays active and is re-checked every run.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "2026-01-21",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2016-12-30"
+    },
+    {
+      "id": "west-bengal-student-credit-card",
+      "name_en": "West Bengal Student Credit Card Scheme",
+      "name_bn": "পশ্চিমবঙ্গ স্টুডেন্ট ক্রেডিট কার্ড প্রকল্প",
+      "category": "west_bengal",
+      "dept": "Higher Education Department, Government of West Bengal",
+      "description_bn": "পশ্চিমবঙ্গের শিক্ষার্থীদের স্কুল, উচ্চশিক্ষা, পেশাগত শিক্ষা, গবেষণা বা নির্দিষ্ট প্রতিযোগিতামূলক পরীক্ষার প্রশিক্ষণের ব্যয় বহনে ঋণ সহায়তা দেওয়ার প্রকল্প।",
+      "benefit": "যোগ্য শিক্ষার্থী সর্বোচ্চ ₹১০ লক্ষ পর্যন্ত জামানতবিহীন শিক্ষা ঋণ পেতে পারেন। অফিসিয়াল পোর্টাল অনুযায়ী সাধারণ সরল সুদের হার বছরে ৪% এবং পড়াশোনার সময়ে সুদ নিয়মিত পরিশোধ করলে অতিরিক্ত ১% ছাড়ের বিধান রয়েছে।",
+      "eligibility": [
+        "আবেদনকারীর পরিবারকে আবেদনকালে অন্তত গত ১০ বছর পশ্চিমবঙ্গের বাসিন্দা হতে হবে",
+        "আবেদনকারীর বয়স ঋণের আবেদনকালে ৪০ বছরের বেশি হওয়া যাবে না",
+        "স্বীকৃত স্কুল, মাদ্রাসা, কলেজ, বিশ্ববিদ্যালয়, পেশাগত প্রতিষ্ঠান, গবেষণা বা অনুমোদিত প্রশিক্ষণে যুক্ত থাকতে হবে",
+        "দেশের বাইরে স্বীকৃত প্রতিষ্ঠানে অধ্যয়নরত শিক্ষার্থীও নির্দেশিকা অনুযায়ী আবেদন করতে পারে",
+        "আয়ের সর্বোচ্চ সীমা নেই"
+      ],
+      "documents": [
+        "আবেদনকারীর রঙিন ছবি ও স্বাক্ষর",
+        "সহ-আবেদনকারী/অভিভাবকের রঙিন ছবি ও স্বাক্ষর",
+        "শিক্ষার্থীর আধার কার্ড",
+        "আবেদনকারীর বয়সের প্রমাণ",
+        "সহ-আবেদনকারী/সহ-ঋণগ্রহীতার ঠিকানার প্রমাণ",
+        "ভর্তির রসিদ",
+        "শিক্ষার্থী ও অভিভাবকের PAN কার্ড অথবা PAN না থাকলে নির্ধারিত undertaking",
+        "প্রতিষ্ঠানের prospectus বা competent authority-র certificate, যেখানে admission, examination ও hostel fee-র বিবরণ রয়েছে",
+        "শেষ যোগ্যতা পরীক্ষার মার্কশিট/সার্টিফিকেট"
+      ],
+      "application_process": [
+        "WBSCC-এর অফিসিয়াল পোর্টাল খুলুন",
+        "প্রতিষ্ঠান ভারতে বা ভারতের বাইরে—সেই অনুযায়ী Student Registration নির্বাচন করুন",
+        "নিবন্ধন সম্পন্ন করে আবেদনকারী অ্যাকাউন্টে লগইন করুন",
+        "ব্যক্তিগত, শিক্ষা, প্রতিষ্ঠান ও ঋণ-সংক্রান্ত তথ্য পূরণ করুন",
+        "অফিসিয়াল FAQ-তে উল্লিখিত ছবি, পরিচয়, বয়স, ঠিকানা, ভর্তি ও শিক্ষা-সংক্রান্ত নথি আপলোড করুন",
+        "আবেদন জমা দিন; সংশ্লিষ্ট প্রতিষ্ঠান নথি যাচাই করবে",
+        "আবেদন নম্বর সংরক্ষণ করুন; FAQ অনুযায়ী সম্পূর্ণ অনলাইন আবেদনের হার্ড কপি পাঠানোর প্রয়োজন নেই"
+      ],
+      "official_website": "https://wbscc.wb.gov.in/",
+      "official_scheme_url": "https://wbscc.wb.gov.in/About",
+      "apply_online_url": "https://wbscc.wb.gov.in/Applicant_Login",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=oO6dMMljmQU",
+        "https://www.youtube.com/watch?v=3zI5fSkLKbU"
+      ],
+      "source": [
+        {
+          "title": "West Bengal Student Credit Card official portal",
+          "url": "https://wbscc.wb.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "WBSCC About the Scheme",
+          "url": "https://wbscc.wb.gov.in/About",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "WBSCC official FAQ",
+          "url": "https://wbscc.wb.gov.in/FAQ",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "WBSCC official English FAQ (document checklist and residence criteria)",
+          "url": "https://wbscc.wb.gov.in/assets/FAQ_English.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Current official WBSCC portal confirms the ₹10 lakh ceiling, 4% simple interest, 1% interest concession for servicing interest during study, age ceiling of 40 and 15-year repayment. Official FAQ supplies the upload checklist and confirms that no separate domicile/caste certificate or hard-copy submission is required; 10-year West Bengal residence is supported by self-declaration.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "সরকারি FAQ থেকে আবেদনকালে আপলোডযোগ্য নথির তালিকা ও অনলাইন জমা-পরবর্তী প্রক্রিয়া স্পষ্ট করে সংশোধন করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2021-06-30"
+    },
+    {
+      "id": "oasis-scholarships",
+      "name_en": "OASIS Scholarships for SC, ST and OBC Students",
+      "name_bn": "ওয়েসিস—এসসি, এসটি ও ওবিসি বৃত্তি",
+      "category": "west_bengal",
+      "dept": "Backward Classes Welfare Department, Government of West Bengal",
+      "description_bn": "পশ্চিমবঙ্গের SC, ST ও OBC ছাত্রছাত্রীদের প্রি-ম্যাট্রিক ও পোস্ট-ম্যাট্রিক বৃত্তির সরকারি অনলাইন আবেদন পোর্টাল। বর্তমানে পোর্টালে মোট ৭টি বৃত্তি প্রকল্প রয়েছে।",
+      "benefit": "শ্রেণি, সম্প্রদায়, কোর্স ও আবাসিক অবস্থার ভিত্তিতে বৃত্তি দেওয়া হয়। ভারত সরকারের নতুন নির্দেশিকা অনুযায়ী প্রি-ম্যাট্রিক ও পোস্ট-ম্যাট্রিক SC ছাত্রছাত্রীদের ক্ষেত্রে প্রথম পর্যায়ে মোট প্রাপ্য অর্থের ৪০% এবং বাকি ৬০% পরবর্তী পর্যায়ে দেওয়া হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের যোগ্য SC, ST বা OBC ছাত্রছাত্রী হতে হবে",
+        "প্রযোজ্য শিক্ষার স্তর ও আয়সীমা পূরণ করতে হবে",
+        "আদিবাসী বিষয়ক মন্ত্রকের নির্দেশিকা অনুযায়ী ST আবেদনকারীদের প্রি-ম্যাট্রিক ও পোস্ট-ম্যাট্রিক উভয় ক্ষেত্রেই NSP পোর্টালে OTR বাধ্যতামূলক"
+      ],
+      "documents": [
+        "NSP OTR, যেখানে প্রযোজ্য",
+        "আধার",
+        "জাতিগত শংসাপত্র",
+        "মার্কশিট ও ভর্তি প্রমাণ",
+        "DBT-সক্ষম ব্যাংক অ্যাকাউন্ট",
+        "আয়ের শংসাপত্র, যেখানে প্রযোজ্য"
+      ],
+      "application_process": [
+        "OASIS পোর্টালে Student's registration অংশে নতুন নিবন্ধন করুন",
+        "ST হলে আগে NSP পোর্টালে লগ-ইন করে OTR তৈরি করুন",
+        "নিবন্ধনের পরে Registered Student's Login দিয়ে ঢুকে তথ্য পূরণ করুন",
+        "প্রয়োজনীয় নথি আপলোড করে আবেদন জমা দিন",
+        "পুরোনো সুবিধাভোগী হলে Renew Scholarship অংশ ব্যবহার করুন",
+        "Track an application থেকে আবেদনের অবস্থা দেখুন"
+      ],
+      "official_website": "https://oasis.wb.gov.in/",
+      "official_scheme_url": "https://oasis.wb.gov.in/web/pdf/OASIS_USERMANUAL_FINAL_RECENT.pdf",
+      "apply_online_url": "https://oasis.wb.gov.in/index/1",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=1N7qfx4-sy8",
+        "https://www.youtube.com/watch?v=wTVpmGS95VA"
+      ],
+      "source": [
+        {
+          "title": "OASIS Scholarship Portal — Students Corner, Academic Session 2026-27",
+          "url": "https://oasis.wb.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": "2026-08-20"
+        },
+        {
+          "title": "User Manual for Generating NSP OTR and Submitting Scholarship Application through OASIS",
+          "url": "https://oasis.wb.gov.in/web/pdf/OASIS_USERMANUAL_FINAL_RECENT.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Rate Chart for CS Scholarship Schemes",
+          "url": "https://oasis.wb.gov.in/web/pdf/RateChartforCSScholarshipSchemes.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "application_open",
+      "verification_status": "verified",
+      "verification_notes": "Checked live on 2026-08-20; portal self-dates its counters 'AS ON 20-08-2026'. Homepage states 2026-27 applications are open for Post-Matric SC/ST/OBC and Pre-Matric SC/ST/OBC plus Pre-Matric Component-II (7 schemes total). apply_online_url now points to the actual Student's registration route instead of the portal homepage (§7 Step 4). NSP OTR requirement for ST applicants confirmed on the homepage notice.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "2026-08-20",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "swami-vivekananda-merit-cum-means-scholarship",
+      "name_en": "Swami Vivekananda Merit-cum-Means Scholarship",
+      "name_bn": "স্বামী বিবেকানন্দ মেরিট-কাম-মিনস বৃত্তি",
+      "category": "west_bengal",
+      "dept": "Higher Education Department, Government of West Bengal",
+      "description_bn": "মেধাবী কিন্তু আর্থিকভাবে দুর্বল ছাত্রছাত্রীদের একাদশ শ্রেণি থেকে উচ্চশিক্ষা ও গবেষণায় সহায়তার বৃত্তি।",
+      "benefit": "কোর্স ও স্তর অনুযায়ী মাসিক বৃত্তির হার আলাদা; অফিসিয়াল তালিকায় ₹১,০০০ থেকে উচ্চতর হার রয়েছে।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের যোগ্য প্রতিষ্ঠানে নিয়মিত কোর্সে পড়তে হবে",
+        "HS/UG স্তরে সাধারণত কমপক্ষে ৬০% নম্বর",
+        "PG General-এ ৫৩% এবং PG Technical-এ ৫৫%",
+        "বার্ষিক পারিবারিক আয় সাধারণত ₹২.৫০ লক্ষের বেশি নয়",
+        "একই কোর্সে অন্য সরকারি বৃত্তি একসঙ্গে নেওয়া যায় না"
+      ],
+      "documents": [
+        "মার্কশিট",
+        "ভর্তি প্রমাণ",
+        "আয়ের শংসাপত্র",
+        "ব্যাংক অ্যাকাউন্ট ও IFSC",
+        "ছবি ও স্বাক্ষর"
+      ],
+      "application_process": [
+        "SVMCM পোর্টালে নিবন্ধন করুন",
+        "ব্যক্তিগত, শিক্ষা, আয় ও ব্যাংকের তথ্য পূরণ করুন",
+        "নথি আপলোড করুন",
+        "চূড়ান্ত আবেদন জমা দিন",
+        "পুরোনো সুবিধাভোগী হলে Renewal করুন"
+      ],
+      "official_website": "https://svmcm.wb.gov.in/",
+      "official_scheme_url": "https://svmcm.wb.gov.in/page/about.php",
+      "apply_online_url": "https://svmcm.wb.gov.in/",
+      "form_pdf_url": "https://svmcm.wb.gov.in/readwrite/SVMCM_GUIDELINES.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=3hLa2AU-ZV4",
+        "https://www.youtube.com/watch?v=MNF_ttfL2JA"
+      ],
+      "source": [
+        {
+          "title": "SVMCM About and Guidelines",
+          "url": "https://svmcm.wb.gov.in/page/about.php",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "SVMCM Application Procedure",
+          "url": "https://svmcm.wb.gov.in/page/application_procedure.php",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "The official SVMCM portal is live and still displays the ₹2.50 lakh annual income ceiling and published course-wise scholarship rates, but its current About/Guidelines page refers to pass-out years 2025, 2024, 2023, 2022 and 2021. A current 2026-27 pass-year/advertisement rule was not established from the official source checked. Do not present the existing academic-year eligibility as fully current until the 2026-27 notice or portal instructions are confirmed.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "বর্তমান পোর্টালের যোগ্যতা অংশে ২০২৫–২০২১ সালের উত্তীর্ণ-বর্ষের উল্লেখ রয়েছে; ২০২৬–২৭ শিক্ষাবর্ষের প্রযোজ্য উত্তীর্ণ-বর্ষ নিশ্চিত না হওয়ায় রেকর্ডটি পুনঃযাচাইয়ের জন্য চিহ্নিত।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": ""
+    },
+    {
+      "id": "pm-fasal-bima-yojana",
+      "name_en": "Pradhan Mantri Fasal Bima Yojana",
+      "name_bn": "প্রধানমন্ত্রী ফসল বিমা যোজনা",
+      "category": "central",
+      "dept": "Department of Agriculture and Farmers Welfare, Government of India",
+      "description_bn": "প্রাকৃতিক দুর্যোগ, আবহাওয়া, কীটপতঙ্গ ও রোগে বিজ্ঞাপিত ফসলের ক্ষতির বিরুদ্ধে কৃষকদের বিমা সুরক্ষা।",
+      "benefit": "খরিফ খাদ্যশস্য/তেলবীজে কৃষকের সর্বোচ্চ প্রিমিয়াম ২%, রবি ফসলে ১.৫% এবং বার্ষিক বাণিজ্যিক/উদ্যান ফসলে ৫% বা actuarial rate—যেটি কম।",
+      "eligibility": [
+        "বিজ্ঞাপিত এলাকার বিজ্ঞাপিত ফসল চাষকারী হতে হবে",
+        "চাষের বৈধ প্রমাণ থাকতে হবে",
+        "মৌসুমি সময়সীমার মধ্যে নিবন্ধন ও প্রিমিয়াম দিতে হবে"
+      ],
+      "documents": [
+        "পরিচয়পত্র",
+        "মোবাইল নম্বর",
+        "ব্যাংক পাসবুক",
+        "জমি বা চাষের রেকর্ড",
+        "ফসল ও বপনের তথ্য"
+      ],
+      "application_process": [
+        "PMFBY Farmer Registration খুলুন",
+        "কৃষক, ঠিকানা, পরিচয় ও ব্যাংক তথ্য পূরণ করুন",
+        "ফসল ও জমির তথ্য দিন",
+        "নথি জমা দিয়ে প্রিমিয়াম দিন",
+        "Application Status পরীক্ষা করুন"
+      ],
+      "official_website": "https://pmfby.gov.in/",
+      "official_scheme_url": "https://pmfby.gov.in/guidelines",
+      "apply_online_url": "https://pmfby.gov.in/farmerRegistrationForm",
+      "form_pdf_url": "https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=nHRfeD6pUNM",
+        "https://www.youtube.com/watch?v=sSJCgATZKNQ"
+      ],
+      "source": [
+        {
+          "title": "PMFBY official portal",
+          "url": "https://pmfby.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": "2026-07-22"
+        },
+        {
+          "title": "PMFBY Farmer Registration",
+          "url": "https://pmfby.gov.in/farmerRegistrationForm",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMFBY Revised Guidelines",
+          "url": "https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMFBY administrative dashboard - Kharif season coverage (last updated 22 November 2026)",
+          "url": "https://pmfby.gov.in/adminStatistics/dashboard",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-11-22"
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "The official PMFBY dashboard shows Kharif 2026 coverage data and was last updated 22-11-2026. The official revised operational guidelines publish the farmer premium caps: 2% for Kharif foodgrain/oilseed, 1.5% for Rabi foodgrain/oilseed and 5% for annual commercial/horticultural crops (or actuarial rate, whichever is lower). Enrollment deadlines and notified crops/areas remain state-, crop- and season-specific; this record intentionally does not state a universal deadline.",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "২০২৬ খরিফ মরশুমের সরকারি PMFBY ড্যাশবোর্ড যুক্ত করা হয়েছে; আবেদন-সময়সীমা রাজ্য, ফসল ও মরশুমভেদে পরিবর্তিত হয় বলে নির্দিষ্ট তারিখ সাধারণীকরণ করা হয়নি।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2016-02-18"
+    },
+    {
+      "id": "ayushman-bharat-pm-jay",
+      "name_en": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+      "name_bn": "আয়ুষ্মান ভারত প্রধানমন্ত্রী জন আরোগ্য যোজনা",
+      "category": "central",
+      "dept": "National Health Authority, Ministry of Health and Family Welfare, Government of India",
+      "description_bn": "যোগ্য পরিবারকে তালিকাভুক্ত হাসপাতালে secondary ও tertiary hospitalization-এর cashless স্বাস্থ্য সুরক্ষা।",
+      "benefit": "যোগ্য পরিবার বছরে সর্বোচ্চ ₹৫ লক্ষ cashless hospitalisation cover পায়।",
+      "eligibility": [
+        "সাধারণ PM-JAY-এর জন্য অনুমোদিত beneficiary database-এ নাম",
+        "৭০+ ভারতীয় প্রবীণের জন্য আয় নির্বিশেষে বিশেষ সুবিধা",
+        "নির্দিষ্ট অন্য সরকারি health scheme সুবিধাভোগীর ক্ষেত্রে option প্রযোজ্য"
+      ],
+      "documents": [
+        "মোবাইল নম্বর",
+        "আধার বা পরিচয়পত্র",
+        "পরিবার/beneficiary তথ্য",
+        "৭০+ ক্ষেত্রে বয়সের প্রমাণ"
+      ],
+      "application_process": [
+        "Beneficiary Portal খুলুন",
+        "মোবাইল OTP দিয়ে লগইন করুন",
+        "রাজ্য ও পরিচয় তথ্য দিয়ে status খুঁজুন",
+        "যোগ্য হলে e-KYC করুন",
+        "Ayushman Card তৈরি বা ডাউনলোড করুন"
+      ],
+      "official_website": "https://nha.gov.in/",
+      "official_scheme_url": "https://nha.gov.in/PM-JAY",
+      "apply_online_url": "https://beneficiary.nha.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=pCXrnLEEUnY",
+        "https://www.youtube.com/watch?v=oWB45pWids0"
+      ],
+      "source": [
+        {
+          "title": "About PM-JAY - NHA",
+          "url": "https://nha.gov.in/PM-JAY",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM-JAY Beneficiary Portal",
+          "url": "https://beneficiary.nha.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMO approval for 70+ coverage",
+          "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-health-coverage-to-all-senior-citizens-of-the-age-70-years-and-above-irrespective-of-income-under-ayushman-bharat-pradhan-mantri-jan-arogya-yojana-ab-pm-jay/",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2024-09-11"
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "₹5 lakh cover and 70+ expansion verified; ordinary eligibility is database-based.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2018-09-23"
+    },
+    {
+      "id": "pm-ujjwala-yojana",
+      "name_en": "Pradhan Mantri Ujjwala Yojana 2.0",
+      "name_bn": "প্রধানমন্ত্রী উজ্জ্বলা যোজনা ২.০",
+      "category": "central",
+      "dept": "Ministry of Petroleum and Natural Gas, Government of India",
+      "description_bn": "দরিদ্র পরিবারের প্রাপ্তবয়স্ক মহিলাদের পরিচ্ছন্ন রান্নার জ্বালানি ব্যবহারে সহায়তার জন্য জমামুক্ত LPG সংযোগ দেওয়ার কেন্দ্রীয় প্রকল্প।",
+      "benefit": "যোগ্য আবেদনকারী জমামুক্ত LPG সংযোগ পান। অফিসিয়াল তথ্য অনুযায়ী প্রথম LPG রিফিল এবং চুলা বা হটপ্লেটও বিনামূল্যে দেওয়া হয়।",
+      "eligibility": [
+        "আবেদনকারীকে মহিলা হতে হবে",
+        "আবেদনকারীর বয়স কমপক্ষে ১৮ বছর হতে হবে",
+        "একই পরিবারের নামে অন্য কোনো Oil Marketing Company-এর LPG সংযোগ থাকা যাবে না",
+        "নির্ধারিত deprivation declaration অনুযায়ী দরিদ্র পরিবারের অন্তর্ভুক্ত হতে হবে"
+      ],
+      "documents": [
+        "KYC আবেদনপত্র",
+        "আবেদনকারীর আধার",
+        "প্রযোজ্য হলে বর্তমান ঠিকানার প্রমাণ",
+        "রেশন কার্ড বা পরিবারের সদস্যসংখ্যার সরকারি প্রমাণ",
+        "প্রাপ্তবয়স্ক পরিবারের সদস্যদের আধার",
+        "ব্যাংক পাসবইয়ের কপি বা বাতিল চেক",
+        "Deprivation Declaration"
+      ],
+      "application_process": [
+        "PMUY-এর অফিসিয়াল Ujjwala 2.0 পেজ খুলুন",
+        "অনলাইন আবেদন অংশ থেকে পছন্দের Oil Marketing Company নির্বাচন করুন অথবা নিকটবর্তী LPG পরিবেশকের কাছে যান",
+        "KYC ও প্রয়োজনীয় ঘোষণাপত্র পূরণ করুন",
+        "প্রয়োজনীয় পরিচয়, পরিবার ও ব্যাংক সংক্রান্ত নথি জমা দিন",
+        "পরিবেশক ও সংশ্লিষ্ট কর্তৃপক্ষের যাচাই সম্পন্ন হওয়ার অপেক্ষা করুন"
+      ],
+      "official_website": "https://www.pmuy.gov.in/",
+      "official_scheme_url": "https://www.pmuy.gov.in/ujjwala2.html",
+      "apply_online_url": "https://www.pmuy.gov.in/ujjwala2.html",
+      "form_pdf_url": "https://www.pmuy.gov.in/documents/Ujjwala-KYC_englishnew.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=w7K_usSer4U",
+        "https://www.youtube.com/watch?v=egcIxBDAZIg"
+      ],
+      "source": [
+        {
+          "title": "PMUY Ujjwala 2.0 connection page",
+          "url": "https://www.pmuy.gov.in/ujjwala2.html",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMUY official home page",
+          "url": "https://www.pmuy.gov.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Ujjwala KYC form",
+          "url": "https://www.pmuy.gov.in/documents/Ujjwala-KYC_englishnew.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Current eligibility, documents, connection benefits and official application gateway were checked on the PMUY portal.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2016-05-01"
+    },
+    {
+      "id": "pmay-urban",
+      "name_en": "Pradhan Mantri Awas Yojana - Urban 2.0",
+      "name_bn": "প্রধানমন্ত্রী আবাস যোজনা—শহর ২.০",
+      "category": "central",
+      "dept": "Ministry of Housing and Urban Affairs, Government of India",
+      "description_bn": "শহরাঞ্চলের যোগ্য পরিবারকে পাকা বাড়ি নির্মাণ, ক্রয় বা সাশ্রয়ী ভাড়া ব্যবস্থার মাধ্যমে আবাসন সহায়তা দেওয়ার কেন্দ্রীয় প্রকল্প।",
+      "benefit": "PMAY-U 2.0-তে BLC/AHP-এর জন্য পশ্চিমবঙ্গের ক্ষেত্রে কেন্দ্রীয় সহায়তা প্রতি গৃহে ₹১.৫ লক্ষ এবং রাজ্যের ন্যূনতম অংশ ₹১ লক্ষ—অর্থাৎ মোট ন্যূনতম সহায়তা ₹২.৫ লক্ষ, প্রযোজ্য প্রকল্প অনুমোদন ও অন্তত ২৫% উপভোক্তা-অংশের শর্তসাপেক্ষ। ISS-এ যোগ্য গৃহঋণের প্রথম ₹৮ লক্ষে ৪% সুদ ভর্তুকি দেওয়া হয়; সর্বোচ্চ প্রকৃত ছাড় ₹১.৮ লক্ষ।",
+      "eligibility": [
+        "আবেদনকারী পরিবারকে শহরাঞ্চলে বসবাস করতে হবে",
+        "পরিবারের দেশের কোথাও পাকা বাড়ি থাকা যাবে না",
+        "BLC ও AHP-এর জন্য EWS পরিবারের বার্ষিক আয় সর্বোচ্চ ₹৩ লক্ষ",
+        "ISS-এর জন্য EWS, LIG ও MIG আয়ের সীমা যথাক্রমে সর্বোচ্চ ₹৩ লক্ষ, ₹৬ লক্ষ ও ₹৯ লক্ষ",
+        "চূড়ান্ত যোগ্যতা সংশ্লিষ্ট রাজ্য, কেন্দ্রশাসিত অঞ্চল, নগর সংস্থা বা ঋণদাতা কর্তৃপক্ষ যাচাই করবে"
+      ],
+      "documents": [
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "PMAY-U 2.0-এর অফিসিয়াল আবেদন পোর্টাল খুলুন",
+        "নির্দেশিকা পড়ে উপযুক্ত vertical নির্বাচন করুন",
+        "Eligibility Check সম্পন্ন করুন",
+        "ব্যক্তিগত, পারিবারিক, আয় ও আবাসন সংক্রান্ত তথ্য পূরণ করুন",
+        "সংশ্লিষ্ট কর্তৃপক্ষের যাচাই সম্পন্ন হওয়ার অপেক্ষা করুন"
+      ],
+      "official_website": "https://pmay-urban.gov.in/",
+      "official_scheme_url": "https://pmay-urban.gov.in/pmay-u-2.0-guidelines",
+      "apply_online_url": "https://pmaymis.gov.in/pmaymis2_2024/PMAY_SURVEY/EligiblityCheck.aspx",
+      "form_pdf_url": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=4ePGVvZ69MA",
+        "https://www.youtube.com/watch?v=2fC9thAys3c",
+        "https://www.youtube.com/watch?v=vGQynWezqoA"
+      ],
+      "source": [
+        {
+          "title": "PMAY-U 2.0 scheme guidelines page",
+          "url": "https://pmay-urban.gov.in/pmay-u-2.0-guidelines",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2024-09-01"
+        },
+        {
+          "title": "PMAY-U 2.0 eligibility and application gateway",
+          "url": "https://pmaymis.gov.in/pmaymis2_2024/PMAY_SURVEY/EligiblityCheck.aspx",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMAY-U 2.0 Operational Guidelines",
+          "url": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": "2024-09-01"
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Rechecked against the official September 2024 PMAY-U 2.0 Operational Guidelines and the live MoHUA scheme page, which also links the application portal and 2026 Angikaar guidance. For West Bengal (all other States), BLC/AHP funding is ₹1.50 lakh Central assistance plus minimum ₹1.00 lakh State share per unit, subject to State/project approval and minimum 25% beneficiary share. ISS eligibility is EWS/LIG/MIG with annual household income up to ₹3/6/9 lakh; 4% subsidy applies on the first ₹8 lakh of eligible home loan, with maximum actual release ₹1.80 lakh. The portal lists four verticals: BLC, AHP, ARH and ISS.",
+      "change_type": "benefit_changed",
+      "detected_change_summary_bn": "PMAY-U 2.0 নির্দেশিকা অনুযায়ী পশ্চিমবঙ্গের BLC/AHP-তে কেন্দ্র-রাজ্যের অংশ এবং ISS-এর ৪% সুদ ভর্তুকি ও সর্বোচ্চ ₹১.৮ লক্ষ সুবিধা আলাদা করে স্পষ্ট করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2024-09-01"
+    },
+    {
+      "id": "pmay-gramin",
+      "name_en": "Pradhan Mantri Awaas Yojana - Gramin",
+      "name_bn": "প্রধানমন্ত্রী আবাস যোজনা—গ্রামীণ",
+      "category": "central",
+      "dept": "Ministry of Rural Development, Government of India",
+      "description_bn": "গ্রামীণ এলাকার গৃহহীন পরিবার এবং কাঁচা বা জরাজীর্ণ ঘরে বসবাসকারী যোগ্য পরিবারকে মৌলিক সুবিধাসহ পাকা বাড়ি নির্মাণে সহায়তার কেন্দ্রীয় প্রকল্প।",
+      "benefit": "সমতল এলাকায় বাড়ি নির্মাণের জন্য ₹১.২০ লক্ষ এবং পাহাড়ি, দুর্গম ও নির্দিষ্ট এলাকায় ₹১.৩০ লক্ষ ইউনিট সহায়তা দেওয়ার বিধান রয়েছে। অন্যান্য সরকারি কর্মসূচির সঙ্গে সমন্বয় করে শৌচাগার, শ্রমদিবস ও মৌলিক পরিষেবার সুবিধাও যুক্ত হতে পারে।",
+      "eligibility": [
+        "গ্রামীণ এলাকার গৃহহীন পরিবার",
+        "কাঁচা বা জরাজীর্ণ ঘরে বসবাসকারী যোগ্য পরিবার",
+        "সরকারি সমীক্ষা, স্থায়ী অপেক্ষমাণ তালিকা বা Awaas+ যাচাইয়ের মাধ্যমে পরিবার নির্বাচন করা হয়",
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "documents": [
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "PMAY-G-তে সাধারণত সাধারণ ওয়েব-ফর্মের মাধ্যমে সরাসরি আবেদন নয়; সরকারি সমীক্ষা ও যাচাইয়ের মাধ্যমে সম্ভাব্য যোগ্য পরিবার চিহ্নিত করা হয়।",
+        "নাম ও যোগ্যতার অবস্থা জানতে স্থানীয় গ্রাম পঞ্চায়েত বা সংশ্লিষ্ট গ্রামীণ উন্নয়ন দপ্তরের সঙ্গে যোগাযোগ করুন।",
+        "যোগ্য পরিবার Awaas+ 2024 মোবাইল অ্যাপে Self-Survey করতে পারে; প্রাক্-নিবন্ধিত Surveyor-এর মাধ্যমে Assisted Survey-ও করা হয়। অ্যাপে Aadhaar-ভিত্তিক e-KYC ও নির্ধারিত household survey তথ্য নেওয়া হয়।",
+        "Awaas+ অ্যাপের সরকারি নির্দেশনা অনুসরণ করুন। Prokolpo Bondhu-তে PMAY-G আবেদন জমা হয় না; সুবিধাভোগীর অবস্থা স্থানীয় কর্তৃপক্ষ ও সরকারি PMAY-G ব্যবস্থায় যাচাই করুন।"
+      ],
+      "official_website": "https://pmayg.dord.gov.in/netiayHome/Home.aspx",
+      "official_scheme_url": "https://pmayg.dord.gov.in/netiayHome/about.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=EXpxsYNXHUI",
+        "https://www.youtube.com/watch?v=4eXC8tvwFG4"
+      ],
+      "source": [
+        {
+          "title": "PMAY-G official portal",
+          "url": "https://pmayg.dord.gov.in/netiayHome/Home.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMAY-G About Us",
+          "url": "https://pmayg.dord.gov.in/netiayHome/about.aspx",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Awaas+ 2024 Standard Operating Procedure",
+          "url": "https://pmayg.dord.gov.in/netiay/writereaddata/Circulars/SOP_AwaasPlus2024.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": "2024-12-27"
+        },
+        {
+          "title": "PMAY-G AwaasPlus 2024 Survey Information and Self/Assisted Survey SOPs",
+          "url": "https://pmayg.gov.in/infoapp.html",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMAY-G / AwaasPlus official portal referenced by Ministry of Rural Development",
+          "url": "https://pmayg.nic.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Ministry of Rural Development — Self-Surveys under PMAY-G",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082688&lang=2&reg=48",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2024-12-10"
+        },
+        {
+          "title": "Ministry of Rural Development — Introduction of AwaasPlus App under PMAY-G",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2152589&lang=2&reg=48",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2025-08-05"
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "Ministry of Rural Development-এর Awaas+ SOP ও PIB প্রকাশনা অনুযায়ী যোগ্য পরিবার Awaas+ 2024 app-এ Self-Survey করতে পারে এবং pre-registered Surveyor-এর মাধ্যমে Assisted Survey হয়। PMAY-G সাধারণ public web-form নয়। বর্তমান pmayg.dord.gov.in route-এ 401 এবং pmayg.nic.in route-এ automated check-এ 502 পাওয়া গেছে; সাধারণ Android browser-এ citizen access নিশ্চিত না হওয়া পর্যন্ত needs_review রাখা হয়েছে।",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "Awaas+ 2024-এর Self-Survey ও pre-registered Surveyor-এর Assisted Survey সম্পর্কে Ministry/PIB-এর সরকারি তথ্য যুক্ত করা হয়েছে; PMAY-G-কে সাধারণ online application form হিসেবে দেখানো হবে না। সরকারি portal-এর public access পরীক্ষা বাকি থাকায় needs_review রাখা হয়েছে।",
+      "last_updated": "2026-12-01",
+      "last_verified_at": "2026-12-01",
+      "start_date": "2016-04-01"
+    },
+    {
+      "id": "rupashree-prakalpa",
+      "name_en": "Rupashree Prakalpa",
+      "name_bn": "রূপশ্রী প্রকল্প",
+      "category": "west_bengal",
+      "dept": "Department of Women and Child Development and Social Welfare, Government of West Bengal",
+      "description_bn": "অর্থনৈতিকভাবে দুর্বল পরিবারের প্রাপ্তবয়স্ক মেয়ের প্রথম বিবাহের সময়ে এককালীন আর্থিক সহায়তা দেওয়ার পশ্চিমবঙ্গ সরকারের প্রকল্প।",
+      "benefit": "যোগ্য আবেদনকারী এককালীন ₹২৫,০০০ আর্থিক অনুদান পান।",
+      "eligibility": [
+        "আবেদনকারীর বয়স কমপক্ষে ১৮ বছর হতে হবে",
+        "আবেদন জমা দেওয়ার দিনে অবিবাহিত থাকতে হবে",
+        "প্রস্তাবিত বিবাহটি আবেদনকারীর প্রথম বিবাহ হতে হবে",
+        "পশ্চিমবঙ্গে জন্মগ্রহণকারী বা নির্ধারিত বাসিন্দা-সংক্রান্ত শর্ত পূরণ করতে হবে",
+        "পরিবারের বার্ষিক আয় ₹১.৫০ লক্ষের বেশি হওয়া যাবে না",
+        "প্রস্তাবিত পাত্রের বয়স কমপক্ষে ২১ বছর হতে হবে"
+      ],
+      "documents": [
+        "আবেদনকারীর বয়সের প্রমাণ: জন্মসনদ, ভোটার কার্ড, PAN, মাধ্যমিকের অ্যাডমিট, আধার বা স্বীকৃত স্কুল-লিভিং সার্টিফিকেটের যেকোনো একটি",
+        "অবিবাহিত থাকার স্ব-ঘোষণা",
+        "পরিবারের আয়ের স্ব-ঘোষণা",
+        "বাসস্থানের স্ব-ঘোষণা",
+        "আবেদনকারীর একক ব্যাংক অ্যাকাউন্টের পাসবুকের পৃষ্ঠা, যাতে নাম, অ্যাকাউন্ট নম্বর, ব্যাংকের ঠিকানা, IFSC ও MICR থাকে",
+        "প্রস্তাবিত বিবাহের প্রমাণ: বিবাহের নিমন্ত্রণপত্র, বিবাহ নিবন্ধনের নোটিশ অথবা স্ব-ঘোষণা",
+        "প্রস্তাবিত পাত্রের বয়সের প্রমাণ",
+        "আবেদনকারী ও প্রস্তাবিত পাত্রের রঙিন পাসপোর্ট-সাইজ ছবি"
+      ],
+      "application_process": [
+        "গ্রামীণ এলাকার আবেদনকারী BDO অফিস, পৌর এলাকার আবেদনকারী SDO অফিস এবং পৌরনিগম এলাকার আবেদনকারী Municipal Commissioner-এর অফিস থেকে বিনামূল্যে ফর্ম সংগ্রহ করুন",
+        "আবেদনপত্র পূরণ করে বয়স, অবিবাহিত অবস্থা, আয়, বাসস্থান, ব্যাংক, বিবাহ ও পাত্রের বয়সের প্রমাণ এবং উভয়ের ছবি সংযুক্ত করুন",
+        "প্রস্তাবিত বিবাহের তারিখের কমপক্ষে ৩০ দিন এবং সর্বোচ্চ ৬০ দিন আগে নিজ এলাকার BDO, SDO বা Municipal Commissioner-এর অফিসে আবেদন জমা দিন",
+        "রসিদ/স্বীকৃতি ও আবেদন নম্বর সংগ্রহ করুন",
+        "কর্তৃপক্ষের যাচাই ও অনুমোদনের পর অনুদান আবেদনকারীর নিজের একক ব্যাংক অ্যাকাউন্টে DBT-র মাধ্যমে দেওয়া হয়"
+      ],
+      "official_website": "https://wcdsw.wb.gov.in/",
+      "official_scheme_url": "https://uttardinajpur.gov.in/rupashree-prakalpa/",
+      "apply_online_url": "",
+      "form_pdf_url": "https://bsk.wb.gov.in/download/RupashreeApplicationForm.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=1R8gf2MUi-I",
+        "https://www.youtube.com/watch?v=rqBgvRhZDas"
+      ],
+      "source": [
+        {
+          "title": "Rupashree Prakalpa - Uttar Dinajpur District, Government of West Bengal",
+          "url": "https://uttardinajpur.gov.in/rupashree-prakalpa/",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Rupashree Prakalpa official FAQ",
+          "url": "https://wbrupashree.gov.in/admin/searchapplicant_public/User_manual/faq_eng",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Rupashree official application form",
+          "url": "https://rupashree.wb.gov.in/download-file?enc=eyJpdiI6Inpva2p5N3FDRVRCK2hvR0lhVEIrNVE9PSIsInZhbHVlIjoiZGNhUW81bW9UbnVRdzNudW9aVG5PRVd3RUlmWTl4dVJmeUlMV0EvVlIxZTlEb2s3YmcxYnVFRjF6RGtoT1VjSWZtdGhrVm9JK0dYOHBhRVVhMVZIMWpzbkYzbHRvZldlYVAvaHF2UkJ4R0E9IiwibWFjIjoiNTMwOTg4MTUwODU0OTI0YTUxNmEwMzA1YjFhYjQwNGI2NzExNzY2ZTk0YTAwNDNjNzE5MGI5Mjk3M2QxNjQ3MyIsInRhZyI6IiJ9",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Re-verified against the Government of West Bengal district operational page and official FAQ. Eligibility: applicant 18+, unmarried, first marriage; born in WB or resident for 5 years or parents permanent residents; family income up to ₹1.5 lakh; groom 21+; applicant must have a sole-holder active bank account. Benefit remains a one-time ₹25,000. The district page specifies offline submission 30–60 days before the proposed marriage; therefore the previous direct online-application URL was removed from apply_online_url rather than presenting it as the confirmed application route.",
+      "change_type": "process_changed",
+      "detected_change_summary_bn": "সরকারি জেলা নির্দেশিকা অনুযায়ী অনলাইন আবেদন বলে দেখানোর পরিবর্তে BDO/SDO/পৌরনিগমে বিনামূল্যে ফর্ম সংগ্রহ ও বিবাহের ৩০–৬০ দিন আগে অফলাইন জমার প্রক্রিয়া, সময়সীমা এবং পূর্ণ নথি-তালিকা যুক্ত করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2018-04-01"
+    },
+    {
+      "id": "west-bengal-bhabishyat-credit-card",
+      "name_en": "West Bengal Bhabishyat Credit Card Scheme",
+      "name_bn": "পশ্চিমবঙ্গ ভবিষ্যৎ ক্রেডিট কার্ড প্রকল্প",
+      "category": "west_bengal",
+      "dept": "Micro, Small and Medium Enterprises and Textiles Department, Government of West Bengal",
+      "description_bn": "যোগ্য উদ্যোক্তাকে নতুন বা বিদ্যমান আয়সৃষ্টিকারী ক্ষুদ্র উদ্যোগের জন্য ঋণ সহায়তা দেওয়ার পশ্চিমবঙ্গ সরকারের প্রকল্প।",
+      "benefit": "যোগ্য প্রকল্পে সর্বোচ্চ ₹৫ লক্ষ পর্যন্ত ঋণ; পশ্চিমবঙ্গ সরকারের প্রকাশিত scheme summary অনুযায়ী ১০% margin-money subsidy (সরকারি গেজেট অনুযায়ী সর্বোচ্চ ₹২৫,০০০) এবং ব্যাংকের মাধ্যমে বছরে ৪% সুদে ঋণ সুবিধা। জামানত/গ্যারান্টর ছাড়াই ঋণের বিধান রয়েছে; চূড়ান্ত অনুমোদন ব্যাংকের appraisal সাপেক্ষ।",
+      "eligibility": [
+        "ভারতীয় নাগরিক হতে হবে এবং পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হতে হবে",
+        "বয়স ১৮–৫৫ বছর—বর্তমান WB State Portal-এ এই সীমা প্রকাশিত; তবে ২০২৩ সালের মূল গেজেটে ১৮–৪৫ বছর লেখা আছে, তাই আবেদনকালে পোর্টাল/দপ্তরের বর্তমান বিজ্ঞপ্তি যাচাই জরুরি",
+        "একটি পরিবার (নিজে ও spouse) থেকে একজন আবেদনকারী",
+        "নতুন বা বিদ্যমান উৎপাদন, পরিষেবা, ট্রেডিং/ব্যবসা বা কৃষিভিত্তিক আয়সৃষ্টিকারী প্রকল্প হতে হবে",
+        "কেন্দ্র/রাজ্য সরকার বা সরকারি সংস্থার কর্মী এবং তাঁদের পরিবারের সদস্যরা মূল গেজেট অনুযায়ী অযোগ্য",
+        "ব্যাংক/আর্থিক প্রতিষ্ঠানের ঋণখেলাপি আবেদনকারী অযোগ্য"
+      ],
+      "documents": [
+        "আধার",
+        "পশ্চিমবঙ্গে বসবাসের প্রমাণ",
+        "ব্যবসায়িক/প্রকল্প প্রস্তাব",
+        "ব্যাংক ও প্রকল্পের জন্য পোর্টালে চাওয়া অতিরিক্ত নথি"
+      ],
+      "application_process": [
+        "সরকারি Bhabishyat Credit Card পোর্টাল খুলুন",
+        "নতুন বা বিদ্যমান আয়সৃষ্টিকারী প্রকল্পের বিবরণসহ অনলাইন আবেদন পূরণ করুন",
+        "আধার, বাসস্থানের প্রমাণ, প্রকল্প প্রস্তাব এবং পোর্টালে চাওয়া নথি জমা দিন",
+        "প্রাথমিক স্ক্রিনিং/সংশ্লিষ্ট কমিটির sponsorship প্রক্রিয়া সম্পন্ন হতে দিন",
+        "ব্যাংক প্রকল্প মূল্যায়ন ও ঋণ অনুমোদনের সিদ্ধান্ত নেবে; অনুমোদনের পর subsidy ও ঋণের অর্থ ছাড়ের প্রক্রিয়া হবে"
+      ],
+      "official_website": "https://bccs.wb.gov.in/",
+      "official_scheme_url": "https://bccs.wb.gov.in/scheme",
+      "apply_online_url": "https://bccs.wb.gov.in/apply_online",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=9Wzw8jR2vtE",
+        "https://www.youtube.com/watch?v=C7yd8wfKqo4"
+      ],
+      "source": [
+        {
+          "title": "Bhabisyat Credit Card Scheme - Government of West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-bhabisyat.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2025-07-17"
+        },
+        {
+          "title": "West Bengal Bhabishyat Credit Card Scheme Notification - Kolkata Gazette, 30 March 2023",
+          "url": "https://wbmsme.gov.in/sites/all/themes/anonymous/pdf/notification_msmet_credit_card.pdf",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2023-03-30"
+        },
+        {
+          "title": "Bhabishyat Credit Card official portal",
+          "url": "https://bccs.wb.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "Current WB State Portal (last updated 17-07-2025) states age 18–55, permanent WB residence, loan up to ₹5 lakh, margin money subsidy and 4% interest. The original Gazette notification dated 30-03-2023 instead specifies age 18–45, residence in WB for at least 10 years, one person per family (self and spouse), 10% margin subsidy capped at ₹25,000, and no family-income bar. Because the live State Portal and original Gazette differ on key eligibility/benefit details, the record is conservatively marked needs_review pending a later formal amendment/notification. Do not use the age/domicile rule as finally settled until confirmed from current scheme portal/SOP or a superseding Gazette.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "পশ্চিমবঙ্গ সরকারের State Portal ও ২০২৩ সালের মূল গেজেটে বয়স/বাসস্থানের শর্তে অমিল পাওয়া গেছে; গেজেটের subsidy cap ও eligibility শর্ত যুক্ত করে রেকর্ডটি needs_review করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2023-04-01"
+    },
+    {
+      "id": "pm-vishwakarma",
+      "name_en": "PM Vishwakarma",
+      "name_bn": "পিএম বিশ্বকর্মা",
+      "category": "central",
+      "dept": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+      "description_bn": "হাত ও প্রথাগত সরঞ্জাম ব্যবহার করে কাজ করা ১৮টি নির্ধারিত পেশার ঐতিহ্যবাহী কারিগর ও শিল্পীদের পরিচয়, দক্ষতা, আধুনিক সরঞ্জাম, ঋণ ও বাজার সহায়তা দেওয়ার কেন্দ্রীয় প্রকল্প।",
+      "benefit": "যোগ্য কারিগর PM Vishwakarma Certificate ও ID Card, ৫–৭ দিনের Basic এবং ১৫ দিন বা তার বেশি Advanced Skill Training-এ দৈনিক ₹৫০০ ভাতা, Basic Training শুরুর সময় সর্বোচ্চ ₹১৫,০০০ toolkit e-voucher, জামানতবিহীন সর্বোচ্চ ₹৩ লক্ষ Enterprise Development Loan (₹১ লক্ষ ও ₹২ লক্ষের দুই tranche; ৫% সুদ), যোগ্য ডিজিটাল লেনদেনে প্রতি লেনদেনে ₹১ (মাসে সর্বোচ্চ ১০০টি) এবং marketing support পেতে পারেন।",
+      "eligibility": [
+        "আবেদনকারীর বয়স নিবন্ধনের দিনে কমপক্ষে ১৮ বছর হতে হবে; সর্বোচ্চ বয়সসীমা নেই",
+        "নিজ হাতে ও সরঞ্জাম ব্যবহার করে সরকারি তালিকাভুক্ত ১৮টি ঐতিহ্যবাহী পেশার একটিতে অসংগঠিত ক্ষেত্রে কাজ করতে হবে",
+        "একটি পরিবার থেকে সাধারণত একজন সদস্য সুবিধা পেতে পারেন; পরিবার বলতে স্বামী, স্ত্রী ও অবিবাহিত সন্তান বোঝায়",
+        "সরকারি কর্মচারী এবং তাঁদের পরিবারের সদস্যরা অযোগ্য",
+        "গত ৫ বছরে PMEGP, PM SVANidhi বা Mudra-র মতো নির্দিষ্ট স্বনিযুক্তি/ঋণ প্রকল্পের সুবিধা নেওয়ার ক্ষেত্রে scheme guideline-এর exclusion প্রযোজ্য; সম্পূর্ণ ঋণ পরিশোধের পর guideline-এ উল্লিখিত ব্যতিক্রম/শর্ত প্রযোজ্য"
+      ],
+      "documents": [
+        "আধার কার্ড ও আধার-সংযুক্ত মোবাইল নম্বর",
+        "ব্যাংক অ্যাকাউন্টের তথ্য",
+        "পরিবার ও পেশা/কারিগরি কাজের বিবরণ",
+        "CSC-তে Aadhaar OTP ও biometric authentication-এর জন্য আবেদনকারীকে উপস্থিত থাকতে হবে"
+      ],
+      "application_process": [
+        "নিকটবর্তী Common Service Centre বা CSC-তে যোগাযোগ করুন",
+        "CSC অপারেটরের মাধ্যমে PM Vishwakarma পোর্টালে নিবন্ধন শুরু করুন",
+        "আধার-সংযুক্ত মোবাইল নম্বর দিয়ে OTP এবং বায়োমেট্রিক প্রমাণীকরণ সম্পন্ন করুন",
+        "পেশা, পরিবার ও ব্যাংক সংক্রান্ত তথ্য প্রদান করুন",
+        "গ্রাম পঞ্চায়েত বা নগর সংস্থা এবং পরবর্তী প্রশাসনিক যাচাই সম্পন্ন হওয়ার অপেক্ষা করুন"
+      ],
+      "official_website": "https://pmvishwakarma.gov.in/",
+      "official_scheme_url": "https://pmvishwakarma.gov.in/Home/FAQ",
+      "apply_online_url": "",
+      "form_pdf_url": "https://www.pmvishwakarma.gov.in/CDN/MiscFiles/Registration%20e-Booklet.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=W-GbTraeKV8",
+        "https://www.youtube.com/watch?v=Zi4Ywb7vOAY"
+      ],
+      "source": [
+        {
+          "title": "Ministry of MSME Annual Report 2025-26 - PM Vishwakarma",
+          "url": "https://www.msme.gov.in/static/uploads/2026/05/1bfda06b460e72543530b40817573495.pdf?v=1790320973",
+          "source_type": "official_pdf",
+          "published_or_updated_date": "2026-05-01"
+        },
+        {
+          "title": "Ministry of MSME - PM Vishwakarma FAQ",
+          "url": "https://www.ideas.msme.gov.in/Ministry-of-MSME/skills%2Cloan%2Ccredit_guarantee%2CPM-atmnirbhar-Economic-Package%2Celigibility_criteria%2Cguidelines_Schemes/query_questions_FAQs.htm",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM Vishwakarma official portal",
+          "url": "https://pmvishwakarma.gov.in/",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM Vishwakarma CSC Registration e-Booklet",
+          "url": "https://www.pmvishwakarma.gov.in/CDN/MiscFiles/Registration%20e-Booklet.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Updated against the Ministry of MSME Annual Report 2025-26 and Ministry FAQ. The current report confirms training stipend ₹500/day, toolkit e-voucher up to ₹15,000, collateral-free loans up to ₹3 lakh in two tranches at 5%, and digital transaction incentive ₹1 per eligible transaction up to 100 monthly. The FAQ confirms the 18 trades, minimum age 18 with no upper age limit, and other exclusions. Registration is CSC-led with Aadhaar authentication; no direct self-service application URL is asserted.",
+      "change_type": "benefit_changed",
+      "detected_change_summary_bn": "২০২৫–২৬ সালের MSME মন্ত্রকের বার্ষিক প্রতিবেদন অনুযায়ী ঋণের tranche, ৫% সুদ, training stipend, toolkit e-voucher ও digital transaction incentive-এর পরিমাণ হালনাগাদ করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2023-09-17"
+    },
+    {
+      "id": "aikyashree-scholarship",
+      "name_en": "Aikyashree Scholarships",
+      "name_bn": "ঐক্যশ্রী বৃত্তি",
+      "category": "west_bengal",
+      "dept": "Minority Affairs and Madrasah Education Department, Government of West Bengal",
+      "description_bn": "সংখ্যালঘু সম্প্রদায়ের মেধাবী ও আর্থিকভাবে দুর্বল ছাত্রছাত্রীদের প্রি-ম্যাট্রিক, পোস্ট-ম্যাট্রিক ও মেরিট-কাম-মিনস বৃত্তি।",
+      "benefit": "শিক্ষার স্তর ও বৃত্তির ধরন অনুযায়ী ভর্তি, টিউশন ও রক্ষণাবেক্ষণ সহায়তা দেওয়া হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হতে হবে",
+        "স্বীকৃত সংখ্যালঘু সম্প্রদায়ভুক্ত হতে হবে",
+        "স্বীকৃত শিক্ষা প্রতিষ্ঠানে অধ্যয়ন করতে হবে",
+        "Pre-matric/Post-matric-এর জন্য আগের পরীক্ষায় কমপক্ষে ৫০% নম্বর এবং বার্ষিক পারিবারিক আয় সর্বোচ্চ ₹২ লক্ষ—সরকারি রাজ্য FAQ অনুযায়ী",
+        "Merit-cum-Means-এর জন্য কারিগরি/পেশাগত কোর্সে ভর্তি, আগের উচ্চমাধ্যমিক/স্নাতক পরীক্ষায় কমপক্ষে ৫০% নম্বর এবং বার্ষিক পারিবারিক আয় সর্বোচ্চ ₹২.৫০ লক্ষ—সরকারি রাজ্য FAQ অনুযায়ী"
+      ],
+      "documents": [
+        "মার্কশিট",
+        "আয়ের শংসাপত্র",
+        "ব্যাংক তথ্য",
+        "বাসিন্দা ও সংখ্যালঘু পরিচয় নথি"
+      ],
+      "application_process": [
+        "আবেদনের আগে WBMDFC-এর বর্তমান Aikyashree/NSP-WB নির্দেশিকা ও সংশ্লিষ্ট academic year-এর notice যাচাই করুন।",
+        "২০২৬–২৭ শিক্ষাবর্ষের জন্য Hooghly Mohsin College-এর ২৩ নভেম্বর ২০২৬-এর notice-এ https://nspwb.wbmdfc.org/ পোর্টাল নির্দেশ করা হয়েছে; আবেদন করার আগে পোর্টালে বর্তমান notice ও deadline দেখুন।",
+        "প্রযোজ্য scholarship component ও Fresh/Renewal category নির্বাচন করে পোর্টালের নির্দেশ অনুযায়ী তথ্য পূরণ করুন।",
+        "Bangla Sahayata Kendra-তে Aikyashree application সহায়তা পরিষেবা তালিকাভুক্ত আছে; প্রয়োজনে নিকটস্থ BSK বা WBMDFC-এর সঙ্গে যোগাযোগ করুন।",
+        "আবেদন জমা দেওয়ার পর Application ID সংরক্ষণ করুন এবং সংশ্লিষ্ট সরকারি পোর্টালের Track Application নির্দেশনা অনুসরণ করুন।"
+      ],
+      "official_website": "https://www.wbmdfc.net/",
+      "official_scheme_url": "https://wb.gov.in/duare_sarkar/Aikyashree.pdf",
+      "apply_online_url": "https://nspwb.wbmdfc.org/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=Bnq6tWtIbOI",
+        "https://www.youtube.com/watch?v=vWTizhwIOaw"
+      ],
+      "source": [
+        {
+          "title": "Government of West Bengal - Aikyashree eligibility and application tracking FAQ",
+          "url": "https://wb.gov.in/duare_sarkar/Aikyashree.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Bangla Sahayata Kendra — Services Catalogue (includes Aikyashree application service)",
+          "url": "https://bsk.wb.gov.in/v3_services?lang=en",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "West Bengal Minorities' Development & Finance Corporation",
+          "url": "https://www.wbmdfc.net/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Aikyashree Scholarship 2026-27 Portal — current applicant route corroborated by Hooghly Mohsin College notice",
+          "url": "https://nspwb.wbmdfc.org/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Bangla Sahayata Kendra — Government Scheme Catalogue",
+          "url": "https://bsk.wb.gov.in/v3_all-schemes",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Bangla Sahayata Kendra service notification 352-CS/2020 (14 October 2020)",
+          "url": "https://bsk.wb.gov.in/download/BSK%20Notification_352-CS_2020%20dated%2014-10-2020.pdf",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2020-10-14"
+        },
+        {
+          "title": "Hooghly Mohsin College — Aikyashree Scholarship 2026-27 application notice",
+          "url": "https://hooghlymohsincollege.ac.in/wp-content/uploads/2026/11/AIKYASHREE-SCHOLARSHIP-2026-2027.pdf",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2026-11-23"
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "Hooghly Mohsin College-এর 23.11.2026 তারিখের notice-এ Aikyashree 2026–27 application-এর জন্য nspwb.wbmdfc.org দেওয়া হয়েছে। BSK-র বর্তমান service catalogue-এ Aikyashree application transaction service হিসেবে তালিকাভুক্ত। তবে WBMDFC-এর current-cycle notice সরাসরি পাওয়া যায়নি এবং portal automated check-এ 403 দিয়েছে। WBMDFC-এর confirmation ও সাধারণ ব্যবহারকারীর portal access নিশ্চিত না হওয়া পর্যন্ত needs_review রাখা হয়েছে।",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "Aikyashree-র বর্তমান NSP-WB URL-কে ২০২৬–২৭ শিক্ষাবর্ষের একটি কলেজের সরকারি notice দিয়ে corroborate করা হয়েছে; BSK-র বর্তমান service catalogue ও Chief Secretary notification যোগ করা হয়েছে। WBMDFC-এর সরাসরি current-cycle circular এবং portal access নিশ্চিত না হওয়ায় needs_review বজায় রাখা হয়েছে।",
+      "last_updated": "2026-12-01",
+      "last_verified_at": "2026-12-01",
+      "start_date": "2019-04-01"
+    },
+    {
+      "id": "atal-pension-yojana",
+      "name_en": "Atal Pension Yojana",
+      "name_bn": "অটল পেনশন যোজনা",
+      "category": "central",
+      "dept": "Pension Fund Regulatory and Development Authority, Government of India",
+      "description_bn": "অসংগঠিত ক্ষেত্রসহ যোগ্য নাগরিকের বার্ধক্যে নিশ্চিত মাসিক পেনশনের অবদানভিত্তিক প্রকল্প।",
+      "benefit": "৬০ বছর বয়সের পরে অবদান অনুযায়ী মাসে ₹১,০০০, ₹২,০০০, ₹৩,০০০, ₹৪,০০০ বা ₹৫,০০০ নিশ্চিত ন্যূনতম পেনশন; subscriber-এর মৃত্যুর পরে spouse একই পেনশন পান এবং উভয়ের মৃত্যুর পরে nominee pension wealth পান।",
+      "eligibility": [
+        "ভারতীয় নাগরিক হতে হবে",
+        "যোগদানের সময় বয়স ১৮ থেকে ৪০ বছরের মধ্যে হতে হবে",
+        "ব্যাংক বা Department of Posts-এ savings bank account থাকতে হবে",
+        "১ অক্টোবর ২০২২ থেকে যিনি income-tax payer বা আগে income-tax payer ছিলেন, তিনি নতুন APY account খুলতে পারবেন না"
+      ],
+      "documents": [
+        "APY registration form",
+        "সঞ্চয়ী অ্যাকাউন্ট",
+        "KYC/আধার",
+        "মোবাইল নম্বর",
+        "নমিনির তথ্য"
+      ],
+      "application_process": [
+        "ব্যাংক শাখা বা ডাকঘর থেকে APY Registration Form সংগ্রহ করুন অথবা PFRDA-র eAPY সুবিধা ব্যবহার করুন",
+        "পাঁচটি guaranteed monthly pension স্তরের মধ্যে একটি নির্বাচন করুন",
+        "ব্যাংক/ডাকঘর account, KYC, spouse ও nominee-এর তথ্য দিন",
+        "নির্ধারিত contribution monthly, quarterly বা half-yearly auto-debit-এর জন্য সম্মতি দিন",
+        "নিবন্ধনের acknowledgement সংরক্ষণ করুন"
+      ],
+      "official_website": "https://pfrda.org.in/",
+      "official_scheme_url": "https://pfrda.org.in/schemes/atal-pension-yojana-apy",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=8jGf_ywSjoo",
+        "https://www.youtube.com/watch?v=0_OG-vxehjs"
+      ],
+      "source": [
+        {
+          "title": "Atal Pension Yojana - PFRDA",
+          "url": "https://pfrda.org.in/web/pfrda/schemes/atal-pension-yojana-apy",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Atal Pension Yojana - Department of Financial Services",
+          "url": "https://financialservices.gov.in/atal-pension-yojana-apy",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "APY FAQs - PFRDA",
+          "url": "https://www.pfrda.org.in/w/faqs/atal-pension-yojana",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Re-verified against current PFRDA and Department of Financial Services pages. Indian citizens aged 18–40 with a savings bank/post-office account may join; persons who are or have been income-tax payers are excluded from new enrolment from 01-10-2022. The five guaranteed pension levels, spouse continuation and nominee pension-wealth benefit are stated by PFRDA. Contributions may be monthly, quarterly or half-yearly; bank/post-office form or eAPY route is available.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "PFRDA-র বর্তমান তথ্য অনুযায়ী spouse-এর pension continuation, nominee-র pension wealth, contribution frequency এবং eAPY-র মাধ্যমে যোগদানের পথ স্পষ্ট করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2015-06-01"
+    },
+    {
+      "id": "jai-johar",
+      "name_en": "Jai Johar Scheme",
+      "name_bn": "জয় জোহার প্রকল্প",
+      "category": "west_bengal",
+      "dept": "Tribal Development Department, Government of West Bengal",
+      "description_bn": "৬০ বছর বা তার বেশি বয়সী অর্থনৈতিকভাবে দুর্বল ST প্রবীণদের মাসিক পেনশন প্রকল্প।",
+      "benefit": "যোগ্য ST প্রবীণকে মাসিক পেনশন DBT-র মাধ্যমে দেওয়া হয়; বর্তমান অফিসিয়াল পেজে নির্দিষ্ট পরিমাণ স্পষ্ট নয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের বাসিন্দা এবং Scheduled Tribe (ST) সম্প্রদায়ভুক্ত হতে হবে",
+        "আবেদনের তারিখে বয়স কমপক্ষে ৬০ বছর হতে হবে",
+        "অন্য কোনো social-security বা সরকারি pension গ্রহণকারী হওয়া যাবে না",
+        "আবেদনকারীর নিজের নামে ব্যাংক অ্যাকাউন্ট থাকতে হবে"
+      ],
+      "documents": [
+        "পাসপোর্ট-সাইজ ছবি",
+        "আবেদনকারীর ST certificate; তা না থাকলে FAQ-তে উল্লিখিত শর্তে পিতৃসূত্রের আত্মীয়ের caste/tribe certificate",
+        "Digital Ration Card",
+        "EPIC/Voter ID",
+        "স্ব-প্রত্যয়িত বাসস্থান/ঠিকানার প্রমাণ",
+        "ব্যাংক passbook-এর কপি",
+        "বয়সের প্রমাণ"
+      ],
+      "application_process": [
+        "গ্রামীণ এলাকার আবেদনকারী BDO অফিসে, পৌর/নোটিফায়েড এলাকার আবেদনকারী SDO অফিসে এবং Kolkata Municipal Corporation এলাকার আবেদনকারী Municipal Commissioner-এর অফিসে যোগাযোগ করুন",
+        "বিনামূল্যে আবেদন ফর্ম সংগ্রহ করে প্রয়োজনীয় নথি জমা দিন; সরকারি FAQ-তে jaibangla.wb.gov.in-এর online application route-ও উল্লেখ আছে",
+        "স্থানীয় প্রশাসন ও সংশ্লিষ্ট welfare department-এর যাচাই সম্পন্ন হতে দিন",
+        "অনুমোদনের পরে পেনশন সরাসরি আবেদনকারীর ব্যাংক অ্যাকাউন্টে DBT-র মাধ্যমে জমা হয়"
+      ],
+      "official_website": "https://adibasikalyan.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-jai-johar-old-age-pensionfor-st-communities.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=-XiXBDgSKyI"
+      ],
+      "source": [
+        {
+          "title": "Jai Johar Scheme - Government of West Bengal",
+          "url": "https://wb.gov.in/government-schemes-details-jai-johar-old-age-pensionfor-st-communities.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-06-26"
+        },
+        {
+          "title": "FAQ for Toposili Bandhu and Jai Johar - Government of West Bengal",
+          "url": "https://wb.gov.in/duare_sarkar/CCSJJT.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Jai Bangla pension portal - Government of West Bengal",
+          "url": "https://jaibangla.wb.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "Current West Bengal scheme page (last updated 26-06-2026) confirms ST status, West Bengal residence, age 60+, economic vulnerability, exclusion for similar pension and application through GP/ULB/BDO/District Welfare Office/CSC with DBT, but does not state a numerical pension amount. An older official West Bengal FAQ states ₹1,000 per month paid bi-monthly and gives detailed documents/application routes including Jaibangla portal. Because the current 2026 page omits the amount and the FAQ is older, the record is marked needs_review; ₹1,000 is not asserted as a confirmed current rate.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "বর্তমান WB scheme page ও পুরনো সরকারি FAQ-র মধ্যে pension amount-এর তথ্যের পার্থক্য চিহ্নিত করা হয়েছে; আবেদনপথ ও নথি হালনাগাদ করে বর্তমান হার নিশ্চিত না হওয়ায় needs_review করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2020-04-01"
+    },
+    {
+      "id": "pradhan-mantri-jan-dhan-yojana",
+      "name_en": "Pradhan Mantri Jan-Dhan Yojana",
+      "name_bn": "প্রধানমন্ত্রী জনধন যোজনা",
+      "category": "central",
+      "dept": "Department of Financial Services, Ministry of Finance, Government of India",
+      "description_bn": "ব্যাংকিং পরিষেবা থেকে বঞ্চিত মানুষকে basic savings account, DBT, remittance, credit, insurance ও pension ব্যবস্থার সঙ্গে যুক্ত করার কর্মসূচি।",
+      "benefit": "যোগ্য ব্যক্তি basic savings account, RuPay card, DBT এবং যোগ্যতা অনুযায়ী overdraft, বিমা ও pension-linked সুবিধা পেতে পারেন।",
+      "eligibility": [
+        "যোগ্য ভারতীয় নাগরিক",
+        "ব্যাংকের KYC নিয়ম পূরণ করতে হবে",
+        "নাবালকের ক্ষেত্রে minor-account নিয়ম প্রযোজ্য"
+      ],
+      "documents": [
+        "আধার বা ব্যাংক অনুমোদিত KYC নথি",
+        "ঠিকানার প্রমাণ, যেখানে প্রয়োজন",
+        "ছবি, যেখানে প্রয়োজন",
+        "মোবাইল নম্বর"
+      ],
+      "application_process": [
+        "ব্যাংক শাখা বা Bank Mitra-র কাছে যান",
+        "PMJDY/Basic Savings form পূরণ করুন",
+        "KYC নথি জমা দিন",
+        "অ্যাকাউন্ট খোলার পরে Aadhaar/mobile/DBT seeding যাচাই করুন"
+      ],
+      "official_website": "https://pmjdy.gov.in/",
+      "official_scheme_url": "https://pmjdy.gov.in/scheme",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=Y9MxlC8DjpU",
+        "https://www.youtube.com/watch?v=2zlLPMPY3tA"
+      ],
+      "source": [
+        {
+          "title": "PMJDY Scheme Page",
+          "url": "https://pmjdy.gov.in/scheme",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMJDY About",
+          "url": "https://www.pmjdy.gov.in/about",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Classified as a financial inclusion service; account opening is through banks/BCs.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "2026-07-15",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2014-08-28"
+    },
+    {
+      "id": "pradhan-mantri-matru-vandana-yojana",
+      "name_en": "Pradhan Mantri Matru Vandana Yojana",
+      "name_bn": "প্রধানমন্ত্রী মাতৃ বন্দনা যোজনা",
+      "category": "central",
+      "dept": "Ministry of Women and Child Development, Government of India",
+      "description_bn": "যোগ্য গর্ভবতী ও স্তন্যদানকারী মহিলাদের মাতৃত্বকালীন আর্থিক সহায়তার প্রকল্প।",
+      "benefit": "প্রথম সন্তানের জন্য ₹৫,০০০ এবং দ্বিতীয় সন্তান মেয়ে হলে ₹৬,০০০ DBT সহায়তা।",
+      "eligibility": [
+        "সামাজিক ও অর্থনৈতিকভাবে পিছিয়ে থাকা বা প্রান্তিক গর্ভবতী/স্তন্যদানকারী মহিলা",
+        "SC/ST, ৪০%+ প্রতিবন্ধী, BPL, PM-JAY, e-Shram, PM-KISAN মহিলা কৃষক, MGNREGA Job Card বা NFSA-সহ সরকার নির্ধারিত শ্রেণি",
+        "বার্ষিক পারিবারিক নিট আয় ₹৮ লক্ষের কম, যেখানে প্রযোজ্য"
+      ],
+      "documents": [
+        "আধার",
+        "মোবাইল নম্বর",
+        "ব্যাংক/ডাকঘর অ্যাকাউন্ট",
+        "MCP রেকর্ড",
+        "গর্ভাবস্থা, জন্ম ও টিকাকরণের প্রমাণ",
+        "যোগ্যতা-শ্রেণির নথি"
+      ],
+      "application_process": [
+        "Anganwadi Worker, ASHA বা স্বাস্থ্যকর্মীর সঙ্গে যোগাযোগ করুন",
+        "PMMVY নিবন্ধন ও আধার যাচাই সম্পন্ন করুন",
+        "গর্ভাবস্থা, ব্যাংক ও যোগ্যতা তথ্য দিন",
+        "Milestone অনুযায়ী নথি আপডেট করুন"
+      ],
+      "official_website": "https://pmmvy.wcd.gov.in/",
+      "official_scheme_url": "https://www.spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna",
+      "apply_online_url": "https://pmmvy.wcd.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=s4eRlIcZBdk",
+        "https://www.youtube.com/watch?v=Nq7ey2_CTj0",
+        "https://www.youtube.com/watch?v=xTf1npLc63I"
+      ],
+      "source": [
+        {
+          "title": "PMMVY official scheme page",
+          "url": "https://www.spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMMVY FAQ",
+          "url": "https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Current benefit amounts and eligibility categories verified.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2017-01-01"
+    },
+    {
+      "id": "pradhan-mantri-suraksha-bima-yojana",
+      "name_en": "Pradhan Mantri Suraksha Bima Yojana",
+      "name_bn": "প্রধানমন্ত্রী সুরক্ষা বিমা যোজনা",
+      "category": "central",
+      "dept": "Department of Financial Services, Ministry of Finance, Government of India",
+      "description_bn": "ব্যাংক বা ডাকঘর অ্যাকাউন্টধারীদের অল্প প্রিমিয়ামে দুর্ঘটনাজনিত মৃত্যু ও প্রতিবন্ধিতার বিমা।",
+      "benefit": "এক বছরের renewable personal accident cover: দুর্ঘটনাজনিত মৃত্যু বা সম্পূর্ণ ও স্থায়ী অক্ষমতায় ₹২ লক্ষ; নির্ধারিত আংশিক স্থায়ী অক্ষমতায় ₹১ লক্ষ। বার্ষিক premium ₹২০, যা সম্মতিপ্রাপ্ত bank/post-office account থেকে auto-debit হয়।",
+      "eligibility": [
+        "অংশগ্রহণকারী ব্যাংক বা ডাকঘরের individual savings account holder হতে হবে",
+        "বয়স ১৮ থেকে ৭০ বছরের মধ্যে হতে হবে",
+        "নির্ধারিত enrollment form/consent দিতে হবে এবং premium auto-debit অনুমোদন করতে হবে",
+        "একাধিক ব্যাংক/ডাকঘর account থাকলেও একজন ব্যক্তি একটি account-এর মাধ্যমেই scheme cover নিতে পারবেন"
+      ],
+      "documents": [
+        "সম্মতি ও ঘোষণা ফর্ম",
+        "সঞ্চয়ী অ্যাকাউন্ট",
+        "KYC/আধার",
+        "নমিনির তথ্য"
+      ],
+      "application_process": [
+        "অংশগ্রহণকারী ব্যাংক বা ডাকঘর শাখা, internet banking অথবা mobile banking-এর মাধ্যমে PMSBY-তে যোগদানের বিকল্প নির্বাচন করুন",
+        "নির্ধারিত enrollment/consent form পূরণ করে nominee তথ্য দিন",
+        "বার্ষিক ₹২০ premium auto-debit-এর অনুমতি দিন",
+        "Enrollment acknowledgement ও policy/cover details সংরক্ষণ করুন",
+        "Cover সাধারণত ১ জুন থেকে পরের বছরের ৩১ মে পর্যন্ত; delayed enrolment/renewal নির্ধারিত premium-এ সম্ভব"
+      ],
+      "official_website": "https://jansuraksha.gov.in/",
+      "official_scheme_url": "https://jansuraksha.gov.in/Files/PMSBY/English/Rules.pdf",
+      "apply_online_url": "",
+      "form_pdf_url": "https://jansuraksha.gov.in/Files/PMSBY/English/ApplicationForm.pdf",
+      "video_url": [
+        "https://www.youtube.com/watch?v=BtAbsEX9xy0",
+        "https://www.youtube.com/watch?v=FeJbXTBNrBY"
+      ],
+      "source": [
+        {
+          "title": "Pradhan Mantri Suraksha Bima Yojana - Department of Financial Services",
+          "url": "https://financialservices.gov.in/pmsby",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMSBY Rules - Jan Suraksha",
+          "url": "https://jansuraksha.gov.in/Files/PMSBY/English/Rules.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMSBY Application Form - Jan Suraksha",
+          "url": "https://jansuraksha.gov.in/Files/PMSBY/English/ApplicationForm.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Re-verified against the Department of Financial Services current PMSBY page and official Jan Suraksha documents. Current DFS page states ₹20 annual premium, age 18–70, one-year cover from 1 June to 31 May, ₹2 lakh for accidental death/defined total disability and ₹1 lakh for defined partial disability. This is accident cover only; it does not reimburse hospitalization expenses.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "অর্থ মন্ত্রকের বর্তমান PMSBY পেজ অনুযায়ী ₹২০ বার্ষিক premium, ১ জুন–৩১ মে কভার সময়কাল এবং নির্ধারিত total/partial disability-র সুনির্দিষ্ট সুবিধা স্পষ্ট করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2015-05-09"
+    },
+    {
+      "id": "prime-ministers-employment-generation-programme",
+      "name_en": "Prime Minister's Employment Generation Programme",
+      "name_bn": "প্রধানমন্ত্রীর কর্মসংস্থান সৃষ্টি কর্মসূচি",
+      "category": "central",
+      "dept": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+      "description_bn": "নতুন non-farm micro-enterprise স্থাপন করে স্বনিযুক্তি ও কর্মসংস্থানের জন্য subsidy-linked bank credit প্রকল্প।",
+      "benefit": "নতুন micro-enterprise-এর জন্য manufacturing প্রকল্পে সর্বোচ্চ ₹৫০ লক্ষ এবং business/service প্রকল্পে সর্বোচ্চ ₹২০ লক্ষ admissible project cost। General category-তে urban ১৫% ও rural ২৫% margin-money subsidy; special category-তে urban ২৫% ও rural ৩৫%। Beneficiary contribution যথাক্রমে general ১০% এবং special ৫%। যোগ্য সফল PMEGP/MUDRA unit-এর expansion/upgradation-এর জন্য পৃথক second-loan সুবিধাও রয়েছে।",
+      "eligibility": [
+        "যে কোনো ব্যক্তি, বয়স ১৮ বছরের বেশি, আবেদন করতে পারেন",
+        "শুধুমাত্র নতুন eligible micro-enterprise-এর জন্য প্রথম loan; বিদ্যমান unit বা অন্য সরকারি subsidy নেওয়া unit নতুন-unit assistance-এর জন্য যোগ্য নয়",
+        "Manufacturing প্রকল্পে ₹১০ লক্ষের বেশি এবং business/service প্রকল্পে ₹৫ লক্ষের বেশি project cost হলে আবেদনকারীকে অন্তত অষ্টম শ্রেণি পাস হতে হবে",
+        "নির্দিষ্ট eligible institutional categories-ও scheme guidelines অনুযায়ী আবেদন করতে পারে",
+        "বিদ্যমান সফল PMEGP/REGP/MUDRA unit-এর expansion/upgradation-এর জন্য পৃথক second-financial-assistance শর্ত প্রযোজ্য"
+      ],
+      "documents": [
+        "আধার",
+        "PAN",
+        "ছবি",
+        "শিক্ষাগত নথি",
+        "Project Report",
+        "প্রযোজ্য শ্রেণির শংসাপত্র",
+        "ব্যাংক ও unit location তথ্য"
+      ],
+      "application_process": [
+        "PMEGP e-portal খুলে নতুন unit বা eligible second-loan application নির্বাচন করুন",
+        "ব্যক্তিগত/প্রতিষ্ঠান, project activity, project cost, location ও employment details পূরণ করুন",
+        "Project Report, পরিচয়, শিক্ষাগত যোগ্যতা এবং প্রযোজ্য category certificate আপলোড করুন",
+        "উপযুক্ত implementing agency ও bank নির্বাচন করে আবেদন জমা দিন",
+        "ব্যাংকের appraisal, sanction, own contribution এবং নির্ধারিত entrepreneurship training/অন্যান্য scheme formalities সম্পন্ন করুন",
+        "Subsidy বা margin-money adjustment scheme guideline অনুযায়ী lock-in ও verification-এর পরে হয়"
+      ],
+      "official_website": "https://pmegp.msme.gov.in/",
+      "official_scheme_url": "https://pmegp.msme.gov.in/",
+      "apply_online_url": "https://pmegp.msme.gov.in/Home/HomePage",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=vJsUnmCUiIw",
+        "https://www.youtube.com/watch?v=lm1J3cyKgGk"
+      ],
+      "source": [
+        {
+          "title": "Prime Minister Employment Generation Programme - Ministry of MSME",
+          "url": "https://master-msme.digifootprint.gov.in/offerings/schemes-and-services/details/prime-minister-employment-generation-programme-and-other-credit-support-schemes-1-MDMzETMtQWa",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMEGP official e-portal",
+          "url": "https://pmegp.msme.gov.in/Home/HomePage",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMEGP revised guidelines - Ministry of MSME",
+          "url": "https://msme.gov.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Re-verified against the Ministry of MSME scheme information page and PMEGP e-portal. Current published ceilings are ₹50 lakh manufacturing and ₹20 lakh business/service for new units. Margin-money subsidy varies by beneficiary category and urban/rural location: general 15% urban/25% rural; special 25% urban/35% rural. Beneficiary contribution is 10% general and 5% special. A separate second-loan route exists for eligible existing PMEGP/REGP/MUDRA units; avoid presenting the new-unit ceilings/rates as the second-loan terms.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "MSME মন্ত্রকের বর্তমান scheme page অনুযায়ী subsidy-র urban/rural বিভাজন, beneficiary contribution এবং বিদ্যমান unit-এর পৃথক second-loan বিধান যুক্ত ও স্পষ্ট করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2008-08-01"
+    },
+    {
+      "id": "rajya-khadya-suraksha-yojana",
+      "name_en": "Rajya Khadya Suraksha Yojana",
+      "name_bn": "রাজ্য খাদ্য সুরক্ষা যোজনা",
+      "category": "west_bengal",
+      "dept": "Food and Supplies Department, Government of West Bengal",
+      "description_bn": "অর্থনৈতিকভাবে দুর্বল পরিবারকে বিনামূল্যে খাদ্যশস্য দেওয়ার পশ্চিমবঙ্গ সরকারি প্রকল্প।",
+      "benefit": "Category 1-এ প্রতি ব্যক্তি মাসে ৫ কেজি এবং Category 2-এ ২ কেজি চাল বিনামূল্যে দেওয়া হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের বাসিন্দা",
+        "বৈধ রেশন কার্ড বা যোগ্য আবেদন",
+        "অর্থনৈতিকভাবে দুর্বল পরিবার",
+        "সরকারি বর্জন শর্তে না পড়া"
+      ],
+      "documents": [
+        "আধার",
+        "ঠিকানার প্রমাণ",
+        "আয়ের শংসাপত্র",
+        "পরিচয়পত্র",
+        "পরিবার ও পেশার তথ্য"
+      ],
+      "application_process": [
+        "Food and Supplies পোর্টালে আবেদন নির্বাচন করুন",
+        "OTP যাচাই করুন",
+        "পরিবার, ঠিকানা, আয় ও পেশার তথ্য পূরণ করুন",
+        "নথি আপলোড বা খাদ্য অফিসে জমা দিন",
+        "অনুমোদনের পরে Fair Price Shop থেকে খাদ্যশস্য নিন"
+      ],
+      "official_website": "https://food.wb.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-rajya-khadya-suraksha-yojana.aspx",
+      "apply_online_url": "https://food.wb.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=rCNr3Ec0Zxs",
+        "https://www.youtube.com/watch?v=GHK_DSj7T8c"
+      ],
+      "source": [
+        {
+          "title": "Rajya Khadya Suraksha Yojana - Egiye Bangla",
+          "url": "https://wb.gov.in/government-schemes-details-rajya-khadya-suraksha-yojana.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-06-26"
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Grain quantities, eligibility, documents and process verified.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "2026-06-26",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "sabooj-sathi",
+      "name_en": "Sabooj Sathi",
+      "name_bn": "সবুজ সাথী",
+      "category": "west_bengal",
+      "dept": "Government of West Bengal",
+      "description_bn": "সরকারি, সরকার-পোষিত ও সরকার-সহায়তাপ্রাপ্ত বিদ্যালয়ের নবম থেকে দ্বাদশ শ্রেণির শিক্ষার্থীদের সাইকেল দেওয়ার প্রকল্প।",
+      "benefit": "যোগ্য শিক্ষার্থী বিনামূল্যে সাইকেল পায়।",
+      "eligibility": [
+        "নবম থেকে দ্বাদশ শ্রেণির শিক্ষার্থী হতে হবে",
+        "সরকারি, সরকার-পোষিত বা সরকার-সহায়তাপ্রাপ্ত বিদ্যালয়ে পড়তে হবে"
+      ],
+      "documents": [
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "বিদ্যালয় কর্তৃপক্ষ শিক্ষার্থীর তথ্য সরকারি তালিকায় অন্তর্ভুক্ত করে",
+        "তথ্য ভুল থাকলে বিদ্যালয়ের সঙ্গে যোগাযোগ করুন",
+        "বিদ্যালয়ের মাধ্যমে সাইকেল গ্রহণ করুন"
+      ],
+      "official_website": "https://wb.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-saboojsathi.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=y-6rLWBUdH8"
+      ],
+      "source": [
+        {
+          "title": "Sabooj Sathi - Egiye Bangla",
+          "url": "https://wb.gov.in/government-schemes-details-saboojsathi.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2022-05-02"
+        },
+        {
+          "title": "West Bengal Budget Speech 2026-27 - Sabooj Sathi programme update",
+          "url": "https://finance.wb.gov.in/writereaddata/Budget_Speech/2026-2027_English_I.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "The West Bengal scheme page currently stored in the record is last updated 2022-05-02. The 2026-27 Budget Speech provides newer evidence of cumulative bicycle distribution under Sabooj Sathi, but does not independently confirm the current eligible classes, school categories or school-led distribution procedure. Keep the record needs_review until a current department circular, guideline or scheme page supports those material claims.",
+      "change_type": "status_changed",
+      "detected_change_summary_bn": "সবুজ সাথীর বর্তমান শ্রেণি-যোগ্যতা ও বিদ্যালয়ভিত্তিক বিতরণ-পদ্ধতির জন্য নতুন ও পর্যাপ্ত সরকারি নির্দেশিকা পাওয়া যায়নি; তাই রেকর্ডটি পুনরায় যাচাইয়ের জন্য রাখা হয়েছে।",
+      "last_updated": "2026-11-15",
+      "last_verified_at": "2026-11-15",
+      "start_date": "2015-01-01"
+    },
+    {
+      "id": "taposili-bandhu",
+      "name_en": "Taposili Bandhu Scheme",
+      "name_bn": "তপশিলি বন্ধু প্রকল্প",
+      "category": "west_bengal",
+      "dept": "Backward Classes Welfare Department, Government of West Bengal",
+      "description_bn": "৬০ বছর বা তার বেশি বয়সী অর্থনৈতিকভাবে দুর্বল SC প্রবীণদের মাসিক পেনশন প্রকল্প।",
+      "benefit": "যোগ্য সুবিধাভোগী মাসে ₹১,০০০ পেনশন পান।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা",
+        "SC সম্প্রদায়ভুক্ত",
+        "বয়স ৬০ বছর বা তার বেশি",
+        "অন্য সরকারি পেনশন গ্রহণকারী নন",
+        "বৈধ ব্যাংক অ্যাকাউন্ট থাকতে হবে"
+      ],
+      "documents": [
+        "বয়সের প্রমাণ",
+        "SC শংসাপত্র",
+        "বাসস্থানের প্রমাণ",
+        "ব্যাংক তথ্য",
+        "পরিচয়পত্র"
+      ],
+      "application_process": [
+        "BDO বা পৌরসভা অফিস থেকে ফর্ম নিন",
+        "তথ্য ও নথি পূরণ করুন",
+        "স্থানীয় কর্তৃপক্ষের কাছে জমা দিন",
+        "যাচাই ও অনুমোদনের অপেক্ষা করুন"
+      ],
+      "official_website": "https://wb.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-taposili-bandhu-scheme.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=-XiXBDgSKyI"
+      ],
+      "source": [
+        {
+          "title": "Taposili Bandhu - Egiye Bangla",
+          "url": "https://wb.gov.in/government-schemes-details-taposili-bandhu-scheme.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-06-26"
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Amount, age, caste and duplicate-pension exclusion verified.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "2026-06-26",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2020-04-01"
+    },
+    {
+      "id": "pradhan-mantri-viksit-bharat-rozgar-yojana",
+      "name_en": "Pradhan Mantri Viksit Bharat Rozgar Yojana",
+      "name_bn": "প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা",
+      "category": "central",
+      "dept": "Ministry of Labour and Employment, Government of India",
+      "description_bn": "নতুন কর্মসংস্থান সৃষ্টি, কর্মসংস্থানের আনুষ্ঠানিকীকরণ এবং প্রথমবার EPFO-তে যোগদানকারী কর্মী ও যোগ্য নিয়োগকর্তাদের উৎসাহ দেওয়ার জন্য কেন্দ্রীয় সরকারের কর্মসংস্থান-সংযুক্ত প্রণোদনা প্রকল্প।",
+      "benefit": "Part A-তে যোগ্য first-time EPFO employee-কে এক মাসের EPF wage-এর সমপরিমাণ এককালীন incentive, সর্বোচ্চ ₹১৫,০০০; এটি ৬ মাসের service-এর পরে প্রথম কিস্তি এবং ১২ মাস continuous service ও mandatory financial-literacy course সম্পন্ন হলে দ্বিতীয় কিস্তিতে দেওয়া হয়। Part B-তে যোগ্য employer-কে প্রতি অতিরিক্ত eligible employee-র জন্য মাসে সর্বোচ্চ ₹৩,০০০ পর্যন্ত incentive দেওয়া হয়, নির্ধারিত wage slab ও employment additionality শর্ত অনুযায়ী।",
+      "eligibility": [
+        "Employee-র joining date ০১-০৮-২০২৫ থেকে ৩১-০৭-২০২৭ registration period-এর মধ্যে হতে হবে",
+        "Part A first-time employee-কে ০১-০৮-২০২৫-এর আগে EPFO বা exempted trust-এ contributing member হওয়া যাবে না",
+        "Part A-র employee-র monthly gross wage ₹১,০০,০০০ পর্যন্ত হতে হবে",
+        "UAN অবশ্যই UMANG App-এর Face Authentication Technology (FAT) দিয়ে authenticate করতে হবে",
+        "প্রথম কিস্তির জন্য অন্তত ৬ মাস service; দ্বিতীয় কিস্তির জন্য ১২ মাস continuous service এবং mandatory financial-literacy course সম্পন্ন করতে হবে",
+        "Employer-কে EPFO-registered establishment হতে হবে, নির্ধারিত অতিরিক্ত employment threshold পূরণ ও বজায় রাখতে হবে এবং সময়মতো ECR/contributions জমা দিতে হবে"
+      ],
+      "documents": [
+        "Aadhaar ও UMANG App-এর মাধ্যমে UAN Face Authentication",
+        "নিজের নামে Aadhaar-linked এবং DBT-enabled bank account",
+        "EPFO-তে নথিভুক্ত UAN ও employment/contribution record",
+        "Employer-এর EPFO registration, employee records এবং নিয়মিত ECR/contribution filings"
+      ],
+      "application_process": [
+        "যোগ্য চাকরিতে যোগদানের পরে UAN তৈরি/সক্রিয় করুন এবং UMANG App-এ Face Authentication Technology দিয়ে UAN authenticate করুন",
+        "নিশ্চিত করুন employer EPFO-তে employment ও contribution তথ্য সঠিকভাবে নথিভুক্ত করছে এবং সময়মতো ECR জমা দিচ্ছে",
+        "নিজের bank account Aadhaar-linked ও DBT-enabled রাখুন",
+        "৬ মাসের service-এর পরে Part A-র প্রথম কিস্তির eligibility তৈরি হয়; দ্বিতীয় কিস্তির জন্য ১২ মাস continuous service ও financial-literacy course সম্পন্ন করুন",
+        "Employer EPFO employer portal-এর মাধ্যমে establishment ও অতিরিক্ত employment সংক্রান্ত compliance বজায় রাখবে"
+      ],
+      "official_website": "https://pmvbry.epfindia.gov.in/",
+      "official_scheme_url": "https://pmvbry.epfindia.gov.in/pmvbry-scheme/",
+      "apply_online_url": "https://pmvbry.epfindia.gov.in/dashboard/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=TLQahzzORA4",
+        "https://www.youtube.com/watch?v=w0wP4Aiw3IA",
+        "https://www.youtube.com/watch?v=-SaZMwn5c9c"
+      ],
+      "source": [
+        {
+          "title": "PM Viksit Bharat Rozgar Yojana - EPFO official scheme page",
+          "url": "https://pmvbry.epfindia.gov.in/pmvbry-scheme/",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMVBRY Official Guidelines - Ministry of Food Processing Industries",
+          "url": "https://www.mofpi.gov.in/sites/default/files/pradhan_mantri_viksit_bharat_rozgar_yojana_pmvbry_0.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMVBRY: Face Authentication and DBT requirements - Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2232762&lang=2&reg=48",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2026-02-25"
+        },
+        {
+          "title": "PMVBRY employee incentive and financial-literacy details - Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2292862&lang=2&reg=48",
+          "source_type": "official_press_release",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Re-verified against EPFO scheme page, the official PMVBRY Guidelines PDF hosted by a Government of India ministry, and PIB releases. Registration period is 01-08-2025 to 31-07-2027. First-time employee incentive is one month EPF wage up to ₹15,000, paid in two instalments: after six months, then after 12 months continuous service and completion of financial-literacy course. UAN Face Authentication Technology through UMANG and Aadhaar-linked DBT-enabled bank account are mandatory. Employer incentive depends on additionality, wage slab and ECR/contribution compliance; do not state the maximum as an unconditional entitlement.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "সরকারি নির্দেশিকা অনুযায়ী employee incentive-এর দুই কিস্তি, ১২ মাসের service ও financial-literacy শর্ত, UMANG Face Authentication এবং DBT-enabled bank account-এর বাধ্যবাধকতা যুক্ত করা হয়েছে।",
+      "last_updated": "2026-11-22",
+      "last_verified_at": "2026-11-22",
+      "start_date": "2025-08-01"
+    },
+    {
+      "id": "pm-surya-ghar-muft-bijli-yojana",
+      "name_en": "PM Surya Ghar: Muft Bijli Yojana",
+      "name_bn": "পিএম সূর্য ঘর: মুফত বিজলি যোজনা",
+      "category": "central",
+      "dept": "Government of India",
+      "description_bn": "আবাসিক বাড়ির ছাদে সৌর বিদ্যুৎ ব্যবস্থা বসানোর জন্য কেন্দ্রীয় ভর্তুকি দেওয়ার প্রকল্প। ২০২৪ সালের ১৫ ফেব্রুয়ারি ভারত সরকার এটি চালু করেছে।",
+      "benefit": "২ কিলোওয়াট পর্যন্ত ক্ষমতায় প্রতি কিলোওয়াট ₹৩০,০০০ হারে সর্বোচ্চ ₹৬০,০০০ ভর্তুকি; ৩ কিলোওয়াট পর্যন্ত অতিরিক্ত ক্ষমতার জন্য প্রতি কিলোওয়াট ₹১৮,০০০ হারে সর্বোচ্চ ₹৭৮,০০০; ৩ কিলোওয়াটের বেশি ক্ষমতাতেও ভর্তুকি সর্বোচ্চ ₹৭৮,০০০। গোষ্ঠী আবাসন সমিতি বা RWA-র সাধারণ ব্যবহারের জন্য প্রতি কিলোওয়াট ₹১৮,০০০ (প্রতি বাড়ি ৩ কিলোওয়াট হিসেবে সর্বোচ্চ ৫০০ কিলোওয়াট)। ভর্তুকি DBT-তে সরাসরি ব্যাংক অ্যাকাউন্টে জমা হয়।",
+      "eligibility": [
+        "ভারতীয় নাগরিক হতে হবে",
+        "বৈধ গার্হস্থ্য বিদ্যুৎ সংযোগ থাকতে হবে",
+        "নিজের আবাসিক বাড়ি এবং সৌর প্যানেল বসানোর উপযুক্ত ছাদ থাকতে হবে",
+        "একই সিস্টেমের জন্য আগে ভর্তুকি নেওয়া থাকলে চলবে না",
+        "সাধারণ সুবিধার জন্য গোষ্ঠী আবাসন সমিতি ও RWA আবেদন করতে পারে"
+      ],
+      "documents": [
+        "বিদ্যুতের বিল",
+        "পরিচয়পত্র",
+        "ব্যাংক অ্যাকাউন্টের তথ্য",
+        "বাড়ির মালিকানা বা দখলের প্রমাণ"
+      ],
+      "application_process": [
+        "অফিসিয়াল পোর্টাল pmsuryaghar.gov.in-এ অনলাইনে আবেদন করুন",
+        "বিদ্যুৎ গ্রাহক নম্বর দিয়ে নিবন্ধন করুন",
+        "তালিকাভুক্ত (empanelled) ভেন্ডর নির্বাচন করুন",
+        "প্রয়োজনীয় কারিগরি অনুমোদন নিন",
+        "সিস্টেম বসানোর পরে পরিদর্শন করান",
+        "নেট মিটার চালু হলে ভর্তুকি DBT-তে ব্যাংক অ্যাকাউন্টে জমা হবে"
+      ],
+      "official_website": "https://www.pmsuryaghar.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-pm-surya-ghar-muft-bijli-yojana-scheme.aspx",
+      "apply_online_url": "https://www.pmsuryaghar.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=6tyciTKFRbU",
+        "https://www.youtube.com/watch?v=4wpg7XMPFj4"
+      ],
+      "source": [
+        {
+          "title": "PM Surya Ghar Muft Bijli Yojana Scheme - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-pm-surya-ghar-muft-bijli-yojana-scheme.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "National Portal for Rooftop Solar - Ministry of New and Renewable Energy / NIC",
+          "url": "https://solarrooftop.pmsuryaghar.gov.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM Surya Ghar Muft Bijli Yojana - Homeowner Application Portal",
+          "url": "https://pmsuryaghar.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Guidelines for PM-Surya Ghar: Muft Bijli Yojana - Central Financial Assistance to Residential Consumers",
+          "url": "https://mnre.gov.in/static/uploads/2025/07/5307df6a2e5fa7bdf8a5efa80a5ab29c.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Launch date, subsidy slabs, eligibility, documents and application steps verified on the official West Bengal State Portal scheme page, which names pmsuryaghar.gov.in as the official application portal. Direct fetch of pmsuryaghar.gov.in (403) and mnre.gov.in (404) failed, so the administering ministry is not asserted; dept recorded only at the level the accessible official source supports.",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "পিএম সূর্য ঘর প্রকল্পের জন্য MNRE/NIC জাতীয় পোর্টাল, গৃহস্থালি আবেদন পোর্টাল এবং কেন্দ্রীয় আর্থিক সহায়তার সরকারি নির্দেশিকা উৎস হিসেবে যুক্ত করা হয়েছে।",
+      "last_updated": "2026-11-15",
+      "last_verified_at": "2026-11-15",
+      "start_date": "2024-02-15"
+    },
+    {
+      "id": "pradhan-mantri-jeevan-jyoti-bima-yojana",
+      "name_en": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "name_bn": "প্রধানমন্ত্রী জীবন জ্যোতি বিমা যোজনা",
+      "category": "central",
+      "dept": "Department of Financial Services, Ministry of Finance, Government of India",
+      "description_bn": "ব্যাংক অ্যাকাউন্টধারীদের জন্য কম প্রিমিয়ামের বার্ষিক নবীকরণযোগ্য জীবন বিমা প্রকল্প।",
+      "benefit": "যে কোনও কারণে গ্রাহকের মৃত্যু হলে নমিনি ₹২ লক্ষ পান। বার্ষিক প্রিমিয়াম ₹৪৩৬, যা ব্যাংক অ্যাকাউন্ট থেকে অটো-ডেবিটে কাটা হয়। বিমার মেয়াদ প্রতি বছর ১ জুন থেকে ৩১ মে পর্যন্ত।",
+      "eligibility": [
+        "যোগদানের সময় বয়স ১৮ থেকে ৫০ বছরের মধ্যে হতে হবে",
+        "সঞ্চয়ী ব্যাংক অ্যাকাউন্ট থাকতে হবে (একক বা যৌথ)",
+        "প্রিমিয়াম অটো-ডেবিটে দেওয়ার সম্মতি দিতে হবে",
+        "প্রতি বছর নবীকরণ করে ৫৫ বছর বয়স পর্যন্ত কভার চালু রাখা যায়"
+      ],
+      "documents": [
+        "সচল সঞ্চয়ী ব্যাংক অ্যাকাউন্ট",
+        "নাম, বয়স ও নমিনির তথ্য",
+        "অটো-ডেবিট সম্মতিপত্র",
+        "নির্ধারিত সময়ের পরে যোগ দিলে স্ব-ঘোষণাপত্র"
+      ],
+      "application_process": [
+        "অংশগ্রহণকারী ব্যাংকের শাখায় যান, অথবা নেট ব্যাংকিং বা মোবাইল ব্যাংকিং অ্যাপ ব্যবহার করুন",
+        "PMJJBY-র আবেদনপত্র (কাগজে বা ডিজিটালে) পূরণ করুন",
+        "ব্যক্তিগত ও নমিনির তথ্য দিন",
+        "অটো-ডেবিটের সম্মতি জমা দিন",
+        "প্রিমিয়াম কাটা হলে বিমা কভার চালু হবে"
+      ],
+      "official_website": "https://financialservices.gov.in/",
+      "official_scheme_url": "https://financialservices.gov.in/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=BtAbsEX9xy0",
+        "https://www.youtube.com/watch?v=1FW36NBA0aQ"
+      ],
+      "source": [
+        {
+          "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) - Department of Financial Services",
+          "url": "https://financialservices.gov.in/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-pradhan-mantri-jeevan-jyoti-bima-yojana.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Sum assured Rs 2 lakh, annual premium Rs 436, entry age 18-50, cover renewable to age 55 and the 1 June to 31 May cover period confirmed on the Department of Financial Services page and cross-checked with the official West Bengal State Portal scheme page; both agree. Enrolment happens through participating banks and there is no separate citizen application portal, so apply_online_url is left empty.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "pradhan-mantri-shram-yogi-maandhan",
+      "name_en": "Pradhan Mantri Shram Yogi Maandhan",
+      "name_bn": "প্রধানমন্ত্রী শ্রম যোগী মানধন",
+      "category": "central",
+      "dept": "Ministry of Labour and Employment, Government of India",
+      "description_bn": "অসংগঠিত ক্ষেত্রের শ্রমিকদের বার্ধক্যে নিশ্চিত পেনশনের জন্য স্বেচ্ছামূলক চাঁদাভিত্তিক পেনশন প্রকল্প।",
+      "benefit": "৬০ বছর বয়সের পর সারা জীবন মাসে ন্যূনতম নিশ্চিত ₹৩,০০০ পেনশন। গ্রাহকের মৃত্যুর পরে স্বামী/স্ত্রী পেনশনের ৫০%, অর্থাৎ মাসে ₹১,৫০০ পারিবারিক পেনশন পান। বয়স অনুযায়ী মাসিক চাঁদা ₹৫৫ থেকে ₹২০০; সমপরিমাণ চাঁদা ভারত সরকার দেয়।",
+      "eligibility": [
+        "অসংগঠিত ক্ষেত্রের শ্রমিক হতে হবে (যেমন হকার, নির্মাণ শ্রমিক, গৃহকর্মী)",
+        "যোগদানের সময় বয়স ১৮ থেকে ৪০ বছরের মধ্যে হতে হবে",
+        "মাসিক আয় ₹১৫,০০০ বা তার কম হতে হবে",
+        "মোবাইল নম্বরের সঙ্গে যুক্ত বৈধ আধার থাকতে হবে",
+        "সচল সঞ্চয়ী বা জন ধন ব্যাংক অ্যাকাউন্ট থাকতে হবে",
+        "EPF, ESIC বা NPS-এ অন্তর্ভুক্ত হলে চলবে না",
+        "আয়করদাতা হলে চলবে না"
+      ],
+      "documents": [
+        "আধার নম্বর",
+        "সঞ্চয়ী বা জন ধন ব্যাংক অ্যাকাউন্টের তথ্য",
+        "আধারের সঙ্গে যুক্ত মোবাইল নম্বর",
+        "নাম, বয়স, ঠিকানা ও পেশার তথ্য"
+      ],
+      "application_process": [
+        "নিকটবর্তী কমন সার্ভিস সেন্টারে (CSC) যান বা অফিসিয়াল পোর্টালে নিবন্ধন করুন",
+        "আধার ও ব্যাংক অ্যাকাউন্টের তথ্য দিন",
+        "ব্যক্তিগত তথ্য জমা দিন",
+        "বয়স অনুযায়ী নির্ধারিত প্রথম চাঁদা জমা দিন",
+        "মাসিক চাঁদার জন্য অটো-ডেবিট চালু করুন",
+        "নিবন্ধনের পরে PM-SYM কার্ড ও অ্যাকাউন্টের তথ্য সংগ্রহ করুন"
+      ],
+      "official_website": "https://maandhan.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-pradhan-mantri-shram-yogi-mandhan.aspx",
+      "apply_online_url": "https://maandhan.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=nVzw0rpPTWQ"
+      ],
+      "source": [
+        {
+          "title": "Pradhan Mantri Shram Yogi Maandhan - Maandhan portal, Ministry of Labour and Employment",
+          "url": "https://maandhan.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Pradhan Mantri Shram Yogi Mandhan - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-pradhan-mantri-shram-yogi-mandhan.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Assured pension Rs 3,000/month, entry age 18-40 and monthly income ceiling Rs 15,000 match on both the official maandhan.in portal and the official West Bengal State Portal scheme page. Contribution range Rs 55-200 with matching government contribution, family pension of Rs 1,500, and the EPF/ESIC/NPS and income-tax exclusions are stated on the West Bengal State Portal page; maandhan.in confirms the matching government contribution.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "sukanya-samriddhi-yojana",
+      "name_en": "Sukanya Samriddhi Yojana",
+      "name_bn": "সুকন্যা সমৃদ্ধি যোজনা",
+      "category": "central",
+      "dept": "National Savings Institute, Department of Economic Affairs, Ministry of Finance, Government of India",
+      "description_bn": "কন্যাসন্তানের পড়াশোনা ও বিবাহের খরচের জন্য দীর্ঘমেয়াদি সঞ্চয়ে উৎসাহ দিতে ভারত সরকারের ক্ষুদ্র সঞ্চয় প্রকল্প।",
+      "benefit": "অর্থবর্ষে ন্যূনতম ₹২৫০ থেকে সর্বোচ্চ ₹১.৫ লক্ষ পর্যন্ত জমা করা যায়; অ্যাকাউন্ট খোলার তারিখ থেকে ২১ বছর পূর্ণ হলে ম্যাচিওর করে। উচ্চশিক্ষার খরচে টাকা তোলা যায় এবং কন্যার ১৮ বছর বয়স পূর্ণ হওয়ার পরে বিবাহের কারণে অ্যাকাউন্ট আগেভাগে বন্ধ করা যায়। জমা টাকায় আয়কর আইনের ৮০-সি ধারায় ছাড় এবং অর্জিত সুদ ১০ ধারায় করমুক্ত। সুদের হার কেন্দ্রীয় সরকার নির্ধারণ করে; পশ্চিমবঙ্গ সরকারের অফিসিয়াল পৃষ্ঠায় বার্ষিক ৮.২% (বার্ষিক চক্রবৃদ্ধি) উল্লেখ আছে।",
+      "eligibility": [
+        "কন্যাসন্তানের বয়স ১০ বছরের কম থাকতে অ্যাকাউন্ট খুলতে হবে",
+        "একটি কন্যাসন্তানের নামে একটিই অ্যাকাউন্ট খোলা যাবে",
+        "এক পরিবারে সর্বোচ্চ দুটি অ্যাকাউন্ট; যমজ বা একাধিক সন্তানের ক্ষেত্রে নথিসহ ব্যতিক্রম",
+        "কন্যা নিজে পরিচালনা করতে না পারা পর্যন্ত অভিভাবক বা আইনি অভিভাবক অ্যাকাউন্ট পরিচালনা করবেন"
+      ],
+      "documents": [
+        "কন্যাসন্তানের জন্ম শংসাপত্র",
+        "অভিভাবকের পরিচয়পত্র",
+        "অভিভাবকের ঠিকানার প্রমাণ",
+        "ছবি ও KYC নথি"
+      ],
+      "application_process": [
+        "নিকটবর্তী ডাকঘর বা অনুমোদিত ব্যাংকের শাখায় যান",
+        "সুকন্যা সমৃদ্ধি অ্যাকাউন্ট খোলার ফর্ম সংগ্রহ করুন",
+        "কন্যাসন্তান, অভিভাবক ও জমার তথ্য দিয়ে ফর্ম পূরণ করুন",
+        "প্রয়োজনীয় নথি জমা দিন",
+        "ন্যূনতম ₹২৫০ প্রথম জমা করুন",
+        "যাচাইয়ের পরে পাসবই বা অ্যাকাউন্টের তথ্য সংগ্রহ করুন"
+      ],
+      "official_website": "https://www.nsiindia.gov.in/",
+      "official_scheme_url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=GJpEpvCCZE4",
+        "https://www.youtube.com/watch?v=HqVUnDSVcIw"
+      ],
+      "source": [
+        {
+          "title": "Sukanya Samriddhi Account - National Savings Institute, Ministry of Finance",
+          "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Sukanya Samriddhi Yojana - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-sukanya-samriddhi-yojana.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Minimum Rs 250 and maximum Rs 1.5 lakh per financial year, account opening below age 10, one account per girl child, 21-year maturity, education withdrawal and premature closure on marriage after 18, and the 80-C / Section 10 tax treatment are confirmed on the National Savings Institute page. The West Bengal State Portal page adds the two-accounts-per-family limit, documents, branch application steps and states an interest rate of 8.2% per annum; the NSI page links the rate rather than printing it, so the rate is published with attribution and flagged as periodically notified. Accounts are opened at post offices and authorised banks, so apply_online_url is empty.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "e-shram-registration",
+      "name_en": "e-Shram Registration for Unorganised Workers",
+      "name_bn": "অসংগঠিত শ্রমিকদের ই-শ্রম নিবন্ধন",
+      "category": "central",
+      "dept": "Ministry of Labour and Employment, Government of India",
+      "description_bn": "অসংগঠিত ক্ষেত্রের শ্রমিকদের জাতীয় ডেটাবেস তৈরি করে সামাজিক সুরক্ষা প্রকল্পের সঙ্গে যুক্ত করার জন্য ই-শ্রম নিবন্ধন ও ১২ সংখ্যার UAN কার্ড।",
+      "benefit": "ই-শ্রম নিবন্ধনের মাধ্যমে অসংগঠিত শ্রমিকের ১২ সংখ্যার UAN তৈরি হয় এবং তাঁকে জাতীয় শ্রমিক ডেটাবেসে অন্তর্ভুক্ত করা হয়। ই-শ্রম কার্ড নিজে PMSBY দুর্ঘটনা বিমার স্বয়ংক্রিয় কভার নয়। PMSBY একটি পৃথক সামাজিক সুরক্ষা প্রকল্প; এতে যোগদানের জন্য ১৮–৭০ বছর বয়স, যোগ্য ব্যাংক/ডাকঘর সঞ্চয়ী হিসাব এবং সম্মতিসহ প্রিমিয়ামের স্বয়ংক্রিয় কর্তনের শর্ত প্রযোজ্য।",
+      "eligibility": [
+        "ভারতীয় নাগরিক হতে হবে",
+        "বয়স ১৬ থেকে ৫৯ বছরের মধ্যে হতে হবে",
+        "অসংগঠিত ক্ষেত্রের শ্রমিক হতে হবে (নির্মাণ শ্রমিক, হকার, গৃহকর্মী, পরিযায়ী শ্রমিক প্রভৃতি)",
+        "EPFO, ESIC বা NPS-এ অন্তর্ভুক্ত হলে চলবে না",
+        "স্বনিযুক্ত, বাড়িভিত্তিক বা অনিয়মিত মজুরির কাজে যুক্ত হতে পারেন"
+      ],
+      "documents": [
+        "আধার নম্বর",
+        "আধারের সঙ্গে যুক্ত মোবাইল নম্বর",
+        "ব্যাংক অ্যাকাউন্ট নম্বর ও IFSC কোড"
+      ],
+      "application_process": [
+        "ই-শ্রম পোর্টালে যান বা নিকটবর্তী কমন সার্ভিস সেন্টারে (CSC) যোগাযোগ করুন",
+        "আধারের সঙ্গে যুক্ত মোবাইল নম্বরে OTP দিয়ে আধার যাচাই সম্পন্ন করুন",
+        "নাম, ঠিকানা, জন্মতারিখ, পেশা ও দক্ষতার তথ্য দিন",
+        "ব্যাংক অ্যাকাউন্ট নম্বর ও IFSC কোড দিন",
+        "যোগ্যতার স্ব-ঘোষণা নিশ্চিত করুন",
+        "১২ সংখ্যার UAN পাওয়ার পরে ই-শ্রম কার্ড ডাউনলোড বা প্রিন্ট করুন"
+      ],
+      "official_website": "https://eshram.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-e-shram-card.aspx",
+      "apply_online_url": "https://eshram.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=jU2NQviABB8",
+        "https://www.youtube.com/watch?v=NIAYCC9DsqA",
+        "https://www.youtube.com/watch?v=ZurxAllIA0A"
+      ],
+      "source": [
+        {
+          "title": "e-Shram portal, Ministry of Labour and Employment",
+          "url": "https://eshram.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "E-Shram Card - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-e-shram-card.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "e-Shram - Social Security Welfare Schemes (Ministry of Labour & Employment)",
+          "url": "https://www.eshram.gov.in/Schemes",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Purpose, 16-59 age band, unorganised-worker eligibility, EPFO/ESIC/NPS exclusion, accident cover of Rs 2 lakh / Rs 1 lakh, the 12-digit UAN and the fee-free registration steps are taken from the official West Bengal State Portal scheme page; eshram.gov.in confirms the portal is run by the Ministry of Labour and Employment. The West Bengal page also mentions a roughly Rs 3,000 monthly pension after age 60, which belongs to the separate PM-SYM scheme and is deliberately not published as an e-Shram benefit here.",
+      "change_type": "benefit_changed",
+      "detected_change_summary_bn": "ই-শ্রম নিবন্ধন ও PMSBY-কে পৃথকভাবে দেখানো হয়েছে; PMSBY-র দুর্ঘটনা বিমাকে ই-শ্রম কার্ডের স্বয়ংক্রিয় সুবিধা হিসেবে আর উপস্থাপন করা হচ্ছে না।",
+      "last_updated": "2026-11-15",
+      "last_verified_at": "2026-11-15",
+      "start_date": ""
+    },
+    {
+      "id": "viksit-bharat-g-ram-g",
+      "name_en": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G)",
+      "name_bn": "বিকশিত ভারত - গ্রামীণ রোজগার ও আজীবিকা মিশন গ্যারান্টি (VB-G RAM G)",
+      "category": "central",
+      "dept": "Ministry of Rural Development, Government of India",
+      "description_bn": "১ জুলাই ২০২৬ থেকে মহাত্মা গান্ধী এনরেগা-র জায়গায় চালু হওয়া গ্রামীণ মজুরি কর্মসংস্থানের নতুন আইনি নিশ্চয়তা প্রকল্প। অদক্ষ শারীরিক কাজে ইচ্ছুক প্রতিটি গ্রামীণ পরিবার এর আওতায় আসে।",
+      "benefit": "ইচ্ছুক প্রতিটি গ্রামীণ পরিবারকে প্রতি অর্থবর্ষে ১২৫ দিনের মজুরি কর্মসংস্থানের আইনি নিশ্চয়তা। মজুরি সাপ্তাহিক বা মাস্টার রোল বন্ধের ১৫ দিনের মধ্যে সরাসরি ব্যাংক বা ডাকঘর অ্যাকাউন্টে দেওয়া হয়; দেরিতে মজুরির জন্য ক্ষতিপূরণ এবং সময়মতো কাজ না পেলে বেকার ভাতার বিধান আছে। রাজ্য কৃষির ব্যস্ত মরসুমে বছরে মোট ৬০ দিন পর্যন্ত বিরতি ঘোষণা করতে পারে।",
+      "eligibility": [
+        "গ্রামীণ এলাকার পরিবার হতে হবে",
+        "পরিবারের প্রাপ্তবয়স্ক সদস্যকে অদক্ষ শারীরিক কাজ করতে ইচ্ছুক হতে হবে"
+      ],
+      "documents": [
+        "e-KYC যাচাই করা বিদ্যমান জব কার্ড (গ্রামীণ রোজগার গ্যারান্টি কার্ড দেওয়া পর্যন্ত বৈধ)",
+        "নতুন নিবন্ধনের ক্ষেত্রে গ্রাম পঞ্চায়েতে আবেদন"
+      ],
+      "application_process": [
+        "জব কার্ড না থাকলে গ্রাম পঞ্চায়েতে নিবন্ধনের আবেদন করুন",
+        "e-KYC যাচাই সম্পন্ন করুন; e-KYC বাকি থাকলেও কাজ থেকে বঞ্চিত করা হবে না এবং কর্মস্থলে e-KYC করা যায়",
+        "কাজের প্রয়োজন হলে গ্রাম পঞ্চায়েতে কাজের আবেদন করুন",
+        "মজুরি সরাসরি ব্যাংক বা ডাকঘর অ্যাকাউন্টে জমা হবে"
+      ],
+      "official_website": "https://rural.gov.in/",
+      "official_scheme_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [],
+      "source": [
+        {
+          "title": "Viksit Bharat - G RAM G Act, 2025: coming into force from 01/07/2026 - Press Information Bureau",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2026-05-11"
+        },
+        {
+          "title": "Job Cards under VB-G RAM-G Scheme / MGNREGS - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-job-cards-under-vb-g-ram-g-scheme-mgnregs.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-06-26"
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "125-day guarantee, commencement 01/07/2026, repeal of MGNREGA, weekly/15-day wage payment, delay compensation, unemployment allowance, 60-day agricultural pause, Gram Panchayat registration and job card validity confirmed from the official PIB document. West Bengal State Portal lists Job Cards under VB-G RAM-G. Wage rate is notified separately and not published. Successor of the archived record mgnrega-job-card.",
+      "change_type": "new_scheme",
+      "detected_change_summary_bn": "MGNREGA বাতিল হয়ে ১ জুলাই ২০২৬ থেকে VB-G RAM G চালু হয়েছে; পুরোনো রেকর্ডের জায়গায় এই নতুন রেকর্ড যোগ করা হয়েছে (১০০ দিনের বদলে ১২৫ দিন)।",
+      "last_updated": "2026-05-11",
+      "last_verified_at": "2026-11-07",
+      "start_date": "2026-07-01"
+    },
+    {
+      "id": "kisan-credit-card",
+      "name_en": "Kisan Credit Card",
+      "name_bn": "কিষাণ ক্রেডিট কার্ড",
+      "category": "central",
+      "dept": "Government of India",
+      "description_bn": "চাষ, কৃষি সরঞ্জাম ও চলতি মূলধনের জন্য কৃষকদের সময়মতো ও সাশ্রয়ী ঋণ দেওয়ার প্রকল্প।",
+      "benefit": "KCC-এর মাধ্যমে কৃষি ও সংশ্লিষ্ট কাজের জন্য ব্যাংক ঋণসুবিধা পাওয়া যেতে পারে। ঋণসীমা, সুদের হার এবং সুদে ছাড় সংশ্লিষ্ট অর্থবছরের কার্যকর Government of India/RBI নির্দেশনা ও ব্যাংকের ঋণ-অনুমোদনের ওপর নির্ভর করে। ২০২৫-২৬ সালের হারকে ২০২৬-২৭ সালের বর্তমান হার হিসেবে দেখাবেন না; নতুন অর্থবছরের প্রযোজ্য সরকারি বিজ্ঞপ্তি যাচাই না হওয়া পর্যন্ত নির্দিষ্ট হার/সীমা নিশ্চিত বলে প্রকাশ করা উচিত নয়।",
+      "eligibility": [
+        "কৃষিকাজে যুক্ত কৃষক — নিজস্ব জমির চাষি, ভাগচাষি, বর্গাদার ও মৌখিক ইজারাদার",
+        "কৃষকদের স্বনির্ভর গোষ্ঠী (SHG) বা যৌথ দায়বদ্ধ গোষ্ঠী (JLG)",
+        "দুগ্ধ, মৎস্য ও পশুপালনের মতো সহযোগী কাজে যুক্ত ব্যক্তি",
+        "চাষযোগ্য জমি বা বৈধ চাষের ব্যবস্থা থাকতে হবে",
+        "ব্যাংকের ঋণযোগ্যতা ও শোধক্ষমতার শর্ত পূরণ করতে হবে"
+      ],
+      "documents": [
+        "পরিচয় ও ঠিকানার প্রমাণ",
+        "জমির মালিকানা বা ভাগচাষের নথি",
+        "পাসপোর্ট মাপের ছবি",
+        "ফসলের ধরন ও আর্থিক প্রয়োজনের বিবরণ"
+      ],
+      "application_process": [
+        "ব্যাংকের শাখায় যান বা অনলাইনে আবেদন করুন",
+        "ব্যক্তিগত ও কৃষিসংক্রান্ত তথ্য দিয়ে KCC আবেদনপত্র পূরণ করুন",
+        "প্রয়োজনীয় নথি জমা দিন",
+        "ব্যাংক যাচাই ও মূল্যায়ন করবে",
+        "চাষের প্রয়োজন অনুযায়ী ঋণসীমা মঞ্জুর হবে",
+        "KCC কার্ড সংগ্রহ করুন; সাধারণত ৩ থেকে ৫ বছর অন্তর পর্যালোচনা বা নবীকরণ হয়"
+      ],
+      "official_website": "https://fasalrin.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-kisan-credit-card.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=BSXniicq0Kg",
+        "https://www.youtube.com/watch?v=S4zYRUWnF34"
+      ],
+      "source": [
+        {
+          "title": "Kisan Credit Card (KCC) - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-kisan-credit-card.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Kisan Rin Portal, Government of India",
+          "url": "https://fasalrin.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "RBI - Modified Interest Subvention Scheme for KCC during FY2025-26",
+          "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13270",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2026-01-13"
+        },
+        {
+          "title": "RBI - Commercial Banks Kisan Credit Card Scheme Directions, 2026",
+          "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13522&Mode=0",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2026-06-19"
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "needs_review",
+      "verification_notes": "২০২৫–২৬ অর্থবছরের RBI বিজ্ঞপ্তিতে KCC-র স্বল্পমেয়াদি কৃষি ও সংশ্লিষ্ট ঋণের জন্য ৭% ঋণহার, ১.৫% সুদ-সাবভেনশন এবং সময়মতো পরিশোধে অতিরিক্ত ৩% প্রণোদনা (যোগ্য ক্ষেত্রে কার্যকর ৪%) উল্লেখ আছে। এই বিজ্ঞপ্তি ২০২৫–২৬ অর্থবছরেই সীমাবদ্ধ। RBI-র ২০২৬ সালের Commercial Banks KCC Directions ১ জানুয়ারি ২০২৭ থেকে প্রযোজ্য হবে। ২০২৬–২৭ অর্থবছরের বর্তমান MISS হার/সীমার কার্যকর বিজ্ঞপ্তি এই যাচাইয়ে প্রতিষ্ঠিত হয়নি; তাই নির্দিষ্ট হার/সীমা প্রকাশ না করে রেকর্ড needs_review রাখা হয়েছে।",
+      "change_type": "status_changed",
+      "detected_change_summary_bn": "২০২৬–২৭ অর্থবছরের প্রযোজ্য সুদ-সুবিধার সরকারি ভিত্তি নিশ্চিত না হওয়ায় নির্দিষ্ট সুদের হার ও ঋণসীমার দাবি সরিয়ে রেকর্ডটি পুনরায় যাচাইয়ের জন্য স্থগিত রাখা হয়েছে。",
+      "last_updated": "2026-11-15",
+      "last_verified_at": "2026-11-15",
+      "start_date": ""
+    },
+    {
+      "id": "medhashree-scholarship",
+      "name_en": "Medhashree Scholarship for OBC Students",
+      "name_bn": "মেধাশ্রী বৃত্তি",
+      "category": "west_bengal",
+      "dept": "Backward Classes Welfare Department, Government of West Bengal",
+      "description_bn": "পঞ্চম থেকে অষ্টম শ্রেণির OBC পড়ুয়াদের পড়াশোনা চালিয়ে যেতে বার্ষিক আর্থিক সহায়তার প্রি-ম্যাট্রিক বৃত্তি।",
+      "benefit": "যোগ্য পড়ুয়া প্রতি বছর ₹৮০০ আর্থিক সহায়তা পান; অষ্টম শ্রেণি পর্যন্ত প্রতি বছর নবীকরণ হয়। টাকা DBT-তে সরাসরি পড়ুয়ার ব্যাংক অ্যাকাউন্টে জমা হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হতে হবে",
+        "OBC শ্রেণিভুক্ত হতে হবে",
+        "সরকারি, সরকার-পোষিত বা সরকার-স্বীকৃত স্কুলে পঞ্চম থেকে অষ্টম শ্রেণিতে পড়তে হবে",
+        "পারিবারিক বার্ষিক আয় সাধারণত ₹২.৫ লক্ষের বেশি নয়",
+        "একই সঙ্গে অন্য বৃত্তি নেওয়া যাবে না",
+        "পড়ুয়ার বৈধ ব্যাংক অ্যাকাউন্ট থাকতে হবে"
+      ],
+      "documents": [
+        "জাতিগত শংসাপত্র",
+        "আয়ের শংসাপত্র",
+        "আধার",
+        "ব্যাংক অ্যাকাউন্টের তথ্য"
+      ],
+      "application_process": [
+        "স্কুল কর্তৃপক্ষ যোগ্য পড়ুয়াদের চিহ্নিত করে",
+        "স্কুল অফিসিয়াল পোর্টালে পড়ুয়ার তথ্য জমা দেয়",
+        "আবেদনপত্র (অনলাইন বা অফলাইন) পূরণ করুন",
+        "প্রয়োজনীয় নথি জমা দিন",
+        "স্কুল ও সংশ্লিষ্ট সরকারি দফতর তথ্য যাচাই করে",
+        "অনুমোদনের পরে DBT-তে টাকা পড়ুয়ার ব্যাংক অ্যাকাউন্টে জমা হয়"
+      ],
+      "official_website": "https://anagrasarkalyan.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-west-bengal-medhashree-scheme.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=dhvF1mvtEOs",
+        "https://www.youtube.com/watch?v=aIq0ABzKCFE"
+      ],
+      "source": [
+        {
+          "title": "West Bengal Medhashree Scheme - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-west-bengal-medhashree-scheme.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Backward Classes Welfare Department, Government of West Bengal",
+          "url": "https://anagrasarkalyan.gov.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Rs 800 per year, class V-VIII OBC eligibility, the Rs 2.5 lakh family income ceiling, documents and the school-routed DBT process are verified on the official West Bengal State Portal scheme page. The Backward Classes Welfare Department site lists the class V-VIII Shikshashree/Medhashree application under a bare IP-based link rather than a stable official domain, so apply_online_url is left empty instead of publishing an unstable address.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "shikshashree-scholarship",
+      "name_en": "Shikshashree Scholarship for SC and ST Students",
+      "name_bn": "শিক্ষাশ্রী বৃত্তি",
+      "category": "west_bengal",
+      "dept": "Backward Classes Welfare Department, Government of West Bengal",
+      "description_bn": "অর্থনৈতিকভাবে দুর্বল SC ও ST পড়ুয়াদের পঞ্চম থেকে অষ্টম শ্রেণিতে পড়াশোনা চালিয়ে যেতে বার্ষিক আর্থিক সহায়তার রাজ্য প্রকল্প।",
+      "benefit": "পঞ্চম থেকে অষ্টম শ্রেণির যোগ্য পড়ুয়া প্রতি বছর ₹৮০০ আর্থিক সহায়তা পান; টাকা DBT-তে সরাসরি পড়ুয়ার ব্যাংক অ্যাকাউন্টে জমা হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের স্থায়ী বাসিন্দা হতে হবে",
+        "তফসিলি জাতি (SC) বা তফসিলি উপজাতি (ST) শ্রেণিভুক্ত হতে হবে",
+        "সরকারি, সরকার-পোষিত বা সরকার-স্বীকৃত স্কুলে পঞ্চম থেকে অষ্টম শ্রেণিতে পড়তে হবে",
+        "পারিবারিক বার্ষিক আয় সাধারণত ₹২.৫ লক্ষের বেশি নয়",
+        "পড়ুয়ার বৈধ ব্যাংক অ্যাকাউন্ট থাকতে হবে",
+        "একই ধরনের অন্য বৃত্তি নেওয়া যাবে না"
+      ],
+      "documents": [
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "পঞ্চম থেকে অষ্টম শ্রেণির শিক্ষাশ্রী/মেধাশ্রী আবেদন অনগ্রসর শ্রেণি কল্যাণ দফতরের পোর্টালের মাধ্যমে জমা দিতে হয়",
+        "বিস্তারিত ধাপ অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "official_website": "https://anagrasarkalyan.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-west-bengal-shikshasree-scheme.aspx",
+      "apply_online_url": "",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=AdpFeyYXtbg",
+        "https://www.youtube.com/watch?v=aIq0ABzKCFE"
+      ],
+      "source": [
+        {
+          "title": "West Bengal Shikshasree Scheme - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-west-bengal-shikshasree-scheme.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Backward Classes Welfare Department, Government of West Bengal",
+          "url": "https://anagrasarkalyan.gov.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Rs 800 per year for classes V-VIII, SC/ST eligibility, the Rs 2.5 lakh income ceiling, West Bengal residence, bank account requirement and the no-duplicate-scholarship condition are verified on the official West Bengal State Portal scheme page. That page did not list required documents or step-by-step application instructions, so both are recorded as not explicitly stated rather than inferred. The Backward Classes Welfare Department site confirms a combined class V-VIII Shikshashree/Medhashree application, but only through a bare IP-based link, so apply_online_url is empty. The State Portal page also references adibasikalyan.gov.in (Tribal Development), relevant for ST students.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-09-03",
+      "start_date": ""
+    },
+    {
+      "id": "bina-mulya-samajik-suraksha-yojana",
+      "name_en": "Bina Mulya Samajik Suraksha Yojana",
+      "name_bn": "বিনা মূল্য সামাজিক সুরক্ষা যোজনা",
+      "category": "west_bengal",
+      "dept": "Labour Department, Government of West Bengal",
+      "description_bn": "অসংগঠিত ক্ষেত্রের শ্রমিক ও স্বনিযুক্ত মানুষদের জন্য সম্পূর্ণ বিনামূল্যে সামাজিক সুরক্ষা ও প্রভিডেন্ট ফান্ডের রাজ্য প্রকল্প।",
+      "benefit": "স্বাভাবিক মৃত্যুতে ₹৫০,০০০ এবং দুর্ঘটনাজনিত মৃত্যুতে ₹২,০০,০০০ পর্যন্ত সহায়তা; অক্ষমতার ক্ষেত্রে ₹৫০,০০০ থেকে ₹২,০০,০০০ পর্যন্ত ক্ষতিপূরণ। শ্রমিকের কোনও চাঁদা ছাড়াই সরকার-পোষিত প্রভিডেন্ট ফান্ডের সুবিধা; পুরো সুরক্ষা সম্পূর্ণ বিনামূল্যে।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের বাসিন্দা হতে হবে",
+        "বয়স ১৮ থেকে ৬০ বছরের মধ্যে হতে হবে",
+        "অসংগঠিত ক্ষেত্রের শ্রমিক বা স্বনিযুক্ত হতে হবে",
+        "পারিবারিক আয় মাসে সর্বোচ্চ ₹৬,৫০০ (নির্মাণ ও পরিবহন শ্রমিকদের ক্ষেত্রে ব্যতিক্রম আছে)"
+      ],
+      "documents": [
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "অফিসিয়াল BM-SSY পোর্টালে অনলাইনে আবেদন করুন, অথবা আঞ্চলিক শ্রম দফতরে অফলাইনে আবেদন করুন",
+        "ব্যক্তিগত, পেশাগত ও নমিনির তথ্য দিয়ে আবেদনপত্র পূরণ করুন",
+        "নথি জমা দিয়ে নিবন্ধন সম্পূর্ণ করুন",
+        "কর্তৃপক্ষ তথ্য যাচাই করে নিবন্ধন অনুমোদন করবে",
+        "নিবন্ধন আইডি/কার্ড ও SSIN সংগ্রহ করে সুবিধা নিন"
+      ],
+      "official_website": "https://bmssy.wblabour.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-bina-mulya-samajik-suraksha-yojana.aspx",
+      "apply_online_url": "https://bmssy.wblabour.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=wdirwy7t_2Y",
+        "https://www.youtube.com/watch?v=r7YPAG1FMXA"
+      ],
+      "source": [
+        {
+          "title": "Bina Mulya Samajik Suraksha Yojana - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-bina-mulya-samajik-suraksha-yojana.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Benefit amounts, 18-60 age band, unorganised-sector and Rs 6,500 monthly family income conditions, and the online/offline application route are verified on the official West Bengal State Portal scheme page, which names bmssy.wblabour.gov.in as the official portal. The page did not list required documents, so that is recorded explicitly rather than inferred.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    },
+    {
+      "id": "utkarsh-bangla",
+      "name_en": "Utkarsh Bangla",
+      "name_bn": "উৎকর্ষ বাংলা",
+      "category": "west_bengal",
+      "dept": "Department of Technical Education, Training and Skill Development, Government of West Bengal",
+      "description_bn": "রাজ্যের যুবক-যুবতীদের বিনামূল্যে বৃত্তিমূলক ও কর্মসংস্থানমুখী দক্ষতা প্রশিক্ষণ দেওয়ার পশ্চিমবঙ্গ সরকারের প্রধান দক্ষতা উন্নয়ন প্রকল্প।",
+      "benefit": "অনুমোদিত ট্রেডে সম্পূর্ণ বিনামূল্যে দক্ষতা প্রশিক্ষণ। নির্মাণ, পোশাক, স্বাস্থ্য, IT-ITES, আতিথেয়তা-সহ বিভিন্ন ক্ষেত্রে স্বল্পমেয়াদি মডিউলার কোর্স; সফলভাবে শেষ করলে শংসাপত্র, কর্মসংস্থানে সহায়তা ও শিল্পসংস্থার সঙ্গে সংযোগ এবং স্বনিযুক্তির জন্য উদ্যোগ-দক্ষতার সহায়তা। জেলাস্তরে প্রশিক্ষণের সুযোগ পাওয়া যায়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের বাসিন্দা হতে হবে",
+        "সাধারণভাবে বয়স ১৫ থেকে ৪৫ বছরের মধ্যে; তবে নির্বাচিত কোর্সের ন্যূনতম বয়স ও অন্যান্য শর্ত ভিন্ন হতে পারে।",
+        "বেকার, আংশিক নিযুক্ত বা দক্ষতা বাড়াতে ইচ্ছুক হতে হবে",
+        "নির্বাচিত ট্রেডের ন্যূনতম শিক্ষাগত যোগ্যতা থাকতে হবে",
+        "মহিলা, সংখ্যালঘু, SC/ST ও বিশেষভাবে সক্ষম ব্যক্তিদের জন্য বিশেষ উদ্যোগ থাকতে পারে"
+      ],
+      "documents": [
+        "আধার কার্ড",
+        "ভোটার কার্ড",
+        "বসবাসের প্রমাণ",
+        "শিক্ষাগত যোগ্যতার শংসাপত্র",
+        "প্রযোজ্য ক্ষেত্রে জাতিগত বা প্রতিবন্ধকতার শংসাপত্র",
+        "ব্যাংক পাসবই",
+        "পাসপোর্ট মাপের ছবি"
+      ],
+      "application_process": [
+        "অফিসিয়াল পোর্টালে যান বা নিকটবর্তী অনুমোদিত প্রশিক্ষণ কেন্দ্রে যোগাযোগ করুন",
+        "উপলব্ধ কোর্স ও যোগ্যতার শর্ত দেখে নিন",
+        "ব্যক্তিগত, শিক্ষাগত ও যোগাযোগের তথ্য দিয়ে নিবন্ধন করুন",
+        "প্রয়োজনীয় নথি জমা দিন",
+        "প্রশিক্ষণ কর্তৃপক্ষের যাচাইয়ের পরে উপযুক্ত ব্যাচে ভর্তি হোন",
+        "ক্লাসরুম ও হাতেকলমে প্রশিক্ষণ সম্পূর্ণ করুন",
+        "মূল্যায়নের পরে শংসাপত্র ও কর্মসংস্থান সহায়তা পান"
+      ],
+      "official_website": "https://www.pbssd.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-utkarsh-bangla.aspx",
+      "apply_online_url": "https://www.pbssd.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [],
+      "source": [
+        {
+          "title": "Utkarsh Bangla - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-utkarsh-bangla.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PBSSD Trainee Enquiry - official Utkarsh Bangla portal",
+          "url": "https://pbssd.gov.in/trainee_enquiry",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PBSSD Cashier Course Details - course-specific minimum age",
+          "url": "https://pbssd.gov.in/course/details/34173cb38f07f89ddbebc2ac9128303f/018b59ce1fd616d874afad0f44ba338d",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "The West Bengal State Portal gives a general 15–45 age range. PBSSD identifies the Department of Technical Education, Training and Skill Development as the administering department. A specific PBSSD Cashier course detail page states a minimum age of 14 years for that course and currently shows registration unavailable. Age and eligibility therefore must be checked against the selected course; neither 14 nor 15 should be represented as a universal minimum for every course.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "উৎকর্ষ বাংলার প্রশাসনিক দপ্তর ও কোর্সভিত্তিক বয়সের শর্ত আরও নির্দিষ্ট করা হয়েছে; সাধারণ বয়সসীমা ও নির্দিষ্ট কোর্সের ন্যূনতম বয়স আলাদা করে দেখানো হয়েছে।",
+      "last_updated": "2026-11-15",
+      "last_verified_at": "2026-11-15",
+      "start_date": ""
+    },
+    {
+      "id": "west-bengal-migrant-workers-welfare-scheme",
+      "name_en": "West Bengal Migrant Workers Welfare Scheme (Karmasathi - Parijayee Shramik)",
+      "name_bn": "পশ্চিমবঙ্গ পরিযায়ী শ্রমিক কল্যাণ প্রকল্প (কর্মসাথী – পরিযায়ী শ্রমিক)",
+      "category": "west_bengal",
+      "dept": "Labour Department, Government of West Bengal",
+      "description_bn": "রাজ্যের বাইরে কর্মরত পশ্চিমবঙ্গের পরিযায়ী শ্রমিকদের নিবন্ধন করে মৃত্যু, দুর্ঘটনা ও অন্যান্য বিপদে আর্থিক সহায়তা দেওয়ার প্রকল্প।",
+      "benefit": "স্বাভাবিক মৃত্যুতে নমিনি ₹৫০,০০০ এবং দুর্ঘটনাজনিত মৃত্যুতে ₹২,০০,০০০ পান। দেহ ফিরিয়ে আনার জন্য ₹২৫,০০০ এবং রাজ্যের বাইরে মৃত্যুর ক্ষেত্রে ₹৩,০০০ সহায়তা। অক্ষমতার ক্ষেত্রে ₹৫০,০০০ থেকে ₹১ লক্ষ পর্যন্ত সহায়তা। এছাড়া মজুরি সংক্রান্ত সমস্যা, নির্যাতন, পাচার এবং প্রাকৃতিক দুর্যোগ বা মহামারির মতো পরিস্থিতিতেও সহায়তা দেওয়া হয়।",
+      "eligibility": [
+        "পশ্চিমবঙ্গের বাসিন্দা হতে হবে",
+        "বয়স ১৪ থেকে ৬০ বছরের মধ্যে হতে হবে",
+        "পশ্চিমবঙ্গের বাইরে (অন্য রাজ্য, কেন্দ্রশাসিত অঞ্চল বা বিদেশে) কর্মরত বা কাজে যেতে পারেন এমন হতে হবে"
+      ],
+      "documents": [
+        "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
+      ],
+      "application_process": [
+        "কর্মসাথী (পরিযায়ী শ্রমিক) পোর্টালে যান",
+        "মোবাইল নম্বর ও OTP দিয়ে নিবন্ধন করুন",
+        "ব্যক্তিগত, ঠিকানা ও কর্মসংস্থানের তথ্য পূরণ করুন",
+        "প্রয়োজনীয় নথি আপলোড করে জমা দিন এবং MWIN নম্বর সংগ্রহ করুন",
+        "সুবিধা দাবি করতে পোর্টালে আবার লগ ইন করুন",
+        "সহায়ক নথি আপলোড করে অনলাইনে দাবি জমা দিন"
+      ],
+      "official_website": "https://karmasathips.wblabour.gov.in/",
+      "official_scheme_url": "https://wb.gov.in/government-schemes-details-west-bengal-migrant-worker-welfare-scheme.aspx",
+      "apply_online_url": "https://karmasathips.wblabour.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [
+        "https://www.youtube.com/watch?v=riRl8fkxyjM",
+        "https://www.youtube.com/watch?v=-y_2uhypkvg"
+      ],
+      "source": [
+        {
+          "title": "West Bengal Migrant Worker Welfare Scheme - West Bengal State Portal",
+          "url": "https://wb.gov.in/government-schemes-details-west-bengal-migrant-worker-welfare-scheme.aspx",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Karmasathi (Parijayee Shramik) portal, Labour Department, Government of West Bengal",
+          "url": "https://karmasathips.wblabour.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Benefit amounts, the 14-60 age band, the outside-West-Bengal employment condition and the portal registration and claim steps are verified on the official West Bengal State Portal scheme page. The Karmasathi (Parijayee Shramik) portal confirms it is run by the Labour Department, Government of West Bengal, and confirms the compensation and assistance scope. The State Portal page named the portal without a URL, so the portal address was confirmed directly against the official wblabour.gov.in domain. Required documents were not listed on either accessible official source.",
+      "change_type": "no_change",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
+      "last_updated": "",
+      "last_verified_at": "2026-11-07",
+      "start_date": ""
+    }
+  ]
+}

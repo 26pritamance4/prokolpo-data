@@ -3,9 +3,9 @@
   "project": "Prokolpo Bondhu",
   "dataset_type": "production",
   "total_records": 38,
-  "verified_records": 32,
-  "needs_review_records": 6,
-  "last_verified_at": "2026-11-22",
+  "verified_records": 30,
+  "needs_review_records": 8,
+  "last_verified_at": "2026-12-01",
   "schemes": [
     {
       "id": "annapurna-yojana",
@@ -28,12 +28,12 @@
         "সক্রিয় মোবাইল নম্বর"
       ],
       "application_process": [
-        "প্রথমে পশ্চিমবঙ্গ সরকারের অন্নপূর্ণা যোজনা পেজে যোগ্যতা ও প্রয়োজনীয় নথি যাচাই করুন।",
-        "অনলাইন আবেদনের জন্য সরকারি scheme page-এ নির্দেশিত Social Registry portal ব্যবহার করুন: https://socialregistry.wb.gov.in/।",
-        "বিকল্পভাবে Family Level Data Collection form সংশ্লিষ্ট BDO, SDO অথবা Kolkata Municipal Corporation এলাকার Ward Office-এ জমা দিন।",
-        "পোর্টালে বর্তমানে যে নাগরিক-নির্দেশনা দেখানো হয়, সেটিই অনুসরণ করুন; আলাদা registration, OTP বা family-data workflow নিশ্চিত না করে অ্যাপে ধাপ হিসেবে দেখাবেন না।"
+        "পশ্চিমবঙ্গ সরকারের অন্নপূর্ণা যোজনা পেজে যোগ্যতা ও প্রয়োজনীয় নথি যাচাই করুন।",
+        "অনলাইন আবেদন জমা দেওয়ার জন্য রাজ্য সরকারের scheme page-এ নির্দেশিত Social Registry portal ব্যবহার করুন: https://socialregistry.wb.gov.in/।",
+        "বিকল্পভাবে Family Level Data Collection Form ডাউনলোড করে সংশ্লিষ্ট BDO, SDO অথবা Kolkata Municipal Corporation এলাকার Ward Office-এ জমা দিন।",
+        "আবেদন জমা দেওয়ার পরে Annapurna Yojana Portal-এর Track Applicant Status সুবিধা ব্যবহার করুন। ওই পোর্টালে Office User Login আলাদা; নাগরিকদের সেটি ব্যবহার করা উচিত নয়।"
       ],
-      "official_website": "https://socialregistry.wb.gov.in/",
+      "official_website": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
       "official_scheme_url": "https://wb.gov.in/government-schemes-details-annaapurna-yojana.aspx",
       "apply_online_url": "https://socialregistry.wb.gov.in/",
       "form_pdf_url": "",
@@ -53,16 +53,34 @@
           "url": "https://socialregistry.wb.gov.in/",
           "source_type": "official_application_portal",
           "published_or_updated_date": ""
+        },
+        {
+          "title": "Annapurna Yojana Portal — applicant status and downloadable forms",
+          "url": "https://socialsecurity.wb.gov.in/",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Annapurna Yojana Family Level Data Collection Form (English)",
+          "url": "https://socialsecurity.wb.gov.in/public/pdf/Annapurna_Yojana_Family_Level_Data_Collection_Form_English.pdf",
+          "source_type": "official_pdf",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "WCDSW Administrative Notices — Annapurna Yojana notification listed 20 May 2026",
+          "url": "https://wcdsw.wb.gov.in/notice/administrative_notice",
+          "source_type": "official_department_page",
+          "published_or_updated_date": "2026-05-20"
         }
       ],
       "government_level": "west_bengal",
       "scheme_status": "active",
-      "verification_status": "verified",
-      "verification_notes": "Benefit, eligibility, documents and online/offline routes verified from current West Bengal official sources.",
-      "change_type": "process_changed",
-      "detected_change_summary_bn": "পশ্চিমবঙ্গ সরকারের প্রকাশিত নির্দেশনা অনুযায়ী অন্নপূর্ণা যোজনার অনলাইন প্রবেশ লিঙ্ক ও আবেদন-ধাপ সংশোধন করা হয়েছে; Android-এ লিঙ্ক খোলার পরীক্ষা এখনও বাকি।",
-      "last_updated": "2026-11-15",
-      "last_verified_at": "2026-11-15",
+      "verification_status": "needs_review",
+      "verification_notes": "পশ্চিমবঙ্গ সরকারের scheme page-এ Social Registry-কে online application route বলা হয়েছে। তবে reviewer-এর দেওয়া in-app screenshot-এ Social Registry পেজ ফাঁকা দেখা গেছে। সাধারণ Android browser-এ নাগরিকদের আবেদন-প্রক্রিয়া সফলভাবে খোলা যাচ্ছে কি না পুনরায় যাচাই করা প্রয়োজন। Social Security portal-এ আবেদনকারীর status দেখা ও form download-এর সুবিধা রয়েছে; এটিকে Social Registry-এর online submission route-এর বিকল্প হিসেবে নিশ্চিত করা হয়নি।",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "অন্নপূর্ণা যোজনার scheme page-কে প্রধান তথ্যসূত্র করা হয়েছে; Social Security portal ও Family Level Data Collection Form-কে আবেদন-পরবর্তী status/form-এর সহায়ক উৎস হিসেবে যুক্ত করা হয়েছে। Social Registry-এর নাগরিক-প্রবেশপথ পুনরায় পরীক্ষা না হওয়া পর্যন্ত needs_review রাখা হয়েছে।",
+      "last_updated": "2026-12-01",
+      "last_verified_at": "2026-12-01",
       "start_date": "2026-06-03"
     },
     {
@@ -752,10 +770,10 @@
         "অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই"
       ],
       "application_process": [
-        "PMAY-G-তে সাধারণত সরাসরি উন্মুক্ত অনলাইন আবেদন নয়; সরকারি সমীক্ষা ও যাচাইয়ের মাধ্যমে সম্ভাব্য পরিবার চিহ্নিত করা হয়",
-        "নাম ও যোগ্যতার অবস্থা জানতে স্থানীয় গ্রাম পঞ্চায়েত বা সংশ্লিষ্ট গ্রামীণ উন্নয়ন দপ্তরের সঙ্গে যোগাযোগ করুন",
-        "Awaas+ সমীক্ষায় অন্তর্ভুক্ত হলে প্রয়োজনীয় পারিবারিক ও বর্তমান বাসস্থানের তথ্য প্রদান করুন",
-        "অফিসিয়াল PMAY-G পোর্টালে সুবিধাভোগীর অবস্থা পরীক্ষা করুন"
+        "PMAY-G-তে সাধারণত সাধারণ ওয়েব-ফর্মের মাধ্যমে সরাসরি আবেদন নয়; সরকারি সমীক্ষা ও যাচাইয়ের মাধ্যমে সম্ভাব্য যোগ্য পরিবার চিহ্নিত করা হয়।",
+        "নাম ও যোগ্যতার অবস্থা জানতে স্থানীয় গ্রাম পঞ্চায়েত বা সংশ্লিষ্ট গ্রামীণ উন্নয়ন দপ্তরের সঙ্গে যোগাযোগ করুন।",
+        "যোগ্য পরিবার Awaas+ 2024 মোবাইল অ্যাপে Self-Survey করতে পারে; প্রাক্-নিবন্ধিত Surveyor-এর মাধ্যমে Assisted Survey-ও করা হয়। অ্যাপে Aadhaar-ভিত্তিক e-KYC ও নির্ধারিত household survey তথ্য নেওয়া হয়।",
+        "Awaas+ অ্যাপের সরকারি নির্দেশনা অনুসরণ করুন। Prokolpo Bondhu-তে PMAY-G আবেদন জমা হয় না; সুবিধাভোগীর অবস্থা স্থানীয় কর্তৃপক্ষ ও সরকারি PMAY-G ব্যবস্থায় যাচাই করুন।"
       ],
       "official_website": "https://pmayg.dord.gov.in/netiayHome/Home.aspx",
       "official_scheme_url": "https://pmayg.dord.gov.in/netiayHome/about.aspx",
@@ -789,16 +807,34 @@
           "url": "https://pmayg.gov.in/infoapp.html",
           "source_type": "official_scheme_page",
           "published_or_updated_date": ""
+        },
+        {
+          "title": "PMAY-G / AwaasPlus official portal referenced by Ministry of Rural Development",
+          "url": "https://pmayg.nic.in/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Ministry of Rural Development — Self-Surveys under PMAY-G",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082688&lang=2&reg=48",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2024-12-10"
+        },
+        {
+          "title": "Ministry of Rural Development — Introduction of AwaasPlus App under PMAY-G",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2152589&lang=2&reg=48",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2025-08-05"
         }
       ],
       "government_level": "central",
       "scheme_status": "active",
-      "verification_status": "verified",
-      "verification_notes": "The previous homepage-as-application-link was removed. PMAY-G beneficiary identification is survey/list based rather than a normal public application form.",
+      "verification_status": "needs_review",
+      "verification_notes": "Ministry of Rural Development-এর Awaas+ SOP ও PIB প্রকাশনা অনুযায়ী যোগ্য পরিবার Awaas+ 2024 app-এ Self-Survey করতে পারে এবং pre-registered Surveyor-এর মাধ্যমে Assisted Survey হয়। PMAY-G সাধারণ public web-form নয়। বর্তমান pmayg.dord.gov.in route-এ 401 এবং pmayg.nic.in route-এ automated check-এ 502 পাওয়া গেছে; সাধারণ Android browser-এ citizen access নিশ্চিত না হওয়া পর্যন্ত needs_review রাখা হয়েছে।",
       "change_type": "source_changed",
-      "detected_change_summary_bn": "PMAY-G রেকর্ডে AwaasPlus 2024 সমীক্ষা ও self/assisted survey-সংক্রান্ত সরকারি তথ্যের লিঙ্ক যুক্ত করা হয়েছে; এটি সাধারণ অনলাইন আবেদনপত্র নয়。",
-      "last_updated": "2026-11-15",
-      "last_verified_at": "2026-11-15",
+      "detected_change_summary_bn": "Awaas+ 2024-এর Self-Survey ও pre-registered Surveyor-এর Assisted Survey সম্পর্কে Ministry/PIB-এর সরকারি তথ্য যুক্ত করা হয়েছে; PMAY-G-কে সাধারণ online application form হিসেবে দেখানো হবে না। সরকারি portal-এর public access পরীক্ষা বাকি থাকায় needs_review রাখা হয়েছে।",
+      "last_updated": "2026-12-01",
+      "last_verified_at": "2026-12-01",
       "start_date": "2016-04-01"
     },
     {
@@ -1033,11 +1069,11 @@
         "বাসিন্দা ও সংখ্যালঘু পরিচয় নথি"
       ],
       "application_process": [
-        "NSP-WB/Aikyashree-এর বর্তমান সরকারি আবেদন পোর্টাল বা নিকটবর্তী Bangla Sahayata Kendra-তে যোগাযোগ করুন",
-        "প্রযোজ্য scholarship component ও academic year নির্বাচন করুন",
-        "শিক্ষা, নম্বর, আয়, বাসস্থান, সংখ্যালঘু পরিচয় ও ব্যাংক-সংক্রান্ত তথ্য পূরণ করুন",
-        "পোর্টাল/প্রতিষ্ঠান যে নথি চায় তা জমা দিয়ে আবেদন সম্পন্ন করুন",
-        "Application ID সংরক্ষণ করে সরকারি পোর্টালের Track Application সুবিধা ব্যবহার করুন"
+        "আবেদনের আগে WBMDFC-এর বর্তমান Aikyashree/NSP-WB নির্দেশিকা ও সংশ্লিষ্ট academic year-এর notice যাচাই করুন।",
+        "২০২৬–২৭ শিক্ষাবর্ষের জন্য Hooghly Mohsin College-এর ২৩ নভেম্বর ২০২৬-এর notice-এ https://nspwb.wbmdfc.org/ পোর্টাল নির্দেশ করা হয়েছে; আবেদন করার আগে পোর্টালে বর্তমান notice ও deadline দেখুন।",
+        "প্রযোজ্য scholarship component ও Fresh/Renewal category নির্বাচন করে পোর্টালের নির্দেশ অনুযায়ী তথ্য পূরণ করুন।",
+        "Bangla Sahayata Kendra-তে Aikyashree application সহায়তা পরিষেবা তালিকাভুক্ত আছে; প্রয়োজনে নিকটস্থ BSK বা WBMDFC-এর সঙ্গে যোগাযোগ করুন।",
+        "আবেদন জমা দেওয়ার পর Application ID সংরক্ষণ করুন এবং সংশ্লিষ্ট সরকারি পোর্টালের Track Application নির্দেশনা অনুসরণ করুন।"
       ],
       "official_website": "https://www.wbmdfc.net/",
       "official_scheme_url": "https://wb.gov.in/duare_sarkar/Aikyashree.pdf",
@@ -1055,9 +1091,9 @@
           "published_or_updated_date": ""
         },
         {
-          "title": "Bangla Sahayata Kendra - Application for Aikyashree Scholarship",
+          "title": "Bangla Sahayata Kendra — Services Catalogue (includes Aikyashree application service)",
           "url": "https://bsk.wb.gov.in/v3_services?lang=en",
-          "source_type": "official_application_portal",
+          "source_type": "official_department_page",
           "published_or_updated_date": ""
         },
         {
@@ -1065,16 +1101,40 @@
           "url": "https://www.wbmdfc.net/",
           "source_type": "official_department_page",
           "published_or_updated_date": ""
+        },
+        {
+          "title": "Aikyashree Scholarship 2026-27 Portal — current applicant route corroborated by Hooghly Mohsin College notice",
+          "url": "https://nspwb.wbmdfc.org/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Bangla Sahayata Kendra — Government Scheme Catalogue",
+          "url": "https://bsk.wb.gov.in/v3_all-schemes",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Bangla Sahayata Kendra service notification 352-CS/2020 (14 October 2020)",
+          "url": "https://bsk.wb.gov.in/download/BSK%20Notification_352-CS_2020%20dated%2014-10-2020.pdf",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2020-10-14"
+        },
+        {
+          "title": "Hooghly Mohsin College — Aikyashree Scholarship 2026-27 application notice",
+          "url": "https://hooghlymohsincollege.ac.in/wp-content/uploads/2026/11/AIKYASHREE-SCHOLARSHIP-2026-2027.pdf",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2026-11-23"
         }
       ],
       "government_level": "west_bengal",
       "scheme_status": "active",
       "verification_status": "needs_review",
-      "verification_notes": "The Government of West Bengal Aikyashree FAQ confirms the older scheme components and thresholds: Pre/Post-Matric 50% and family income up to ₹2 lakh; Merit-cum-Means technical/professional course, 50% marks and income up to ₹2.5 lakh. The official BSK service catalogue confirms Aikyashree application service. However, an official WBMDFC notification for the 2026-27 cycle, current component-wise award amounts and application dates could not be directly retrieved in this verification run. Non-official pages report 2026-27 portal dates, but these were not used as authoritative evidence. Marked needs_review rather than asserting current cycle dates/amounts.",
-      "change_type": "correction",
-      "detected_change_summary_bn": "পশ্চিমবঙ্গ সরকারের Aikyashree FAQ থেকে component-ভিত্তিক নম্বর ও আয়সীমা যুক্ত করা হয়েছে; ২০২৬–২৭-এর সরকারি বিজ্ঞপ্তি সরাসরি যাচাই করা না যাওয়ায় needs_review রাখা হয়েছে।",
-      "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "verification_notes": "Hooghly Mohsin College-এর 23.11.2026 তারিখের notice-এ Aikyashree 2026–27 application-এর জন্য nspwb.wbmdfc.org দেওয়া হয়েছে। BSK-র বর্তমান service catalogue-এ Aikyashree application transaction service হিসেবে তালিকাভুক্ত। তবে WBMDFC-এর current-cycle notice সরাসরি পাওয়া যায়নি এবং portal automated check-এ 403 দিয়েছে। WBMDFC-এর confirmation ও সাধারণ ব্যবহারকারীর portal access নিশ্চিত না হওয়া পর্যন্ত needs_review রাখা হয়েছে।",
+      "change_type": "source_changed",
+      "detected_change_summary_bn": "Aikyashree-র বর্তমান NSP-WB URL-কে ২০২৬–২৭ শিক্ষাবর্ষের একটি কলেজের সরকারি notice দিয়ে corroborate করা হয়েছে; BSK-র বর্তমান service catalogue ও Chief Secretary notification যোগ করা হয়েছে। WBMDFC-এর সরাসরি current-cycle circular এবং portal access নিশ্চিত না হওয়ায় needs_review বজায় রাখা হয়েছে।",
+      "last_updated": "2026-12-01",
+      "last_verified_at": "2026-12-01",
       "start_date": "2019-04-01"
     },
     {

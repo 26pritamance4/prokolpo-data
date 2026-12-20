@@ -5,7 +5,7 @@
   "total_records": 41,
   "verified_records": 41,
   "needs_review_records": 0,
-  "last_verified_at": "2026-12-18",
+  "last_verified_at": "2026-12-20",
   "schemes": [
     {
       "id": "annapurna-yojana",
@@ -340,9 +340,9 @@
       "verification_status": "verified",
       "verification_notes": "Current official WBSCC portal confirms the ₹10 lakh ceiling, 4% simple interest, 1% interest concession for servicing interest during study, age ceiling of 40 and 15-year repayment. Official FAQ supplies the upload checklist and confirms that no separate domicile/caste certificate or hard-copy submission is required; 10-year West Bengal residence is supported by self-declaration.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2021-06-30"
     },
     {
@@ -421,28 +421,38 @@
       "description_bn": "মেধাবী কিন্তু আর্থিকভাবে দুর্বল ছাত্রছাত্রীদের একাদশ শ্রেণি থেকে উচ্চশিক্ষা ও গবেষণায় সহায়তার বৃত্তি।",
       "benefit": "কোর্স ও স্তর অনুযায়ী মাসে ₹১,০০০ থেকে ₹৮,০০০ পর্যন্ত বৃত্তি।",
       "eligibility": [
-        "পশ্চিমবঙ্গের যোগ্য প্রতিষ্ঠানে নিয়মিত কোর্সে পড়তে হবে",
-        "HS/UG স্তরে কমপক্ষে ৬০% নম্বর",
-        "PG General-এ ৫৩% এবং PG Technical-এ ৫৫%",
-        "বার্ষিক পারিবারিক আয় ₹২.৫০ লক্ষের বেশি নয়",
-        "পোর্টালে ২০২১ থেকে ২০২৫ সালের উত্তীর্ণদের কথা উল্লেখ আছে",
-        "একই কোর্সে অন্য সরকারি বৃত্তি একসঙ্গে নেওয়া যায় না"
+        "পশ্চিমবঙ্গের বাসিন্দা (domicile) হতে হবে এবং রাজ্যের যোগ্য প্রতিষ্ঠানে নিয়মিত কোর্সে পড়তে হবে",
+        "একাদশ-দ্বাদশ, ডিপ্লোমা, D.El.Ed ও স্নাতক স্তরে শেষ যোগ্যতা-পরীক্ষায় কমপক্ষে ৬০% নম্বর; B.Ed-এর মতো প্রশিক্ষণ কোর্সে নতুন আবেদনে ৫৩%—তবে পোর্টালের Guidelines PDF-এ স্নাতকোত্তর যোগ্যতায় আবেদনের জন্য কম নম্বর লেখা আছে, তাই B.Ed আবেদনকারীরা হেল্পলাইনে জেনে নিন",
+        "স্নাতকোত্তর স্তরে সাধারণ শাখায় কোনো State University থেকে স্নাতকে অনার্স বিষয়ে কমপক্ষে ৫৩% নম্বর; ইঞ্জিনিয়ারিং/টেকনোলজি/ফার্মাসি শাখায় কোনো State University বা পশ্চিমবঙ্গের AICTE-অনুমোদিত প্রতিষ্ঠান থেকে স্নাতকে ৫৫% নম্বর",
+        "রাজ্যের প্রতিষ্ঠান থেকে স্নাতক হয়ে রাজ্যের বিশ্ববিদ্যালয়ে বিজ্ঞান, কলা বা বাণিজ্যে স্নাতকোত্তর পড়া ছাত্রীরা কন্যাশ্রী (K3) হিসেবে ৪৫% নম্বরেই আবেদন করতে পারেন",
+        "পরিবারের বার্ষিক আয় সর্বোচ্চ ₹২.৫০ লক্ষ; তবে বোর্ড টপার, কন্যাশ্রী (K3) ও M.Phil/Ph.D আবেদনকারীদের জন্য এই আয়সীমা নেই",
+        "উত্তীর্ণ হওয়ার বছর (SVMCM পোর্টালের ২০২৫-২৬ পর্বের নিয়ম): ২০২৫ সালে উত্তীর্ণ হতে হবে; ২০২১, ২০২২, ২০২৩ বা ২০২৪ সালে উত্তীর্ণরা তখন অনিবার্য কারণে ভর্তি হতে না পারলে এবং বিজ্ঞপ্তির বছরে ভর্তি হলে তবেই যোগ্য। পরের পর্বের জন্য নতুন বিজ্ঞপ্তি দেখে নিন",
+        "একাদশ-দ্বাদশ স্তর: Guidelines অনুযায়ী পশ্চিমবঙ্গ মধ্যশিক্ষা পর্ষদের (West Bengal Board of Secondary Education) বাইরের ছাত্রছাত্রীরা আবেদন করতে পারেন না। মাদ্রাসা বোর্ডের ছাত্রছাত্রীরা আবেদনের আগে হেল্পলাইনে জেনে নিন",
+        "স্নাতক স্তর: Guidelines-এ পশ্চিমবঙ্গ উচ্চ মাধ্যমিক শিক্ষা সংসদ বা মাদ্রাসা শিক্ষা পর্ষদের উচ্চ মাধ্যমিক পরীক্ষার ৬০% নম্বরের কথা বলা আছে; অন্য বোর্ড থেকে পাশ করে থাকলে আবেদনের আগে হেল্পলাইনে জেনে নিন",
+        "গবেষণা স্তর: সরকারি সাহায্যপ্রাপ্ত (State-aided) প্রতিষ্ঠানে পূর্ণ সময়ের M.Phil/Ph.D করা Non-NET ও NET-LS গবেষক, যাঁদের নিবন্ধন ১ এপ্রিল ২০১৭ বা তার পরে। সহায়তা সর্বোচ্চ M.Phil-এ ২ বছর ও Ph.D-তে ৪ বছর, এবং গবেষণাপত্র জমা দেওয়ার দিন পর্যন্ত; NET-LS গবেষক শিক্ষক পদে নিযুক্ত হলে সেই দিন থেকে বন্ধ হয়",
+        "যোগ্য হলেই বৃত্তি নিশ্চিত নয়; মেধাতালিকা ও তহবিল অনুযায়ী বৃত্তি মঞ্জুর হয়",
+        "একই কোর্স বা স্তরে অন্য কোনো সরকারি বৃত্তি একসঙ্গে নেওয়া যায় না",
+        "Renewal-এর শর্ত: আগের বছরে বৃত্তি মঞ্জুর হয়ে থাকতে হবে, সব পরীক্ষা প্রথমবারেই পাস করতে হবে এবং উচ্চ মাধ্যমিক থেকে স্নাতক স্তরে কমপক্ষে ৬০% (B.Ed-এর মতো কোর্সে ৫০%) ও স্নাতকোত্তরে ৫০% নম্বর লাগবে"
       ],
       "documents": [
-        "মার্কশিট",
-        "ভর্তি প্রমাণ",
-        "আয়ের শংসাপত্র",
-        "ব্যাংক অ্যাকাউন্ট ও IFSC",
-        "ছবি ও স্বাক্ষর"
+        "মাধ্যমিক বা সমতুল পরীক্ষার মার্কশিট (উভয় পিঠ)",
+        "শেষ পরীক্ষার মার্কশিট (উভয় পিঠ)",
+        "ভর্তির রসিদ",
+        "পরিবারের আয়ের শংসাপত্র (কন্যাশ্রী K3-এর ক্ষেত্রে লাগে না)",
+        "বাসস্থানের প্রমাণ: আধার, ভোটার কার্ড, রেশন কার্ড বা উপযুক্ত কর্তৃপক্ষের শংসাপত্র",
+        "ব্যাংক পাসবইয়ের প্রথম পাতা, যেখানে অ্যাকাউন্ট নম্বর ও IFSC আছে",
+        "ছবি ও স্বাক্ষর",
+        "২০২৫-২৬ পর্বে যোগ্যতা-পরীক্ষার বছর ২০২৫ না হলে প্রতিষ্ঠান-প্রধানের ঘোষণাপত্র",
+        "Renewal-এর জন্য: শেষ পরীক্ষার মার্কশিট (উভয় পিঠ; সেমেস্টার পদ্ধতি হলে উভয় সেমেস্টারের) ও পরের শ্রেণিতে ভর্তির রসিদ",
+        "M.Phil/Ph.D গবেষকদের তালিকা আলাদা: ছবি, স্বাক্ষর, দশম শ্রেণির মার্কশিট বা Admit Card, ফাঁকা বাতিল চেক (Blank Cancelled Cheque) এবং Ph.D নিবন্ধন বা M.Phil ভর্তির প্রমাণ"
       ],
       "application_process": [
-        "SVMCM পোর্টালে নিবন্ধন করুন",
-        "ব্যক্তিগত, শিক্ষা, আয় ও ব্যাংকের তথ্য পূরণ করুন",
-        "নথি আপলোড করুন",
-        "চূড়ান্ত আবেদন জমা দিন",
-        "পুরোনো সুবিধাভোগী হলে Renewal করুন",
-        "পোর্টাল অনুযায়ী ২০২৫-২৬ শিক্ষাবর্ষের নতুন আবেদনের শেষ তারিখ ১৮ ডিসেম্বর ২০২৬; এর পরে আবেদনের আগে পোর্টালের নোটিস দেখে নিন",
-        "সংখ্যালঘু ছাত্রছাত্রীরা NSP-WB পোর্টালে আবেদন করেন; সেখানে ২০২৬-২৭-এর শেষ তারিখ ৩১ ডিসেম্বর ২০২৬"
+        "SVMCM পোর্টালে নতুন আবেদন ও কন্যাশ্রী (K3)-র নতুন আবেদনের শেষ তারিখ ছিল ১৮ ডিসেম্বর ২০২৬; সেই তারিখ পেরিয়ে গেছে। পরের আবেদন কবে শুরু হবে তা পোর্টালে দেখে নিন",
+        "Renewal: পোর্টালের তালিকায় শেষ তারিখ দেওয়া নেই, কিন্তু নিয়ম অনুযায়ী পরের শ্রেণিতে ভর্তির ১ মাসের মধ্যে আবেদন করতে হয়। আগের Applicant ID ও Password দিয়ে লগইন করুন",
+        "সংখ্যালঘু ছাত্রছাত্রীদের NSP-WB পোর্টালে ২০২৬-২৭ শিক্ষাবর্ষের আবেদনের শেষ তারিখ ৩১ ডিসেম্বর ২০২৬; সেখানে ২০২৫-২৬-এর SVMCM Renewal পরবর্তী বিজ্ঞপ্তি পর্যন্ত খোলা আছে",
+        "নতুন আবেদন আবার শুরু হলে SVMCM পোর্টালে নিবন্ধন করে Applicant ID রেখে দিন, তারপর তথ্য পূরণ ও নথি আপলোড করে আবেদন জমা দিন",
+        "Non-NET M.Phil/Ph.D গবেষকদের নিবন্ধন তাঁদের প্রতিষ্ঠান করে দেয়",
+        "সাহায্যের জন্য টোল-ফ্রি নম্বর ১৮০০-১০২-৮০১৪"
       ],
       "official_website": "https://svmcm.wb.gov.in/",
       "official_scheme_url": "https://svmcm.wb.gov.in/page/about.php",
@@ -470,16 +480,28 @@
           "url": "https://nspwb.wbmdfc.org/",
           "source_type": "official_application_portal",
           "published_or_updated_date": ""
+        },
+        {
+          "title": "SVMCM How to Apply - schedule and documents",
+          "url": "https://svmcm.wb.gov.in/page/application_procedure.php",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "SVMCM Frequently Asked Questions",
+          "url": "https://svmcm.wb.gov.in/page/faq.php",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
         }
       ],
       "government_level": "west_bengal",
       "scheme_status": "active",
       "verification_status": "verified",
-      "verification_notes": "Checked 2026-12-18: the portal names 2025-26 as the running session, with fresh applications reopened until 18-12-2026; the pass-out years 2025-2021 on the About page are consistent with that session. Income ceiling, marks and Rs 1,000-8,000 monthly rates re-confirmed. NSP-WB shows the 2026-27 deadline for minority SVMCM applicants as 31-12-2026. Re-check when the 2026-27 session notice is published.",
-      "change_type": "deadline_changed",
-      "detected_change_summary_bn": "২০২৫-২৬ শিক্ষাবর্ষের নতুন আবেদনের শেষ তারিখ ১৮ ডিসেম্বর ২০২৬ এবং মাসিক বৃত্তির সম্পূর্ণ সীমা (₹১,০০০–₹৮,০০০) যুক্ত করা হয়েছে।",
-      "last_updated": "2026-12-18",
-      "last_verified_at": "2026-12-18",
+      "verification_notes": "Read on the SVMCM portal (schedule, guidelines, FAQ) on 2026-12-19 and 2026-12-20. Fresh and K3 applications 2025 closed on 18-12-2026; renewal shows no closing date in the schedule, while the guidelines ask for it within one month of admission to the next class. The scheme stays active because renewals are open. Added from the guidelines and FAQ: domicile, the groups without an income limit, K3, the rule for earlier pass-out years, renewal conditions and the document list. At HS level the guidelines exclude students from outside the West Bengal Board of Secondary Education; their scope paragraph also names Madrasah Education, so Madrasah students are told to ask. At UG level they name the HS examination of the W.B. Council or the Madrasah board, while the FAQ also lists ICSE/ISC, so others are told to ask. The PG conditions (State University, or an AICTE-approved institute of the state for engineering) and the rule for researchers were added. For B.Ed the About page gives 53% fresh / 50% renewal and the guidelines PDF (page 4, looked at on screen) 53% after a UG course / 50% after a PG course, so B.Ed applicants are told to ask. The pass-year rule is marked as the 2025-26 round, and the separate document list for researchers was added. NSP-WB (read 2026-12-20) gives 31-12-2026 for 2026-27.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "SVMCM পোর্টালে নতুন আবেদনের শেষ তারিখ ১৮ ডিসেম্বর ২০২৬ পেরিয়ে গেছে; Renewal-এর নিয়ম যুক্ত হয়েছে। সংখ্যালঘু ছাত্রছাত্রীদের NSP-WB আবেদনের শেষ তারিখ ৩১ ডিসেম্বর ২০২৬। আয়সীমার ছাড়, কন্যাশ্রী (K3), বোর্ডের শর্ত ও নথির তালিকা সংশোধন করা হয়েছে।",
+      "last_updated": "2026-12-20",
+      "last_verified_at": "2026-12-20",
       "start_date": ""
     },
     {
@@ -489,30 +511,33 @@
       "category": "central",
       "dept": "Department of Agriculture and Farmers Welfare, Government of India",
       "description_bn": "প্রাকৃতিক দুর্যোগ, আবহাওয়া, কীটপতঙ্গ ও রোগে বিজ্ঞাপিত ফসলের ক্ষতির বিরুদ্ধে কৃষকদের বিমা সুরক্ষা।",
-      "benefit": "খরিফ খাদ্যশস্য/তেলবীজে কৃষকের সর্বোচ্চ প্রিমিয়াম ২%, রবি ফসলে ১.৫% এবং বার্ষিক বাণিজ্যিক/উদ্যান ফসলে ৫% বা actuarial rate—যেটি কম।",
+      "benefit": "পশ্চিমবঙ্গে রবি ২০২৬–২০২৭ মরসুমে প্রিমিয়ামের ১০০% রাজ্য সরকার দিচ্ছে; কৃষককে কোনো প্রিমিয়াম দিতে হবে না। প্রাকৃতিক দুর্যোগ, প্রতিকূল আবহাওয়া, পোকার আক্রমণ বা রোগে ফলনের ক্ষতির দাবি বিজ্ঞাপিত এলাকার ফলনের ভিত্তিতে ঠিক হয়; শুধু নিজের জমির ফলন কমলেই টাকা পাওয়া যাবে, এমন নয়। শিলাবৃষ্টি, ভূমিধস, জল জমা, মেঘভাঙা বৃষ্টি বা প্রাকৃতিক আগুনে একক জমির ক্ষতি কেবল নির্দিষ্ট শর্তে ধরা হয়। দাবি মঞ্জুর হলে টাকা DBT-র মাধ্যমে সরাসরি ব্যাংক অ্যাকাউন্টে আসে। প্রকল্পের সাধারণ নিয়মে কৃষকের সর্বোচ্চ প্রিমিয়াম খরিফ খাদ্যশস্য/তেলবীজে ২%, রবি খাদ্যশস্য/তেলবীজে ১.৫% এবং বার্ষিক বাণিজ্যিক/উদ্যান ফসলে ৫%; বিমার প্রকৃত হার (actuarial rate) এর চেয়ে কম হলে সেটিই প্রযোজ্য।",
       "eligibility": [
-        "বিজ্ঞাপিত এলাকার বিজ্ঞাপিত ফসল চাষকারী হতে হবে",
-        "চাষের বৈধ প্রমাণ থাকতে হবে",
-        "মৌসুমি সময়সীমার মধ্যে নিবন্ধন ও প্রিমিয়াম দিতে হবে"
+        "বিজ্ঞাপিত এলাকায় বিজ্ঞাপিত ফসল চাষ করেন এমন সব কৃষক যোগ্য",
+        "ভাগচাষি ও ভাড়ায় জমি নেওয়া চাষিও নির্ধারিত নথি জমা দিলে যোগ্য",
+        "পশ্চিমবঙ্গে প্রকল্পটি খরিফ ২০২৬ থেকে চালু হয়েছে",
+        "ফসল অনুযায়ী নির্ধারিত শেষ তারিখের মধ্যে নাম নথিভুক্ত করতে হবে"
       ],
       "documents": [
-        "পরিচয়পত্র",
+        "আধার কার্ড",
         "মোবাইল নম্বর",
         "ব্যাংক পাসবুক",
         "জমি বা চাষের রেকর্ড",
         "ফসল ও বপনের তথ্য"
       ],
       "application_process": [
-        "PMFBY Farmer Registration খুলুন",
-        "কৃষক, ঠিকানা, পরিচয় ও ব্যাংক তথ্য পূরণ করুন",
-        "ফসল ও জমির তথ্য দিন",
-        "নথি জমা দিয়ে প্রিমিয়াম দিন",
-        "Application Status পরীক্ষা করুন"
+        "পশ্চিমবঙ্গে রবি ২০২৬–২০২৭-এর নাম নথিভুক্তির শেষ তারিখ: আলু, গম ও ছোলা—৩১ ডিসেম্বর; বোরো ধান ও গ্রীষ্মকালীন ভুট্টা—২৮ ফেব্রুয়ারি ২০২৭; গ্রীষ্মকালীন মুগ, তিল ও চিনাবাদাম—১৫ মার্চ ২০২৭; আখ—৩১ মার্চ ২০২৭",
+        "রবি ভুট্টা, মসুর, সরিষা ও খেসারির শেষ তারিখ ছিল ১৫ ডিসেম্বর ২০২৬; সেই তারিখ পেরিয়ে গেছে",
+        "কাছের ব্যাংক শাখা, Common Service Centre (CSC), প্রাথমিক কৃষি ঋণদান সমিতি (PACS) বা অন্য অনুমোদিত কেন্দ্রে নাম নথিভুক্ত করুন; PMFBY পোর্টালে নিজেও আবেদন করা যায়",
+        "জমা দেওয়ার আগে ব্যক্তিগত তথ্য, জমি, ফসল ও ব্যাংক অ্যাকাউন্টের তথ্য মিলিয়ে নিন",
+        "রসিদ বা স্বীকৃতিপত্র রেখে দিন",
+        "ফসলের ক্ষতি হলে ৭২ ঘণ্টার মধ্যে জানান—Crop Insurance App-এ, CSC-তে বা কাছের কৃষি আধিকারিককে; হেল্পলাইন ১৪৪৪৭ নম্বরেও ক্ষতির খবর, প্রশ্ন বা অভিযোগ জানানো যায়",
+        "সব ফসলে একক জমির ক্ষতি ধরা না-ও হতে পারে; আপনার ফসলে কী কী ক্ষতি ধরা হয় তা নাম নথিভুক্তির সময়েই কৃষি আধিকারিক বা CSC-তে জেনে নিন"
       ],
       "official_website": "https://pmfby.gov.in/",
       "official_scheme_url": "https://pmfby.gov.in/guidelines",
       "apply_online_url": "https://pmfby.gov.in/farmerRegistrationForm",
-      "form_pdf_url": "https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf",
+      "form_pdf_url": "",
       "video_url": [
         "https://www.youtube.com/watch?v=nHRfeD6pUNM",
         "https://www.youtube.com/watch?v=sSJCgATZKNQ"
@@ -522,7 +547,7 @@
           "title": "PMFBY official portal",
           "url": "https://pmfby.gov.in/",
           "source_type": "official_application_portal",
-          "published_or_updated_date": "2026-07-22"
+          "published_or_updated_date": "2026-12-16"
         },
         {
           "title": "PMFBY Farmer Registration",
@@ -531,26 +556,50 @@
           "published_or_updated_date": ""
         },
         {
-          "title": "PMFBY Revised Guidelines",
-          "url": "https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf",
-          "source_type": "official_pdf",
+          "title": "PMFBY administrative dashboard - season-wise coverage",
+          "url": "https://pmfby.gov.in/adminStatistics/dashboard",
+          "source_type": "official_scheme_page",
           "published_or_updated_date": ""
         },
         {
-          "title": "PMFBY administrative dashboard - Kharif season coverage (last updated 22 November 2026)",
-          "url": "https://pmfby.gov.in/adminStatistics/dashboard",
+          "title": "PMFBY Rabi 2026-2027 - crop-wise last dates of enrolment, Department of Agriculture, Government of West Bengal",
+          "url": "https://agriculture.wb.gov.in/assets/uploads/notices/notice_6b1a7a84d3df8.jpeg",
+          "source_type": "official_notification",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PM Fasal Bima Yojana (Central & State) - Department of Agriculture, Government of West Bengal",
+          "url": "https://agriculture.wb.gov.in/pm-fasal-bima-yojana-central-state-",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PMFBY official FAQ - premium rates",
+          "url": "https://pmfby.gov.in/faq",
           "source_type": "official_scheme_page",
-          "published_or_updated_date": "2026-11-22"
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PIB Backgrounder - Pradhan Mantri Fasal Bima Yojana",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2304549&reg=48&lang=2",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2026-08-29"
+        },
+        {
+          "title": "PIB - PMFBY completes 5 years: crop loss to be reported within 72 hours",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1687913&reg=48&lang=2",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2021-01-12"
         }
       ],
       "government_level": "central",
       "scheme_status": "active",
       "verification_status": "verified",
-      "verification_notes": "The official PMFBY dashboard shows Kharif 2026 coverage data and was last updated 22-11-2026. The official revised operational guidelines publish the farmer premium caps: 2% for Kharif foodgrain/oilseed, 1.5% for Rabi foodgrain/oilseed and 5% for annual commercial/horticultural crops (or actuarial rate, whichever is lower). Enrollment deadlines and notified crops/areas remain state-, crop- and season-specific; this record intentionally does not state a universal deadline.",
-      "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
-      "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "verification_notes": "Checked 2026-12-19 and 2026-12-20. The West Bengal agriculture department states that PMFBY runs in the state from Kharif 2026 (PIB of 29-08-2026 says the same), that the state pays 100% of the premium for Rabi 2026-27, and the crop-wise last dates. The department's notice is an image; it prints '31 December' for potato, wheat and gram without a year, under the heading Rabi 2026-2027. The general farmer premium caps (2% / 1.5% / 5%, or the actuarial rate if lower) were re-confirmed on the PMFBY FAQ. The 72-hour limit for reporting crop loss is from PIB (12-01-2021). That claims for yield loss go by the notified area, and single-farm losses only under specified conditions, is from PIB (29-08-2026); the state order 1099-AG of 14-10-2026, looked at on screen, limits single-farm cover to some crops, so the farmer is told to ask. The old revised-guidelines PDF was dropped: it is not a form and newer guidelines exist. Re-check after 31-12-2026 and when Kharif 2027 is notified: the free premium is stated for Rabi 2026-27 only.",
+      "change_type": "benefit_changed",
+      "detected_change_summary_bn": "পশ্চিমবঙ্গে রবি ২০২৬–২০২৭ মরসুমে প্রিমিয়ামের পুরোটা রাজ্য সরকার দিচ্ছে; ফসল অনুযায়ী নাম নথিভুক্তির শেষ তারিখ যুক্ত করা হয়েছে। আলু, গম ও ছোলার শেষ তারিখ ৩১ ডিসেম্বর। দাবি কীভাবে ঠিক হয় এবং ক্ষতি ৭২ ঘণ্টার মধ্যে জানানোর নিয়মও যুক্ত হয়েছে।",
+      "last_updated": "2026-12-20",
+      "last_verified_at": "2026-12-20",
       "start_date": "2016-02-18"
     },
     {
@@ -756,9 +805,9 @@
       "verification_status": "verified",
       "verification_notes": "Rechecked against the official September 2024 PMAY-U 2.0 Operational Guidelines and the live MoHUA scheme page, which also links the application portal and 2026 Angikaar guidance. For West Bengal (all other States), BLC/AHP funding is ₹1.50 lakh Central assistance plus minimum ₹1.00 lakh State share per unit, subject to State/project approval and minimum 25% beneficiary share. ISS eligibility is EWS/LIG/MIG with annual household income up to ₹3/6/9 lakh; 4% subsidy applies on the first ₹8 lakh of eligible home loan, with maximum actual release ₹1.80 lakh. The portal lists four verticals: BLC, AHP, ARH and ISS.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2024-09-01"
     },
     {
@@ -894,9 +943,9 @@
       "verification_status": "verified",
       "verification_notes": "Re-verified against the Government of West Bengal district operational page and official FAQ. Eligibility: applicant 18+, unmarried, first marriage; born in WB or resident for 5 years or parents permanent residents; family income up to ₹1.5 lakh; groom 21+; applicant must have a sole-holder active bank account. Benefit remains a one-time ₹25,000. The district page specifies offline submission 30–60 days before the proposed marriage; therefore the previous direct online-application URL was removed from apply_online_url rather than presenting it as the confirmed application route.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2018-04-01"
     },
     {
@@ -908,20 +957,24 @@
       "description_bn": "হাত ও প্রথাগত সরঞ্জাম ব্যবহার করে কাজ করা ১৮টি নির্ধারিত পেশার ঐতিহ্যবাহী কারিগর ও শিল্পীদের পরিচয়, দক্ষতা, আধুনিক সরঞ্জাম, ঋণ ও বাজার সহায়তা দেওয়ার কেন্দ্রীয় প্রকল্প।",
       "benefit": "যোগ্য কারিগর PM Vishwakarma Certificate ও ID Card, ৫–৭ দিনের Basic এবং ১৫ দিন বা তার বেশি Advanced Skill Training-এ দৈনিক ₹৫০০ ভাতা, Basic Training শুরুর সময় সর্বোচ্চ ₹১৫,০০০ toolkit e-voucher, জামানতবিহীন সর্বোচ্চ ₹৩ লক্ষ Enterprise Development Loan (₹১ লক্ষ ও ₹২ লক্ষের দুই tranche; ৫% সুদ), যোগ্য ডিজিটাল লেনদেনে প্রতি লেনদেনে ₹১ (মাসে সর্বোচ্চ ১০০টি) এবং marketing support পেতে পারেন।",
       "eligibility": [
-        "আবেদনকারীর বয়স নিবন্ধনের দিনে কমপক্ষে ১৮ বছর হতে হবে; সর্বোচ্চ বয়সসীমা নেই",
-        "নিজ হাতে ও সরঞ্জাম ব্যবহার করে সরকারি তালিকাভুক্ত ১৮টি ঐতিহ্যবাহী পেশার একটিতে অসংগঠিত ক্ষেত্রে কাজ করতে হবে",
-        "একটি পরিবার থেকে সাধারণত একজন সদস্য সুবিধা পেতে পারেন; পরিবার বলতে স্বামী, স্ত্রী ও অবিবাহিত সন্তান বোঝায়",
+        "আবেদনকারীর বয়স নিবন্ধনের দিনে কমপক্ষে ১৮ বছর হতে হবে",
+        "নিজ হাতে ও সরঞ্জাম ব্যবহার করে সরকারি তালিকাভুক্ত ১৮টি পরিবারভিত্তিক ঐতিহ্যবাহী পেশার একটিতে অসংগঠিত ক্ষেত্রে স্বনিযুক্ত হিসেবে কাজ করতে হবে",
+        "একটি পরিবার থেকে কেবল একজন সদস্য নিবন্ধন করতে ও সুবিধা পেতে পারেন; পরিবার বলতে স্বামী, স্ত্রী ও অবিবাহিত সন্তান বোঝায়",
         "সরকারি কর্মচারী এবং তাঁদের পরিবারের সদস্যরা অযোগ্য",
-        "গত ৫ বছরে PMEGP, PM SVANidhi বা Mudra-র মতো নির্দিষ্ট স্বনিযুক্তি/ঋণ প্রকল্পের সুবিধা নেওয়ার ক্ষেত্রে scheme guideline-এর exclusion প্রযোজ্য; সম্পূর্ণ ঋণ পরিশোধের পর guideline-এ উল্লিখিত ব্যতিক্রম/শর্ত প্রযোজ্য"
+        "গত ৫ বছরে PMEGP, PM SVANidhi বা Mudra-র মতো সরকারি ঋণ-প্রকল্পের ঋণ নিয়ে থাকলে আবেদন করা যায় না। তবে PM SVANidhi বা Mudra ঋণ পুরো শোধ করা থাকলে আবেদন করা যায়; PMEGP ঋণ নিয়ে থাকলে করা যায় না",
+        "প্রথম ধাপের ঋণ পেতে হলে Basic Training শেষ করা থাকতে হবে",
+        "দ্বিতীয় ধাপের ঋণ পেতে হলে প্রথম ধাপের ঋণ শোধ করা থাকতে হবে, ঋণের অ্যাকাউন্ট নিয়মিত থাকতে হবে এবং ব্যবসায় ডিজিটাল লেনদেন চালু থাকতে হবে অথবা Advanced Training নেওয়া থাকতে হবে; প্রথম ঋণের কত দিন পরে দ্বিতীয় ঋণ পাওয়া যায় তা ব্যাংকে জেনে নিন"
       ],
       "documents": [
         "আধার কার্ড ও আধার-সংযুক্ত মোবাইল নম্বর",
         "ব্যাংক অ্যাকাউন্টের তথ্য",
+        "রেশন কার্ড বাধ্যতামূলক; রেশন কার্ড না থাকলে পরিবারের সব সদস্যের আধার কার্ড লাগবে",
         "পরিবার ও পেশা/কারিগরি কাজের বিবরণ",
         "CSC-তে Aadhaar OTP ও biometric authentication-এর জন্য আবেদনকারীকে উপস্থিত থাকতে হবে"
       ],
       "application_process": [
-        "নিকটবর্তী Common Service Centre বা CSC-তে যোগাযোগ করুন",
+        "প্রকল্পের ৩০ লক্ষ নিবন্ধনের লক্ষ্য পূরণ হয়ে গেছে; নতুন নিবন্ধন নেওয়া হচ্ছে কি না তা আগে কাছের CSC-তে বা হেল্পলাইন ১৮০০২৬৭৭৭৭৭ নম্বরে জেনে নিন",
+        "আবেদন শুধু Common Service Centre (CSC)-এর মাধ্যমেই জমা দেওয়া যায়; কাছের CSC-তে যোগাযোগ করুন",
         "CSC অপারেটরের মাধ্যমে PM Vishwakarma পোর্টালে নিবন্ধন শুরু করুন",
         "আধার-সংযুক্ত মোবাইল নম্বর দিয়ে OTP এবং বায়োমেট্রিক প্রমাণীকরণ সম্পন্ন করুন",
         "পেশা, পরিবার ও ব্যাংক সংক্রান্ত তথ্য প্রদান করুন",
@@ -930,7 +983,7 @@
       "official_website": "https://pmvishwakarma.gov.in/",
       "official_scheme_url": "https://pmvishwakarma.gov.in/Home/FAQ",
       "apply_online_url": "",
-      "form_pdf_url": "https://www.pmvishwakarma.gov.in/CDN/MiscFiles/Registration%20e-Booklet.pdf",
+      "form_pdf_url": "",
       "video_url": [
         "https://www.youtube.com/watch?v=W-GbTraeKV8",
         "https://www.youtube.com/watch?v=Zi4Ywb7vOAY"
@@ -959,16 +1012,34 @@
           "url": "https://www.pmvishwakarma.gov.in/CDN/MiscFiles/Registration%20e-Booklet.pdf",
           "source_type": "official_pdf",
           "published_or_updated_date": ""
+        },
+        {
+          "title": "PM Vishwakarma portal - Frequently Asked Questions",
+          "url": "https://pmvishwakarma.gov.in/Home/FAQ",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "PIB Backgrounder - PM Vishwakarma: Strengthening Traditional Artisans and Craftspeople",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310717&reg=48&lang=2",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2026-09-16"
+        },
+        {
+          "title": "PIB - Salient features and Guidelines of PM Vishwakarma Scheme",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1959098&reg=48&lang=2",
+          "source_type": "official_press_release",
+          "published_or_updated_date": "2023-09-20"
         }
       ],
       "government_level": "central",
       "scheme_status": "active",
       "verification_status": "verified",
-      "verification_notes": "Updated against the Ministry of MSME Annual Report 2025-26 and Ministry FAQ. The current report confirms training stipend ₹500/day, toolkit e-voucher up to ₹15,000, collateral-free loans up to ₹3 lakh in two tranches at 5%, and digital transaction incentive ₹1 per eligible transaction up to 100 monthly. The FAQ confirms the 18 trades, minimum age 18 with no upper age limit, and other exclusions. Registration is CSC-led with Aadhaar authentication; no direct self-service application URL is asserted.",
-      "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
-      "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "verification_notes": "Read on 2026-12-19 and 2026-12-20: portal home page and FAQ, PIB of 16-09-2026 and of 20-09-2023. Benefits, the 18 trades, the minimum age and the family rule are unchanged. The portal says the target of 30,00,000 registrations was already achieved in September 2025; no official page says whether new registrations are still taken, so the record stays active and the citizen is told to ask first. Corrected from the same pages: ration card needed for registration (or Aadhaar of all family members), family-based trade and self-employment, applications through CSC only, Basic Training before the first loan, the conditions for the second loan, and the rules on earlier PMEGP / PM SVANidhi / Mudra loans. Removed: the words 'no upper age limit', which the portal does not state, and the form link, which opened a manual for CSC operators.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "প্রকল্পের ৩০ লক্ষ নিবন্ধনের লক্ষ্য পূরণ হয়ে গেছে, তাই আবেদনের আগে CSC বা হেল্পলাইনে জেনে নিতে বলা হয়েছে। রেশন কার্ডের নিয়ম, ঋণের শর্ত ও আগের ঋণ থাকলে কে আবেদন করতে পারবেন তা-ও স্পষ্ট করা হয়েছে।",
+      "last_updated": "2026-12-20",
+      "last_verified_at": "2026-12-20",
       "start_date": "2023-09-17"
     },
     {
@@ -1101,9 +1172,9 @@
       "verification_status": "verified",
       "verification_notes": "Re-verified against current PFRDA and Department of Financial Services pages. Indian citizens aged 18–40 with a savings bank/post-office account may join; persons who are or have been income-tax payers are excluded from new enrolment from 01-10-2022. The five guaranteed pension levels, spouse continuation and nominee pension-wealth benefit are stated by PFRDA. Contributions may be monthly, quarterly or half-yearly; bank/post-office form or eAPY route is available.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2015-06-01"
     },
     {
@@ -1230,28 +1301,34 @@
       "category": "central",
       "dept": "Ministry of Women and Child Development, Government of India",
       "description_bn": "যোগ্য গর্ভবতী ও স্তন্যদানকারী মহিলাদের মাতৃত্বকালীন আর্থিক সহায়তার প্রকল্প।",
-      "benefit": "প্রথম সন্তানের জন্য ₹৫,০০০ এবং দ্বিতীয় সন্তান মেয়ে হলে ₹৬,০০০ DBT সহায়তা।",
+      "benefit": "প্রথম সন্তানের জন্য মোট ₹৫,০০০ দুই কিস্তিতে: গর্ভাবস্থার নিবন্ধন ও প্রসবপূর্ব পরীক্ষার (ANC) পরে ₹৩,০০০ এবং সন্তানের জন্ম নিবন্ধন ও ১৪ সপ্তাহের টিকা সম্পূর্ণ হলে ₹২,০০০। দ্বিতীয় সন্তান মেয়ে হলে এই শর্তগুলি পূরণের পরে এককালীন ₹৬,০০০। টাকা DBT-র মাধ্যমে আধার-সংযুক্ত অ্যাকাউন্টে আসে।",
       "eligibility": [
-        "সামাজিক ও অর্থনৈতিকভাবে পিছিয়ে থাকা বা প্রান্তিক গর্ভবতী/স্তন্যদানকারী মহিলা",
-        "SC/ST, ৪০%+ প্রতিবন্ধী, BPL, PM-JAY, e-Shram, PM-KISAN মহিলা কৃষক, MGNREGA Job Card বা NFSA-সহ সরকার নির্ধারিত শ্রেণি",
-        "বার্ষিক পারিবারিক নিট আয় ₹৮ লক্ষের কম, যেখানে প্রযোজ্য"
+        "গর্ভবতী বা স্তন্যদানকারী মহিলা; প্রথম সন্তানের জন্য, এবং দ্বিতীয় সন্তান মেয়ে হলে",
+        "নিচের যেকোনো একটি শ্রেণিতে পড়লেই হবে: SC/ST, ৪০% বা সম্পূর্ণ প্রতিবন্ধী, BPL রেশন কার্ড, PM-JAY উপভোক্তা, e-Shram কার্ড, PM-KISAN মহিলা কৃষক, MGNREGA Job Card, NFSA রেশন কার্ড, গর্ভবতী বা স্তন্যদানকারী AWW/AWH/ASHA, অথবা পরিবারের বার্ষিক নিট আয় ₹৮ লক্ষের কম",
+        "সন্তান জন্মের সময় মায়ের বয়স ১৮ বছর ৭ মাস থেকে ৫৫ বছরের মধ্যে হতে হবে",
+        "উপভোক্তার আধার থাকা বাধ্যতামূলক; স্বামীর আধার লাগে না",
+        "কেন্দ্র বা রাজ্য সরকার কিংবা সরকারি সংস্থায় (PSU) নিয়মিত চাকরি করলে, অথবা অন্য কোনো আইনে একই ধরনের সুবিধা পেলে এই সুবিধা পাওয়া যাবে না",
+        "গর্ভপাত বা মৃত সন্তান প্রসব হলে পরের গর্ভাবস্থায় নতুন উপভোক্তা হিসেবে আবার সুবিধা পাওয়া যায়"
       ],
       "documents": [
-        "আধার",
+        "আধার কার্ড",
         "মোবাইল নম্বর",
-        "ব্যাংক/ডাকঘর অ্যাকাউন্ট",
-        "MCP রেকর্ড",
-        "গর্ভাবস্থা, জন্ম ও টিকাকরণের প্রমাণ",
-        "যোগ্যতা-শ্রেণির নথি"
+        "আধার-সংযুক্ত ব্যাংক/ডাকঘর অ্যাকাউন্ট",
+        "MCP/RCHI কার্ড",
+        "LMP ও ANC-র তারিখ",
+        "সন্তানের জন্ম শংসাপত্র ও টিকাকরণের তথ্য",
+        "যোগ্যতা-শ্রেণির প্রমাণ (যেমন রেশন কার্ড, e-Shram কার্ড বা Job Card)"
       ],
       "application_process": [
-        "Anganwadi Worker, ASHA বা স্বাস্থ্যকর্মীর সঙ্গে যোগাযোগ করুন",
-        "PMMVY নিবন্ধন ও আধার যাচাই সম্পন্ন করুন",
-        "গর্ভাবস্থা, ব্যাংক ও যোগ্যতা তথ্য দিন",
-        "Milestone অনুযায়ী নথি আপডেট করুন"
+        "গর্ভাবস্থাতেই নিবন্ধন করুন। দ্বিতীয় সন্তানের সুবিধার জন্য গর্ভাবস্থায় নিবন্ধন বাধ্যতামূলক—জন্মের পরে করলে চলবে না। প্রথম সন্তানের ক্ষেত্রে জন্মের পর সর্বোচ্চ ২৭০ দিন পর্যন্ত নিবন্ধন করা যায়",
+        "শেষ মাসিকের (LMP) ৬ মাসের মধ্যে প্রসবপূর্ব পরীক্ষা (ANC) করান। মন্ত্রকের পেজে প্রথম সন্তানের জন্য অন্তত একটি এবং PMMVY পোর্টালে অন্তত দুটি পরীক্ষার কথা লেখা আছে; দ্বিতীয় সন্তানের জন্য অন্তত দুটি লাগবে। তাই দুটি পরীক্ষাই করিয়ে রাখুন",
+        "কাছের Anganwadi বা ASHA কর্মীর মাধ্যমে আবেদন করুন, অথবা PMMVY পোর্টালে নিজেই ফর্ম পূরণ করুন",
+        "ফর্মে গর্ভাবস্থা, আধার, ব্যাংক ও যোগ্যতার তথ্য দিন",
+        "সন্তান জন্মের পরে জন্ম নিবন্ধন ও টিকাকরণের তথ্য দিন, যাতে পরের কিস্তি পাওয়া যায়",
+        "নতুন নিবন্ধনে মুখের ছবি দিয়ে পরিচয় যাচাই (facial authentication) বাধ্যতামূলক। সাহায্যের জন্য PMMVY হেল্পলাইন ১৫১৫"
       ],
       "official_website": "https://pmmvy.wcd.gov.in/",
-      "official_scheme_url": "https://www.spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna",
+      "official_scheme_url": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
       "apply_online_url": "https://pmmvy.wcd.gov.in/",
       "form_pdf_url": "",
       "video_url": [
@@ -1261,14 +1338,20 @@
       ],
       "source": [
         {
-          "title": "PMMVY official scheme page",
-          "url": "https://www.spniwcd.wcd.gov.in/pradhan-mantri-matru-vandana-yojna",
+          "title": "PMMVY FAQ - PMMVY portal, Ministry of Women and Child Development",
+          "url": "https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions",
           "source_type": "official_scheme_page",
           "published_or_updated_date": ""
         },
         {
-          "title": "PMMVY FAQ",
-          "url": "https://pmmvy.wcd.gov.in/Home/FrequentlyAskedQuestions",
+          "title": "Pradhan Mantri Matru Vandana Yojana - Ministry of Women and Child Development",
+          "url": "https://wcd.gov.in/offerings/pradhan-mantri-matru-vandana-yojana",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": "2026-12-20"
+        },
+        {
+          "title": "Pradhan Mantri Matru Vandana Yojana - UMANG, Government of India",
+          "url": "https://web.umang.gov.in/landing/scheme/detail/pradhan-mantri-matru-vandana-yojana_pmmvy.html",
           "source_type": "official_scheme_page",
           "published_or_updated_date": ""
         }
@@ -1276,11 +1359,11 @@
       "government_level": "central",
       "scheme_status": "active",
       "verification_status": "verified",
-      "verification_notes": "Current benefit amounts and eligibility categories verified.",
-      "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
-      "last_updated": "",
-      "last_verified_at": "2026-11-07",
+      "verification_notes": "Read on the PMMVY portal FAQ on 2026-12-19. Amounts are unchanged (Rs 5,000 first child, Rs 6,000 second child if a girl). Corrected from the same FAQ: what each instalment needs, that any ONE of the listed categories is enough (the Rs 8 lakh income limit is one of them, not an extra condition), registration up to 270 days from childbirth, the age range at childbirth, and self-registration on the portal. The exclusion of women in regular government or PSU jobs, or with similar benefits, is from the Government's UMANG page (read 2026-12-20). The Ministry's page (read 2026-12-20) says that registration during pregnancy is mandatory for the second-child benefit, and asks for at least one ANC for the first child where the portal FAQ asks for at least two; both are stated. UMANG also prints a minimum age of 19; the Ministry's 18 years 7 months is followed. The earlier source on spniwcd.wcd.gov.in would not open on either day and was replaced by the Ministry's page.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "দ্বিতীয় সন্তানের সুবিধার জন্য গর্ভাবস্থাতেই নিবন্ধন বাধ্যতামূলক; প্রথম সন্তানের ক্ষেত্রে জন্মের পর ২৭০ দিন পর্যন্ত সময় আছে। কিস্তির শর্ত, মায়ের বয়স ও কারা সুবিধা পাবেন না তা-ও যুক্ত করা হয়েছে।",
+      "last_updated": "2026-12-20",
+      "last_verified_at": "2026-12-20",
       "start_date": "2017-01-01"
     },
     {
@@ -1343,9 +1426,9 @@
       "verification_status": "verified",
       "verification_notes": "Re-verified against the Department of Financial Services current PMSBY page and official Jan Suraksha documents. Current DFS page states ₹20 annual premium, age 18–70, one-year cover from 1 June to 31 May, ₹2 lakh for accidental death/defined total disability and ₹1 lakh for defined partial disability. This is accident cover only; it does not reimburse hospitalization expenses.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2015-05-09"
     },
     {
@@ -1413,9 +1496,9 @@
       "verification_status": "verified",
       "verification_notes": "Re-verified against the Ministry of MSME scheme information page and PMEGP e-portal. Current published ceilings are ₹50 lakh manufacturing and ₹20 lakh business/service for new units. Margin-money subsidy varies by beneficiary category and urban/rural location: general 15% urban/25% rural; special 25% urban/35% rural. Beneficiary contribution is 10% general and 5% special. A separate second-loan route exists for eligible existing PMEGP/REGP/MUDRA units; avoid presenting the new-unit ceilings/rates as the second-loan terms.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2008-08-01"
     },
     {
@@ -1477,7 +1560,7 @@
       "name_en": "Taposili Bandhu Scheme",
       "name_bn": "তপশিলি বন্ধু প্রকল্প",
       "category": "west_bengal",
-      "dept": "Backward Classes Welfare Department, Government of West Bengal",
+      "dept": "Government of West Bengal",
       "description_bn": "৬০ বছর বা তার বেশি বয়সী অর্থনৈতিকভাবে দুর্বল SC প্রবীণদের মাসিক পেনশন প্রকল্প।",
       "benefit": "যোগ্য সুবিধাভোগী মাসে ₹১,০০০ পেনশন পান।",
       "eligibility": [
@@ -1491,14 +1574,15 @@
         "বয়সের প্রমাণ",
         "SC শংসাপত্র",
         "বাসস্থানের প্রমাণ",
-        "ব্যাংক তথ্য",
-        "পরিচয়পত্র"
+        "ব্যাংক তথ্য"
       ],
       "application_process": [
+        "আগে জেনে নিন: ৭ সেপ্টেম্বর ২০২৬ তারিখে রাজ্যের সরকারি পোর্টালে প্রবীণ নাগরিক, বিধবা ও প্রতিবন্ধী ব্যক্তিদের পেনশন বাড়ানোর বিজ্ঞপ্তি প্রকাশিত হয়েছে। তাতে এই প্রকল্পের নাম নেই। এখানে দেওয়া পেনশনের পরিমাণ প্রকল্পের ২৬ জুন ২০২৬-এর সরকারি পেজ থেকে, অর্থাৎ সেই বিজ্ঞপ্তির আগের; এই প্রকল্পের পেনশনও বেড়েছে কি না তা BDO বা পৌরসভা অফিসে জেনে নিন",
         "BDO বা পৌরসভা অফিস থেকে ফর্ম নিন",
-        "তথ্য ও নথি পূরণ করুন",
+        "ফর্ম পূরণ করে প্রয়োজনীয় নথি যুক্ত করুন",
         "স্থানীয় কর্তৃপক্ষের কাছে জমা দিন",
-        "যাচাই ও অনুমোদনের অপেক্ষা করুন"
+        "যাচাই ও অনুমোদনের অপেক্ষা করুন",
+        "অনুমোদনের পরে পেনশন DBT-র মাধ্যমে সরাসরি ব্যাংক অ্যাকাউন্টে জমা হয়"
       ],
       "official_website": "https://wb.gov.in/",
       "official_scheme_url": "https://wb.gov.in/government-schemes-details-taposili-bandhu-scheme.aspx",
@@ -1513,17 +1597,23 @@
           "url": "https://wb.gov.in/government-schemes-details-taposili-bandhu-scheme.aspx",
           "source_type": "official_scheme_page",
           "published_or_updated_date": "2026-06-26"
+        },
+        {
+          "title": "Circulars and Notification - Government of West Bengal (notice of 07-09-2026: Pension enhanced for Senior Citizens, Widows and Persons with Disabilities)",
+          "url": "https://wb.gov.in/documents-notification.aspx",
+          "source_type": "official_notification",
+          "published_or_updated_date": "2026-09-07"
         }
       ],
       "government_level": "west_bengal",
       "scheme_status": "active",
       "verification_status": "verified",
-      "verification_notes": "Amount, age, caste and duplicate-pension exclusion verified.",
-      "change_type": "no_change",
-      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
-      "last_updated": "2026-06-26",
-      "last_verified_at": "2026-12-18",
-      "start_date": "2020-04-01"
+      "verification_notes": "Read 2026-12-19 and 2026-12-20: the state page (last updated 26-06-2026) still prints Rs 1,000 per month; age, caste, residence and bank conditions unchanged. The page names no department, start date or identity card, so those are no longer stated. The state portal lists a notice of 07-09-2026, 'Pension enhanced for Senior Citizens, Widows and Persons with Disabilities'; its PDF, looked at on screen, says from Rs 1000 to Rs 1500 and does not name this scheme. No official page says whether this scheme is included, so the amount is not changed and the citizen is told about the notice and asked to confirm.",
+      "change_type": "correction",
+      "detected_change_summary_bn": "৭ সেপ্টেম্বর ২০২৬-এ রাজ্য সরকার পেনশন বাড়ানোর বিজ্ঞপ্তি দিয়েছে, কিন্তু তাতে এই প্রকল্পের নাম নেই; তাই বর্তমান পরিমাণ অফিসে জেনে নেওয়ার পরামর্শ যুক্ত করা হয়েছে।",
+      "last_updated": "2026-12-20",
+      "last_verified_at": "2026-12-20",
+      "start_date": ""
     },
     {
       "id": "pradhan-mantri-viksit-bharat-rozgar-yojana",
@@ -1594,9 +1684,9 @@
       "verification_status": "verified",
       "verification_notes": "Re-verified against EPFO scheme page, the official PMVBRY Guidelines PDF hosted by a Government of India ministry, and PIB releases. Registration period is 01-08-2025 to 31-07-2027. First-time employee incentive is one month EPF wage up to ₹15,000, paid in two instalments: after six months, then after 12 months continuous service and completion of financial-literacy course. UAN Face Authentication Technology through UMANG and Aadhaar-linked DBT-enabled bank account are mandatory. Employer incentive depends on additionality, wage slab and ECR/contribution compliance; do not state the maximum as an unconditional entitlement.",
       "change_type": "no_change",
-      "detected_change_summary_bn": "এই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন করা হয়নি; আগের যাচাইয়ের তারিখ অপরিবর্তিত রাখা হয়েছে।",
+      "detected_change_summary_bn": "এই যাচাই রানে প্রকল্পের তথ্যে কোনো পরিবর্তন পাওয়া যায়নি।",
       "last_updated": "2026-11-22",
-      "last_verified_at": "2026-11-22",
+      "last_verified_at": "2026-12-19",
       "start_date": "2025-08-01"
     },
     {

@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "project": "Prokolpo Bondhu",
   "dataset_type": "production",
-  "total_records": 41,
-  "verified_records": 41,
+  "total_records": 43,
+  "verified_records": 43,
   "needs_review_records": 0,
-  "last_verified_at": "2026-12-20",
+  "last_verified_at": "2026-12-24",
   "schemes": [
     {
       "id": "annapurna-yojana",
@@ -2743,6 +2743,140 @@
       "detected_change_summary_bn": "নতুন যোগ করা হয়েছে: কৃষকদের জন্য বিনামূল্যে মাটি পরীক্ষা ও সারের পরামর্শ।",
       "last_updated": "2026-12-18",
       "last_verified_at": "2026-12-18",
+      "start_date": ""
+    },
+    {
+      "id": "pmksy-per-drop-more-crop-bksy-top-up",
+      "name_en": "PM Krishi Sinchai Yojana - Per Drop More Crop (PDMC) and BKSY Top Up Subsidy Scheme",
+      "name_bn": "প্রধানমন্ত্রী কৃষি সিঁচাই যোজনা - পার ড্রপ মোর ক্রপ (PDMC) ও বাংলা কৃষি সেচ যোজনা (BKSY) টপ-আপ ভর্তুকি",
+      "category": "west_bengal",
+      "dept": "Department of Agriculture, Government of West Bengal",
+      "description_bn": "ড্রিপ ও স্প্রিংকলার (Micro Irrigation) সেচ ব্যবস্থা বসাতে কৃষকদের ভর্তুকি দেওয়ার প্রকল্প, যাতে সেচের জল কম খরচ হয় এবং ফসলের উৎপাদন ও মান বাড়ে। কেন্দ্রের PMKSY-PDMC প্রকল্পের সঙ্গে রাজ্যের BKSY টপ-আপ ভর্তুকি যুক্ত।",
+      "benefit": "এই প্রকল্পে কৃষকেরা Micro Irrigation যন্ত্র (ড্রিপ/স্প্রিংকলার) নির্ধারিত খরচের (Indicative Cost) ৫৫% ভর্তুকিতে পেতে পারেন। মাঝারি ও বড় কৃষকেরা (২ হেক্টরের বেশি চাষযোগ্য জমি) সর্বোচ্চ ৫ হেক্টর জমি পর্যন্ত ৪৫% ভর্তুকির যোগ্য। রাজ্যের BKSY টপ-আপ প্রকল্পে শুধু PMKSY-PDMC-র আওতায় থাকা ক্ষুদ্র ও প্রান্তিক কৃষকেরা অতিরিক্ত ৪৫% ভর্তুকির যোগ্য। Micro Irrigation গ্রহণকারী কৃষকদের জন্য জরুরি প্রয়োজনে সেচের জল তৈরি, জল পরিবহণ ও লিফটিং-এর মতো অন্য কাজে নির্দিষ্ট সীমা সহ ৫০% ভর্তুকির সীমিত ব্যবস্থাও আছে।",
+      "eligibility": [
+        "ক্ষুদ্র ও প্রান্তিক কৃষক: নিজের নামে সঠিক ROR থাকা জমির মালিক, বর্গাদার বা পাট্টাদার",
+        "মাঝারি ও বড় কৃষক (২ হেক্টরের বেশি চাষযোগ্য জমি): সর্বোচ্চ ৫ হেক্টর জমি পর্যন্ত ৪৫% ভর্তুকির জন্য যোগ্য",
+        "BKSY টপ-আপের অতিরিক্ত ৪৫% ভর্তুকি শুধু PMKSY-PDMC-র আওতায় থাকা ক্ষুদ্র ও প্রান্তিক কৃষকদের জন্য"
+      ],
+      "documents": [
+        "ROR (সবগুলি)",
+        "আধার",
+        "EPIC (ভোটার পরিচয়পত্র)",
+        "ব্যাংক পাসবইয়ের কপি",
+        "সাম্প্রতিক পাসপোর্ট সাইজের ছবি"
+      ],
+      "application_process": [
+        "অফিসিয়াল পাতা অনুযায়ী কৃষকেরা BSK (https://bksy.wb.gov.in)-এর মাধ্যমে অথবা নিকটবর্তী Block Agriculture Office-এ গিয়ে আবেদন করতে পারেন; বাংলা কৃষি সেচ যোজনার পোর্টালে Farmer Registration ফর্ম আছে",
+        "আবেদনের সঙ্গে ROR (সবগুলি), আধার, EPIC, ব্যাংক পাসবইয়ের কপি ও সাম্প্রতিক পাসপোর্ট সাইজের ছবি স্থানীয় Block Agriculture Office-এ জমা দিন"
+      ],
+      "official_website": "https://bksy.wb.gov.in/",
+      "official_scheme_url": "https://agriculture.wb.gov.in/pm-krishi-sinchai-yojana-pdmc-bksy-top-up-subsidy-scheme",
+      "apply_online_url": "https://bksy.wb.gov.in/",
+      "form_pdf_url": "",
+      "video_url": [],
+      "source": [
+        {
+          "title": "PM Krishi Sinchai Yojana PDMC & BKSY Top Up Subsidy Scheme - Department of Agriculture, Government of West Bengal",
+          "url": "https://agriculture.wb.gov.in/pm-krishi-sinchai-yojana-pdmc-bksy-top-up-subsidy-scheme",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "Bangla Krishi Sech Yojona (BKSY) portal - farmer registration",
+          "url": "https://bksy.wb.gov.in/",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "west_bengal",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Added 2026-12-24 (Stage B). Verified against the West Bengal Department of Agriculture scheme page (present tense; farmers can avail micro-irrigation equipment with 55% subsidy on indicative cost, BKSY top-up additional 45% for small and marginal farmers only, medium and large farmers above 2 ha get 45% up to 5.0 ha, other interventions 50% with ceiling; eligibility, documents and the two application routes) and the BKSY portal (farmer registration form live; 4,47,380 farmers registered, 2,96,220 benefited since inception). Open today: the department's Latest list carries memo 173/PDMC dated 08.10.26 (corrigendum to 170/PDMC dated 7.10.2026) on the PDMC scheme; the memo itself is a PDF and was not saved. No closing date is published. Level west_bengal: citizens apply through the state portal or the Block Agriculture Office. Ceilings of the other-intervention subsidy are not stated on the web page. The page says applications go 'through BSK (https://bksy.wb.gov.in)'; the record keeps the word BSK as the page writes it. Corrected after the second reader: one unsourced step removed, 55% no longer tied to small and marginal farmers alone.",
+      "change_type": "new_scheme",
+      "detected_change_summary_bn": "নতুন প্রকল্প হিসেবে যুক্ত করা হয়েছে।",
+      "last_updated": "2026-12-24",
+      "last_verified_at": "2026-12-24",
+      "start_date": ""
+    },
+    {
+      "id": "pm-matsya-kisan-samridhi-sah-yojana",
+      "name_en": "Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY)",
+      "name_bn": "প্রধানমন্ত্রী মৎস্য কিষাণ সমৃদ্ধি সহ-যোজনা (PM-MKSSY)",
+      "category": "central",
+      "dept": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying, Government of India",
+      "description_bn": "মাছ চাষ ও মৎস্য ক্ষেত্রের মানুষ ও ব্যবসাকে জলজ চাষ বিমার উৎসাহ ভাতা, প্রাতিষ্ঠানিক ঋণে সহায়তা, পারফরম্যান্স গ্রান্ট, মৎস্য সমবায় শক্তিশালীকরণ ও প্রশিক্ষণের সুবিধা দেওয়ার কেন্দ্রীয় উপ-প্রকল্প (প্রধানমন্ত্রী মৎস্য সম্পদ যোজনার অংশ)। কেন্দ্রীয় মন্ত্রিসভা ৮ ফেব্রুয়ারি ২০২৪ তারিখে এটি FY 2023-24 থেকে FY 2026-27 পর্যন্ত চার বছরের জন্য অনুমোদন করেছে। সুবিধা পেতে National Fisheries Digital Platform (NFDP)-এ রেজিস্ট্রেশন বাধ্যতামূলক।",
+      "benefit": "জলজ চাষ বিমা (aquaculture insurance) কিনলে এককালীন উৎসাহ ভাতা: প্রিমিয়ামের ৪০%, প্রতি হেক্টর জলাশয় (WSA) পিছু সর্বোচ্চ ₹২৫,০০০; একজন কৃষক সর্বোচ্চ ₹১ লক্ষ পান এবং সর্বোচ্চ ৪ হেক্টর WSA পর্যন্ত এই সুবিধা মেলে। ১ হেক্টরের কম জলাশয়ে আনুপাতিক হারে দেওয়া হয়। Cage culture, RAS, bio-floc, raceway-এর মতো নিবিড় পদ্ধতিতে প্রিমিয়ামের ৪০%, সর্বোচ্চ ₹১ লক্ষ, সর্বোচ্চ ১৮০০ m3 ইউনিট পর্যন্ত। শুধু একটি crop cycle-এর বিমার জন্য একবারই দেওয়া হয়। SC, ST ও মহিলা উপভোক্তারা সাধারণ শ্রেণির প্রাপ্য উৎসাহ ভাতার অতিরিক্ত ১০% পান (তাঁদের সীমা বেড়ে ₹২৭,৫০০ প্রতি হেক্টর ও ₹১,১০,০০০)। টাকা একবারে সরাসরি DBT-র মাধ্যমে দেওয়া হয়। এছাড়া NFDP-র মাধ্যমে প্রাতিষ্ঠানিক ঋণে সহায়তা, মৎস্য সমবায় শক্তিশালীকরণ, traceability ও প্রশিক্ষণের সুবিধা এবং পারফরম্যান্স গ্রান্ট পাওয়া যায়: Component 2-এ মাছ চাষ ও মৎস্য ক্ষেত্রের মাইক্রো উদ্যোগের মূল্য শৃঙ্খলের দক্ষতা বাড়াতে, এবং Component 3-এ মাইক্রো ও ক্ষুদ্র উদ্যোগের মাছ ও মৎস্যজাত পণ্যের নিরাপত্তা ও গুণমান ব্যবস্থার জন্য। এগুলির পরিমাণ: অফিসিয়াল উৎসে স্পষ্টভাবে উল্লেখ নেই। প্রকল্পটি FY 2026-27 পর্যন্ত অনুমোদিত।",
+      "eligibility": [
+        "মৎস্য ও জলজ চাষ ক্ষেত্রে, বা তার সরবরাহ ও মূল্য শৃঙ্খলে, মালিক, কর্মী বা পরিষেবা প্রদানকারী হিসেবে যুক্ত ব্যক্তি, পরিবার, গোষ্ঠী ও ব্যবসা: যেমন মৎস্যচাষি, মৎস্যজীবী, মৎস্য শ্রমিক, মাছ বিক্রেতা, FFPO, মাইক্রো ও ক্ষুদ্র উদ্যোগ",
+        "PM-MKSSY-র সুবিধা শুধুমাত্র ভারতীয় নাগরিকদের জন্য",
+        "যেকোনো সুবিধা পেতে NFDP-তে রেজিস্ট্রেশন বাধ্যতামূলক",
+        "জলজ চাষ বিমার উৎসাহ ভাতা: ৪ হেক্টর বা তার কম জলাশয়ের (WSA) ইচ্ছুক কৃষক, যিনি জলজ চাষ বিমা কিনেছেন",
+        "মৎস্যজীবী সম্প্রদায়ের (Fisherman Community) সঙ্গে যুক্ত না হলে রেজিস্ট্রেশনের আবেদন বাতিল হতে পারে"
+      ],
+      "documents": [
+        "আধার কার্ড (বাধ্যতামূলক); আধারের কপি স্পষ্ট ও স্ব-প্রত্যয়িত (self-attested) না হলে আবেদন বাতিল হতে পারে",
+        "মোবাইল নম্বর (আধার-যুক্ত মোবাইলে OTP আসে)",
+        "ব্যাংকের তথ্য",
+        "আপলোডের নথি ও ছবি স্ক্যান করে JPG বা PDF আকারে, প্রতিটি ১৫০০ KB-এর কম"
+      ],
+      "application_process": [
+        "NFDP পোর্টালে (https://nfdp.dof.gov.in/nfdp/) New User Registration-এ যান এবং 'Apply as an Individual' বেছে নিন (সংস্থা হলে 'Apply as an Organization')",
+        "আধার নম্বর দিন, সম্মতির বাক্সে টিক দিয়ে 'Validate Aadhaar' চাপুন এবং আধার-যুক্ত মোবাইলে আসা OTP দিয়ে যাচাই করুন",
+        "মোবাইল নম্বর দিয়ে OTP যাচাই করুন; তারপর ব্যক্তিগত তথ্য, ঠিকানা, পেশা ও ব্যাংকের তথ্য পূরণ করে জমা দিন",
+        "NFDP Registration Number নোট করুন এবং Provisional NFDP Registration Certificate ডাউনলোড করুন; আবেদন সাধারণত ৩-৪ কার্যদিবসে প্রক্রিয়া হয় এবং অনুমোদনের পর User ID ও Password ইমেল/মোবাইলে আসে",
+        "লগইন করে প্রয়োজনীয় সুবিধার (যেমন Aquaculture Insurance, Credit Facilitation, Performance Grant) জন্য আবেদন করুন; সাহায্যের জন্য নিকটবর্তী CSC-তে যোগাযোগ করতে পারেন"
+      ],
+      "official_website": "https://nfdp.dof.gov.in/nfdp/",
+      "official_scheme_url": "https://nfdp.dof.gov.in/nfdp/#/scheme/PM_MKSSY",
+      "apply_online_url": "https://nfdp.dof.gov.in/nfdp/#/registration",
+      "form_pdf_url": "",
+      "video_url": [],
+      "source": [
+        {
+          "title": "Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY) - scheme page, National Fisheries Digital Platform",
+          "url": "https://nfdp.dof.gov.in/nfdp/#/scheme/PM_MKSSY",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "National Fisheries Digital Platform (NFDP) - PM-MKSSY, Department of Fisheries",
+          "url": "https://nfdp.dof.gov.in/nfdp/#/",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "NFDP - Performance Grant under PM-MKSSY",
+          "url": "https://nfdp.dof.gov.in/nfdp/#/performance-grant",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "NFDP - Aquaculture Insurance under PM-MKSSY",
+          "url": "https://nfdp.dof.gov.in/nfdp/#/insurance",
+          "source_type": "official_scheme_page",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "NFDP - New User Registration and FAQ",
+          "url": "https://nfdp.dof.gov.in/nfdp/#/registration",
+          "source_type": "official_application_portal",
+          "published_or_updated_date": ""
+        },
+        {
+          "title": "NFDP - Latest News & Announcements",
+          "url": "https://nfdp.dof.gov.in/nfdp/#/latest-news",
+          "source_type": "official_department_page",
+          "published_or_updated_date": ""
+        }
+      ],
+      "government_level": "central",
+      "scheme_status": "active",
+      "verification_status": "verified",
+      "verification_notes": "Added 2026-12-24 (Stage B). Verified against the National Fisheries Digital Platform of the Department of Fisheries: home page ('the ongoing Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana', benefits for Indian citizens only, NFDP registration mandatory; 41,26,784 registrations, 4,28,894 from West Bengal, 3,626 in the last 24 hours when read), the Aquaculture Insurance page (40% of premium, Rs 25,000 per ha WSA, Rs 1 lakh per farmer, 4 ha, 1800 m3, one crop cycle, +10% for SC/ST/women, DBT), the registration page and FAQ (who should register; Aadhaar mandatory; steps; 3-4 working days) and Latest News (latest item 29 Jun 2026). Amounts of the performance grant and other components are only in the operational guidelines PDF, which was not saved, so the record does not state them. The scheme page states Cabinet approval on 8th February 2024 'for a period of four years from FY 2023-24 to FY 2026-27' (so the approved period ends with FY 2026-27, 31 March 2027: re-check then). Registration FAQ: an application can be rejected if the Aadhaar copy is not clear or not self-attested, or if the applicant does not belong to the fisherman community. Corrected after the second reader: the SC/ST/women 10% is 10% of the general-category incentive; scheme period, self-attestation and scanned uploads added; scheme URL now the PM-MKSSY page; performance grant split as the page states (Component 2 microenterprises, Component 3 micro and small enterprises).",
+      "change_type": "new_scheme",
+      "detected_change_summary_bn": "নতুন প্রকল্প হিসেবে যুক্ত করা হয়েছে।",
+      "last_updated": "2026-12-24",
+      "last_verified_at": "2026-12-24",
       "start_date": ""
     }
   ]
